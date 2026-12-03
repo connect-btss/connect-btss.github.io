@@ -465,7 +465,9 @@ title: Beginner Resources
                         <details>
                           <summary><i>Resources</i></summary>
                             <ul>
-                              <li><a href="https://www2.psych.ubc.ca/~henrich/pdfs/WeirdPeople.pdf" target="_blank">The Use of WEIRD Populations in Research <i>(Henrich et al., 2010)</i></a><br>
+                              <li><a href="https://www2.psych.ubc.ca/~henrich/pdfs/WeirdPeople.pdf" 
+                              target="_blank">The Use of WEIRD Populations in Research 
+                              <i>(Henrich et al., 2010)</i></a><br>
                                 The original article exploring the overrepresentation 
                                 of WEIRD subjects in social and behavioural science studies.
                               </li>  
