@@ -741,143 +741,113 @@ title: Beginner Resources
           <h2 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             For Students and Trainees Considering Joining
           </h2>
+          <ul>
+            <li>
+              <strong> What relevant skills do I have? </strong>
+              Consider whether you have skills or experience in areas that would 
+              be useful to the project, such as writing documentation, coding in 
+              R, community building, or science communication.
+            </li>
+            <li>
+              <strong> What skills do I want to develop? </strong>
+              If you are developing a skill and want more practice, ask whether 
+              there are opportunities to contribute with guidance or mentorship 
+              from more experienced collaborators.
+            </li>
+            <li>
+              <strong> Have I discussed it with my supervisor? </strong>
+              Discuss potential benefits, expected workload, and fit with your 
+              other research commitments. Clarify who would provide supervision 
+              or mentorship and whether you would need lab resources or approval 
+              to participate. If you hope to use the work toward your degree, 
+              check both the project’s policies and your program’s requirements.
+            </li>
+            <li>
+              <strong> What skills do I want to develop? </strong>
+              Joining a BTS groups can pose several potential benefits and costs 
+              that are important for you to consider before joining.
+            </li>
           <details>
             <summary style="margin-left: 30px;">
               Click to expand
             </summary>
-          <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch;">
-            <!--- Card 1: Existing skills --->
-            <div class="card card-lighterteal">
-              <div class="header-blue">
-                <h3 style="margin: 0; color: #FFFFFF;">
-                  1. What relevant skills do I have?
-                </h3>
-              </div> <!--- closing header --->
-              <p>
-                Consider whether you have skills or experience in areas that 
-                would be useful to the project, such as writing documentation, 
-                coding in R, community building, or science communication.
-              </p>
-            </div> <!--- closing card --->
-            <!-- Card 2: Skills to develop -->
-            <div class="card card-lighterteal">
-              <div class="header-blue">
-                <h3 style="margin: 0; color: #FFFFFF;">
-                  2. What skills do I want to develop?
-                </h3>
-              </div> <!--- closing header --->
-              <p>
-                If you are developing a skill and want more practice, ask 
-                whether there are opportunities to contribute with guidance 
-                or mentorship from more experienced collaborators.
-              </p>
-            </div> <!--- closing card --->
-            <!-- Card 3: Discuss with supervisor -->
-            <div class="card card-lighterteal">
-              <div class="header-blue">
-                <h3 style="margin: 0; color: #FFFFFF;">
-                  3. Have I discussed it with my supervisor?
-                </h3>
-              </div> <!--- closing header --->
-              <p>
-                Discuss potential benefits, expected workload, and fit with your 
-                other research commitments. Clarify who would provide supervision 
-                or mentorship and whether you would need lab resources or approval 
-                to participate. If you hope to use the work toward your degree, 
-                check both the project’s policies and your program’s requirements.
-              </p>
-            </div> <!--- closing card --->
-            <!-- Card 4: benefits -->
-            <div class="card card-lighterteal">
-              <div class="header-blue">
-                <h3 style="margin: 0; color: #FFFFFF;">
-                  4. Consider the benefits and costs
-                </h3>
-              </div> <!--- closing header --->
-              <p>
-                Joining a BTS groups can pose several potential benefits and 
-                costs that are important for you to consider before joining.
-              </p>
-            </div> <!--- closing card --->
-          </div> <!--- closing grid --->
-          <h3 style="margin-bottom:0; margin-top:0; color:#FFFFFF;">
-            Consider the Benefits and Costs
-          </h3>
-          <h3 style="margin-left: 30px;">
-            Potential benefits
-          </h3>
-          <div class="bts-comparison">
-            <div class="bts-card bts-benefit">
-              <h3>Build research skills</h3>
-              <p>
-                Contribute to a large collaborative study, tackle questions
-                beyond the scope of one lab, and develop new research skills
-                and open-science practices.
-              </p>
-            </div> <!--- closing card --->
-            <div class="bts-card bts-benefit">
-              <h3>Expand your network</h3>
-              <p>
-                Learn from researchers across disciplines and cultures,
-                connect with peers and mentors, and build relationships
-                that may lead to future collaborations.
-              </p>
-            </div> <!--- closing card --->
-            <div class="bts-card bts-benefit">
-              <h3>Gain recognition</h3>
-              <p>
-                Build a record of your research contributions and,
-                depending on your contributions and the project's policies,
-                potentially earn authorship or develop a thesis, dissertation,
-                or related research project.
-              </p>
-            </div> <!--- closing card --->
-            <div class="bts-card bts-benefit">
-              <h3>Grow as a researcher</h3>
-              <p>
-                Gain experience working in a large research team, build
-                confidence and a sense of belonging in the research community,
-                and prepare to take on greater responsibility or lead a BTS
-                project or subproject in the future.
-              </p>
-            </div> <!--- closing card --->
-          </div> <!--- closing card set --->
-          <h3 style="margin-left: 30px;">
-            Potential costs and challenges
-          </h3>
-          <div class="bts-comparison bts-costs">
-            <div class="bts-card bts-cost">
-              <h3>Time and workload</h3>
-              <p>
-                BTS participation requires time alongside coursework,
-                degree requirements, and independent research. Learning
-                unfamiliar methods and workflows can add to your workload,
-                which may be greater than you initially expect.
-              </p>
-            </div> <!--- closing card --->
-            <div class="bts-card bts-cost">
-              <h3>Plan for longer timelines</h3>
-              <p>
-                Publications and other CV-worthy outputs may take several
-                years to emerge. Joining early can offer more opportunities
-                to learn and gain research experience, but may also involve
-                a longer and less predictable commitment. Consider how the
-                project's timeline aligns with your degree plans, graduation
-                requirements, and application deadlines.
-              </p>
-            </div> <!--- closing card --->
-            <div class="bts-card bts-cost">
-              <h3>Understand the limits of independence</h3>
-              <p>
-                Research questions and methods may already be established,
-                leaving less room to influence project decisions. Project
-                policies may also determine when you can access data,
-                present findings, or pursue follow-up research.
-              </p>
-            </div> <!--- closing card --->
-          </div> <!--- closing card set --->
-        </details>
-        
+              <h3 style="margin-bottom:0; margin-top:0; color:#FFFFFF;">
+                Consider the Benefits and Costs
+              </h3>
+              <h3 style="margin-left: 30px;">
+                Potential benefits
+              </h3>
+              <div class="bts-comparison">
+                <div class="bts-card bts-benefit">
+                  <h3>Build research skills</h3>
+                  <p>
+                    Contribute to a large collaborative study, tackle questions
+                    beyond the scope of one lab, and develop new research skills
+                    and open-science practices.
+                  </p>
+                </div> <!--- closing card --->
+                <div class="bts-card bts-benefit">
+                  <h3>Expand your network</h3>
+                  <p>
+                    Learn from researchers across disciplines and cultures,
+                    connect with peers and mentors, and build relationships
+                    that may lead to future collaborations.
+                  </p>
+                </div> <!--- closing card --->
+                <div class="bts-card bts-benefit">
+                  <h3>Gain recognition</h3>
+                  <p>
+                    Build a record of your research contributions and,
+                    depending on your contributions and the project's policies,
+                    potentially earn authorship or develop a thesis, dissertation,
+                    or related research project.
+                  </p>
+                </div> <!--- closing card --->
+                <div class="bts-card bts-benefit">
+                  <h3>Grow as a researcher</h3>
+                  <p>
+                    Gain experience working in a large research team, build
+                    confidence and a sense of belonging in the research community,
+                    and prepare to take on greater responsibility or lead a BTS
+                    project or subproject in the future.
+                  </p>
+                </div> <!--- closing card --->
+              </div> <!--- closing card set --->
+              <h3 style="margin-left: 30px;">
+                Potential costs and challenges
+              </h3>
+              <div class="bts-comparison bts-costs">
+                <div class="bts-card bts-cost">
+                  <h3>Time and workload</h3>
+                  <p>
+                    BTS participation requires time alongside coursework,
+                    degree requirements, and independent research. Learning
+                    unfamiliar methods and workflows can add to your workload,
+                    which may be greater than you initially expect.
+                  </p>
+                </div> <!--- closing card --->
+                <div class="bts-card bts-cost">
+                  <h3>Plan for longer timelines</h3>
+                  <p>
+                    Publications and other CV-worthy outputs may take several
+                    years to emerge. Joining early can offer more opportunities
+                    to learn and gain research experience, but may also involve
+                    a longer and less predictable commitment. Consider how the
+                    project's timeline aligns with your degree plans, graduation
+                    requirements, and application deadlines.
+                  </p>
+                </div> <!--- closing card --->
+                <div class="bts-card bts-cost">
+                  <h3>Understand the limits of independence</h3>
+                  <p>
+                    Research questions and methods may already be established,
+                    leaving less room to influence project decisions. Project
+                    policies may also determine when you can access data,
+                    present findings, or pursue follow-up research.
+                  </p>
+                </div> <!--- closing card --->
+              </div> <!--- closing card set --->
+          </details>
         </div> <!--- closing getting involved --->
         <!--- tools --->
         <div style="width: 100%; display: flex; flex-direction: column; gap: 20px; align-items: stretch; margin-bottom: 40px;">
