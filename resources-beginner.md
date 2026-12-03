@@ -574,7 +574,7 @@ title: Beginner Resources
               </li>
             </ul>
           </p>
-          <p style="margin-left: 30px;"> 
+          <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;"> 
             Once you understand what the opportunity involves, it will be helpful 
             to weigh the potential benefits and costs of different roles and levels 
             of involvement before deciding whether and how you and/or your group 
