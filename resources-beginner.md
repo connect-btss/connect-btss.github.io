@@ -517,7 +517,7 @@ title: Beginner Resources
           <h2 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             Things to Check and Consider Before Committing
           </h2>
-          <p style="margin-left: 30px;">
+          <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;">
             If you find a specific project or network that interests you, the 
             checklist below can help you decide whether, and how you or your 
             lab might participate: 
