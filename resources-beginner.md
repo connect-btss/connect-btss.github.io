@@ -496,7 +496,7 @@ title: Beginner Resources
               Getting Involved in BTS and OS
             </h2>
           </div> <!-- close header teal --->
-          <p style="margin-left: 30px;">You do not need to start a new Big Team 
+          <p style="margin-left: 30px; margin-bottom: 5px">You do not need to start a new Big Team 
           Science project to get involved. Start by exploring existing collaborations 
           in your research area. Joining one can help you contribute to ongoing 
           research, gain experience with large-scale collaboration, strengthen 
