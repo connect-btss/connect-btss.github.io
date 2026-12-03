@@ -581,6 +581,7 @@ title: Beginner Resources
             might participate<a href="https://doi.org/10.1177/17456916221082970">[2]</a>,
             <a href="https://doi.org/10.1037/cap0000216">[3]</a>.
           </p>
+          <br>
           <h2 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             For PIs Considering Participation by their Lab
           </h2>
