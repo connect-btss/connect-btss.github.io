@@ -240,9 +240,9 @@ title: Beginner Resources
           </div> <!--- closing teal header --->
           <br>
           <div id="credibility" class="sidebar-subheading">
-            <h2 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+            <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
               Credibility
-            </h2>
+            </h3>
             <p style="margin-left: 30px;">
                Credible research refers to research that is trusted, reliable, 
                and accurate. Transparency, replication, and reproducibility can 
