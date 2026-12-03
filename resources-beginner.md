@@ -846,7 +846,6 @@ title: Beginner Resources
                     present findings, or pursue follow-up research.
                   </p>
                 </div> <!--- closing card --->
-              </div> <!--- closing card set --->
           </details>
         </div> <!--- closing getting involved --->
         <!--- tools --->
