@@ -1477,7 +1477,7 @@ table {
 }
 
 .side-index h2 {
-  color: #FEC51D;
+  color: #364362;
   margin-top: 0;
 }
 
@@ -1502,10 +1502,10 @@ table {
   color: #FEC51D;
 }
 
-/* Yellow subheadings */
+/* subheadings */
 .side-index .sidebar-subheading {
   display: block;
-  color: #FEC51D;
+  color: #364362;
   font-size: 13px;
   font-weight: 700;
   text-transform: uppercase;
