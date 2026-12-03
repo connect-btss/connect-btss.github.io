@@ -489,7 +489,8 @@ title: Beginner Resources
             <br>
         <!---- closing challenges section --->
         <!--- getting involved in BTS --->
-        <div id="gettinginvolved" style="width: 100%; display: flex; flex-direction: column; gap: 20px; align-items: stretch; margin-bottom: 20px;">
+        <div id="gettinginvolved" style="width: 100%; display: flex; flex-direction: 
+        column; gap: 20px; align-items: stretch; margin-bottom: 20px;">
           <div class="header-teal">
             <h2 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
               Getting Involved in BTS and OS
@@ -576,12 +577,12 @@ title: Beginner Resources
             Once you understand what the opportunity involves, it will be helpful 
             to weigh the potential benefits and costs of different roles and levels 
             of involvement before deciding whether and how you and/or your group 
-            might participate<a href="https://doi.org/10.1177/17456916221082970">[2]</a>,<a href="https://doi.org/10.1037/cap0000216">[3]</a>.
+            might participate<a href="https://doi.org/10.1177/17456916221082970">[2]</a>,
+            <a href="https://doi.org/10.1037/cap0000216">[3]</a>.
           </p>
           <h2 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             For PIs Considering Participation by their Lab
           </h2>
-          <br>
           <ul>
             <li>
               <strong> Consider whether the research question and approach align with 
