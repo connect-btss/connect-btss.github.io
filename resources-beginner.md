@@ -520,91 +520,91 @@ title: Beginner Resources
           <p style="margin-left: 50px; margin-bottom:0; margin-top:0;">
             If you find a specific project or network that interests you, the 
             checklist below can help you decide whether, and how you or your 
-            lab might participate: 
-            <ul>
-              <li>
-                 <strong>Is the project open to new collaborators?</strong>
+            lab might participate:
+          </p>
+          <ul style="margin-top: 0; margin-bottom: 0;">
+            <li>
+                <strong>Is the project open to new collaborators?</strong>
                    Look at the project webpage, manual, or online community 
                   (e.g., Slack, Zulip) to learn more about its current status 
                   <a href="#">[18]</a>.
-              </li>
-              <li>
-                 <strong>What kinds of contributions are needed?</strong>
-                   Look for opportunities to contribute, such as study design, 
-                   materials development, translation, data collection, analysis, 
-                   writing, or project coordination. Check the project’s participation 
-                   guidelines, lab manual, or Collaboration Agreement to understand 
+            </li>
+            <li>
+               <strong>What kinds of contributions are needed?</strong>
+                  Look for opportunities to contribute, such as study design, 
+                  materials development, translation, data collection, analysis, 
+                  writing, or project coordination. Check the project’s participation 
+                  guidelines, lab manual, or Collaboration Agreement to understand 
                   responsibilities, timelines, ethics requirements, and other 
                   expectations.
-              </li>
-              <li>
+            </li>
+            <li>
               <strong>How will my participation be recognized/remunerated?</strong>
-                   Review the project’s authorship or contribution guidelines, 
-                   including any Collaboration Agreement, to understand the 
+                  Review the project’s authorship or contribution guidelines, 
+                  including any Collaboration Agreement, to understand the 
                   minimum contribution required for authorship, how many authors 
-                   may be included from each laboratory or group, and whether 
+                  may be included from each laboratory or group, and whether 
                   contribution levels affect author order. Other potential benefits 
-                   of participation include training in areas such as Open Science 
-                   workflows, opportunities to contribute to conference presentations 
-                   or press releases, and networking. Some BTS projects also offer 
-                   limited funding to participating laboratories, although this is less common.
-               </li>
-               <li>
-                <strong>Are there any restrictions on using or presenting the work?</strong>
-                  Check policies on when and where you can present project 
-                  results, including for undergraduate projects, MA theses or 
-                  dissertations, or conduct secondary analyses and spin-off projects. 
-                  Look for any required permissions or conditions, including 
-                  restrictions while data collection is ongoing.
+                  of participation include training in areas such as Open Science 
+                  workflows, opportunities to contribute to conference presentations 
+                  or press releases, and networking. Some BTS projects also offer 
+                  limited funding to participating laboratories, although this is less common.
+            </li>
+            <li>
+              <strong>Are there any restrictions on using or presenting the work?</strong>
+                Check policies on when and where you can present project 
+                results, including for undergraduate projects, MA theses or 
+                dissertations, or conduct secondary analyses and spin-off projects. 
+                Look for any required permissions or conditions, including 
+                restrictions while data collection is ongoing.
+          </li>
+          <li>
+            <strong>Are there any additional expectations that apply to collaborators?</strong>
+                Look for documents such as network mission and values statements, 
+                codes of conduct, collaboration agreements, and governance or 
+                membership guidelines to understand how the team operates and 
+                what is expected of its members. Identify the project’s or 
+                network’s underlying values, as these may shape how decisions 
+                are made throughout the research process.
+          </li>
+          <li>
+            <strong>How can I stay informed about future opportunities?</strong>
+                Consider signing up for the network's mailing list, listserv, 
+                or other communication channels (e.g., Slack, Zulip) to receive 
+                announcements about new projects and opportunities to contribute.
+          </li>
+        </ul>
+        <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;"> 
+           Once you understand what the opportunity involves, it will be helpful 
+          to weigh the potential benefits and costs of different roles and levels 
+          of involvement before deciding whether and how you and/or your group 
+          might participate<a href="https://doi.org/10.1177/17456916221082970">[2]</a>,
+          <a href="https://doi.org/10.1037/cap0000216">[3]</a>.
+        </p>
+        <br>
+        <h2 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
+          For PIs Considering Participation by their Lab
+        </h2>
+        <ul>
+          <li>
+            <strong> Consider whether the research question and approach align with 
+              your (and your lab’s) interests and priorities. </strong>
+          </li>
+          <li>
+            <strong> What can your lab realistically commit given the timeframe? </strong>
+            <ul>
+              <li> Consider the expertise and resources you could contribute, 
+              including access to relevant participant populations, a feasible 
+              recruitment target, and your ability to meet the project’s 
+              data collection timeline or deadlines.
               </li>
-              <li>
-              <strong>Are there any additional expectations that apply to collaborators?</strong>
-                 Look for documents such as network mission and values statements, 
-                  codes of conduct, collaboration agreements, and governance or 
-                  membership guidelines to understand how the team operates and 
-                  what is expected of its members. Identify the project’s or 
-                  network’s underlying values, as these may shape how decisions 
-                  are made throughout the research process.
-              </li>
-              <li>
-              <strong>How can I stay informed about future opportunities?</strong>
-                  Consider signing up for the network's mailing list, listserv, 
-                  or other communication channels (e.g., Slack, Zulip) to receive 
-                  announcements about new projects and opportunities to contribute.
+              <li> Check staffing, equipment, participant payments, and 
+              ethics requirements, alongside available project support.
               </li>
             </ul>
-          </p>
-          <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;"> 
-            Once you understand what the opportunity involves, it will be helpful 
-            to weigh the potential benefits and costs of different roles and levels 
-            of involvement before deciding whether and how you and/or your group 
-            might participate<a href="https://doi.org/10.1177/17456916221082970">[2]</a>,
-            <a href="https://doi.org/10.1037/cap0000216">[3]</a>.
-          </p>
-          <br>
-          <h2 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
-            For PIs Considering Participation by their Lab
-          </h2>
-          <ul>
-            <li>
-              <strong> Consider whether the research question and approach align with 
-               your (and your lab’s) interests and priorities. </strong>
-            </li>
-            <li>
-            <strong> What can your lab realistically commit given the timeframe? </strong>
-              <ul>
-                <li> Consider the expertise and resources you could contribute, 
-                including access to relevant participant populations, a feasible 
-                recruitment target, and your ability to meet the project’s 
-                data collection timeline or deadlines.
-                </li>
-                <li> Check staffing, equipment, participant payments, and 
-                ethics requirements, alongside available project support.
-                </li>
-              </ul>
-            </li>
-            <li>
-            <strong> How will your lab members be involved, benefited and supported? </strong>
+          </li>
+          <li>
+          <strong> How will your lab members be involved, benefited and supported? </strong>
               <ul>
                 <li> Discuss students’ interests, availability, and supervision needs.
                 </li>
@@ -845,8 +845,10 @@ title: Beginner Resources
                     policies may also determine when you can access data,
                     present findings, or pursue follow-up research.
                   </p>
-                </div> <!--- closing card --->
+                </div> <!-- closing card -->
+              </div> <!-- closing costs card set -->
           </details>
+        </ul>
         </div> <!--- closing getting involved --->
         <!--- tools --->
         <div style="width: 100%; display: flex; flex-direction: column; gap: 20px; align-items: stretch; margin-bottom: 40px;">
