@@ -496,7 +496,7 @@ title: Beginner Resources
               Getting Involved in BTS and OS
             </h2>
           </div> <!-- close header teal --->
-          <p style="margin-left: 30px; margin-bottom: 5px">You do not need to start a new Big Team 
+          <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;">You do not need to start a new Big Team 
           Science project to get involved. Start by exploring existing collaborations 
           in your research area. Joining one can help you contribute to ongoing 
           research, gain experience with large-scale collaboration, strengthen 
@@ -505,7 +505,7 @@ title: Beginner Resources
             <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
             <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
           </p>
-          <p style="margin-left: 30px;">Big Team Science initiatives differ in 
+          <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;">Big Team Science initiatives differ in 
             how researchers can get involved. Some teams recruit by invitation 
             or based on specific expertise, while 
             others welcome collaborators across career stages, institutions, 
