@@ -132,13 +132,15 @@ title: Beginner Resources
               How has BTS been implemented across different research fields?
             </h3>
             <br>
-            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch;">
+            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); 
+            gap: 20px; align-items: stretch;">
               <!--- Card 1: Neuroscience --->
               <div class="card card-lighteryellow">
                 <p class="text-align: center">
                   <strong> Neuroscience </strong>
                   <br>
-                  <a href="https://www.cell.com/neuron/fulltext/S0896-6273(16)30720-6">(Koch & Jones, 2016)</a>
+                  <a href="https://www.cell.com/neuron/fulltext/S0896-6273(16)30720-6">
+                  (Koch & Jones, 2016)</a>
                 </p>
               </div> <!--- closing card 1 --->
               <!--- Card 2: Conservation --->
@@ -170,13 +172,15 @@ title: Beginner Resources
         </div> <!--- close block -->
         <br>
       <!--- WHAT IS OS & BTS --->
-        <div id="WhatisOSrelatestoBTS?" style="display: width: 100%; flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 40px;">
+        <div id="WhatisOSrelatestoBTS?" style="display: width: 100%; flex; gap: 20px; 
+        align-items: flex-start; flex-wrap: wrap; margin-bottom: 40px;">
           <div class="header-teal">
             <h2 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
               What is Open Science and How does it relate to BTS?
             </h2>
             </div> <!--- closing header teal --->
-              <div class="flex-container" style="display:flex; gap:30px; flex-wrap:wrap; align-items:flex-start;">
+              <div class="flex-container" style="display:flex; gap:30px; flex-wrap:wrap; 
+              align-items:flex-start;">
               <!--- left column --->
               <div style="flex:1; min-width:300px;">
                 <!--- text --->
@@ -185,7 +189,8 @@ title: Beginner Resources
                     method of conducting research in which practices, processes, 
                     and results are transparent and accessible to the public 
                     <a href="https://science.gc.ca/site/science/en/open-science">[10]</a>,
-                    Open Science practices are commonly incorporated into BTS to support transparency, reproducibility, and collaboration across large, distributed research teams
+                    Open Science practices are commonly incorporated into BTS to support 
+                    transparency, reproducibility, and collaboration across large, distributed research teams
                     <a href="https://www.google.com/url?q=https://doi.org/10.1098/rsos.230235&sa=D&source=docs&ust=1793152546976917&usg=AOvVaw3BlziuQYZD5IKJyF2iz5Dx">[1]</a>, 
                     <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>
                   </p>
@@ -194,14 +199,17 @@ title: Beginner Resources
                     <summary style="margin-left: 30px;"><i>Resources</i></summary>
                     <br>
                     <ul>
-                      <li><a href="https://science.gc.ca/site/science/en/open-science" target="_blank">What is Open Science? <i>(Government of Canada)</i></a><br>
+                      <li><a href="https://science.gc.ca/site/science/en/open-science" 
+                      target="_blank">What is Open Science? <i>(Government of Canada)</i></a><br>
                         Defines open science, while offering an overview of its 
                         lifecycle and influence on Canadian legislation.
                       </li>
-                      <li><a href="https://www.springernature.com/gp/open-science/about/benefits" target="_blank">Benefits of Open Science <i>(Springer Nature)</i></a><br>
+                      <li><a href="https://www.springernature.com/gp/open-science/about/benefits" 
+                      target="_blank">Benefits of Open Science <i>(Springer Nature)</i></a><br>
                         Provides a concise list of the advantages of open science.
                       </li>
-                      <li><a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" target="_blank">What are the Core Principles of OS? <i>(Bertram et al., 2023)</i></a><br>
+                      <li><a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" 
+                      target="_blank">What are the Core Principles of OS? <i>(Bertram et al., 2023)</i></a><br>
                         Offers examples for how open science can be implemented 
                         throughout the research lifecycle.
                       </li>
@@ -316,12 +324,15 @@ title: Beginner Resources
                                 </details>
                               <br>
                               <li><strong>FAIR Data</strong></li>
-                                  FAIR data is <b>F</b>indable, <b>A</b>ccessible, <b>I</b>nteroperable, and <b>R</b>eusable
+                                  FAIR data is <b>F</b>indable, <b>A</b>ccessible, 
+                                  <b>I</b>nteroperable, and <b>R</b>eusable
                                 <details>
                                   <summary><i>Resources</i></summary>
                                     <ul>
-                                      <li><a href="https://www.go-fair.org/fair-principles/" target="_blank">FAIR Principles (GO FAIR) </a></li>
-                                      <li><a href="https://www.nature.com/articles/sdata201618" target="_blank"> The FAIR Guiding Principles for Scientific Data Management and Stewardship</a></li>
+                                      <li><a href="https://www.go-fair.org/fair-principles/" 
+                                      target="_blank">FAIR Principles (GO FAIR) </a></li>
+                                      <li><a href="https://www.nature.com/articles/sdata201618" 
+                                      target="_blank"> The FAIR Guiding Principles for Scientific Data Management and Stewardship</a></li>
                                     </ul>
                                 </details>
                               <br>
@@ -329,8 +340,10 @@ title: Beginner Resources
                                 <details>
                                   <summary><i>Resources</i></summary>
                                     <ul>
-                                      <li><a href="https://credit.niso.org/" target="_blank">CRediT (Contributor Roles Taxonomy)</a></li>
-                                      <li><a href="https://rollercoaster.shinyapps.io/tenzing/" target="_blank">tenzing: Documenting contributorship with CRediT</a></li>
+                                      <li><a href="https://credit.niso.org/" target="_blank">
+                                      CRediT (Contributor Roles Taxonomy)</a></li>
+                                      <li><a href="https://rollercoaster.shinyapps.io/tenzing/" 
+                                      target="_blank">tenzing: Documenting contributorship with CRediT</a></li>
                                     </ul>
                                 </details>
                               <br>
