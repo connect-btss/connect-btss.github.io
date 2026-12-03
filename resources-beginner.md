@@ -75,9 +75,9 @@ title: Beginner Resources
           </div> <!--- closing header teal --->
           <br>
           <div id="whatisbts" class="sidebar-subheading">
-            <h2 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+            <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
               What is BTS and why is it important?
-            </h2>
+            </h3>
             <p style="margin-left: 30px;">
               Big Team Science (BTS) brings together large groups of researchers 
               to pool their expertise and resources around a shared research goal 
@@ -128,9 +128,9 @@ title: Beginner Resources
           </div> <!--- close id --->
           <br>
           <div id="acrossfields" class="sidebar-subheading">
-            <h2 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+            <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
               How has BTS been implemented across different research fields?
-            </h2>
+            </h3>
             <br>
             <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch;">
               <!--- Card 1: Neuroscience --->
@@ -436,9 +436,9 @@ title: Beginner Resources
                 </ul>
               </div> <!--- closing credibility --->
               <div id="generalizability" class="sidebar-subheading">
-                <h2 style="margin-bottom:0;margin-top:0;color:#364362;margin-left: 30px;">
+                <h3 style="margin-bottom:0;margin-top:0;color:#364362;margin-left: 30px;">
                   Generalizability and Representativeness
-                </h2>
+                </h3>
                 <p style="margin-left: 30px;">
                    Generalizability refers to the extent to which findings derived 
                    from a sample apply beyond that sample. Representativeness 
@@ -514,9 +514,9 @@ title: Beginner Resources
             <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
             <a href="https://doi.org/10.1177/2515245918797607">[4]</a>.
           </p>
-          <h2 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
+          <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             Things to Check and Consider Before Committing
-          </h2>
+          </h3>
           <p style="margin-left: 50px; margin-bottom:0; margin-top:0;">
             If you find a specific project or network that interests you, the 
             checklist below can help you decide whether, and how you or your 
@@ -582,9 +582,9 @@ title: Beginner Resources
           <a href="https://doi.org/10.1037/cap0000216">[3]</a>.
         </p>
         <br>
-        <h2 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
+        <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
           For PIs Considering Participation by their Lab
-        </h2>
+        </h3>
         <ul>
           <li>
             <strong> Consider whether the research question and approach align with 
@@ -738,9 +738,9 @@ title: Beginner Resources
                 </details>
             </li>
           </ul>
-          <h2 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
+          <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             For Students and Trainees Considering Joining
-          </h2>
+          </h3>
           <ul>
             <li>
               <strong> What relevant skills do I have? </strong>
