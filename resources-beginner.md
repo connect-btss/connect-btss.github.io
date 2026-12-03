@@ -505,7 +505,6 @@ title: Beginner Resources
             <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
             <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
           </p>
-          <br>
           <p style="margin-left: 30px;">Big Team Science initiatives differ in 
             how researchers can get involved. Some teams recruit by invitation 
             or based on specific expertise, while 
