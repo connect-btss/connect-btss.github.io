@@ -1469,10 +1469,10 @@ table {
   width: 250px;
   box-sizing: border-box;
   margin-left: -30px; /* Moves sidebar left; adjust as needed */
-  background-color: #364362;
+  background-color: #FFFFFF;
   padding: 20px;
   border-radius: 10px;
-  box-shadow: -5px -5px #FEC51D;
+  box-shadow: -5px -5px #364362;
   font-family: 'Open Sans', sans-serif;
 }
 
