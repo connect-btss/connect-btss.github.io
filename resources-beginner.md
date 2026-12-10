@@ -74,7 +74,6 @@ title: Beginner Resources
   }
 }
 
-
 /* Main section headings */
 
 .beginner-section-heading {
@@ -163,6 +162,103 @@ title: Beginner Resources
   }
 }
 
+/* Open Science and its relationship to BTS */
+.bts-os-section {
+  margin-bottom: 40px;
+}
+
+.bts-os-content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.bts-os-text {
+  flex: 1 1 300px;
+  min-width: 0;
+}
+
+.bts-os-description {
+  color: #364362;
+  line-height: 1.7;
+  margin: 0 0 20px 0;
+}
+
+.bts-os-section a {
+  color: #087fa5;
+}
+
+.bts-os-section a:hover {
+  color: #391F7B;
+}
+
+.bts-os-resources {
+  color: #364362;
+  line-height: 1.6;
+  background: #f4f7fb;
+  border-left: 4px solid #0CA6D6;
+  border-radius: 8px;
+  padding: 14px 18px;
+}
+
+.bts-os-resources summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #364362;
+}
+
+.bts-os-resources ul {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.bts-os-resources li {
+  margin-bottom: 14px;
+}
+
+.bts-os-resources li:last-child {
+  margin-bottom: 0;
+}
+
+.bts-os-resources li p {
+  margin: 4px 0 0 0;
+}
+
+.bts-os-image {
+  flex: 1 1 250px;
+  min-width: 0;
+  text-align: center;
+}
+
+.bts-os-image img {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.bts-os-source {
+  color: #68758c;
+  font-size: 0.85rem;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .bts-os-content {
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .bts-os-image {
+    flex-basis: 100%;
+  }
+}
+
+</style>
 
 <!-- PAGE INTRODUCTION -->
 <section class="beginner-hero">
