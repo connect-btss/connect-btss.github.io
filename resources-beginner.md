@@ -532,12 +532,12 @@ title: Beginner Resources
           <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             Things to Check and Consider Before Committing
           </h3>
-          <p style="margin-left: 50px; margin-bottom:0; margin-top:0;">
+          <p style="margin-left: 30px; margin-bottom:0; margin-top:0;">
             If you find a specific project or network that interests you, the 
             checklist below can help you decide whether, and how you or your 
             lab might participate:
           </p>
-          <ul style="margin-left: 50px; margin-top: 0; margin-bottom: 0;">
+          <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
             <li>
                 <strong>Is the project open to new collaborators?</strong>
                    Look at the project webpage, manual, or online community 
@@ -589,7 +589,7 @@ title: Beginner Resources
                 announcements about new projects and opportunities to contribute.
           </li>
         </ul>
-        <p style="margin-left: 50px; margin-bottom:5px; margin-top:0;"> 
+        <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;"> 
            Once you understand what the opportunity involves, it will be helpful 
           to weigh the potential benefits and costs of different roles and levels 
           of involvement before deciding whether and how you and/or your group 
@@ -600,7 +600,7 @@ title: Beginner Resources
         <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
           For PIs Considering Participation by their Lab
         </h3>
-        <ul style="margin-left: 50px; margin-top: 0; margin-bottom: 0;">
+        <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
           <li>
             <strong> Consider whether the research question and approach align with 
               your (and your lab’s) interests and priorities. </strong>
@@ -756,7 +756,7 @@ title: Beginner Resources
           <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             For Students and Trainees Considering Joining
           </h3>
-          <ul style="margin-left: 50px; margin-top: 0; margin-bottom: 0;">
+          <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
             <li>
               <strong> What relevant skills do I have? </strong>
               Consider whether you have skills or experience in areas that would 
