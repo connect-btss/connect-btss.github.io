@@ -756,7 +756,7 @@ title: Beginner Resources
           <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             For Students and Trainees Considering Joining
           </h3>
-          <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
+          <ul style="margin-left: 330px; margin-top: 0; margin-bottom: 0;">
             <li>
               <strong> What relevant skills do I have? </strong>
               Consider whether you have skills or experience in areas that would 
@@ -784,7 +784,7 @@ title: Beginner Resources
             </li>
           <details>
             <summary style="margin-left: 30px;">
-              Click to expand
+              Click here to learn more about benefits and costs
             </summary>
               <h3 style="margin-bottom:0; margin-top:0; color:#FFFFFF;">
                 Consider the Benefits and Costs
