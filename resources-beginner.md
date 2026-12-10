@@ -330,18 +330,18 @@ title: Beginner Resources
   margin: 0 0 18px;
 }
 
-.bts-involvement-content ul {
+.bts-involvement-content > ul {
   color: #364362;
   line-height: 1.7;
   padding-left: 24px;
   margin: 0 0 22px;
 }
 
-.bts-involvement-content li {
+.bts-involvement-content > ul > li {
   margin-bottom: 14px;
 }
 
-.bts-involvement-content li:last-child {
+.bts-involvement-content > ul > li:last-child {
   margin-bottom: 0;
 }
 
@@ -890,7 +890,7 @@ title: Beginner Resources
       checklist below can help you decide whether, and how you or your 
       lab might participate:
     </p>
-    <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
+    <ul>
       <li>
           <strong>Is the project open to new collaborators?</strong>
              Look at the project webpage, manual, or online community 
@@ -952,7 +952,7 @@ title: Beginner Resources
   <h3 class="bts-involvement-subheading">
     For PIs Considering Participation by their Lab
   </h3>
-  <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
+  <ul>
     <li>
       <strong> Consider whether the research question and approach align with 
         your (and your lab’s) interests and priorities. </strong>
@@ -1108,7 +1108,7 @@ title: Beginner Resources
     <h3 class="bts-involvement-subheading">
       For Students and Trainees Considering Joining
     </h3>
-    <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
+    <ul>
       <li>
         <strong> What relevant skills do I have? </strong>
         Consider whether you have skills or experience in areas that would 
