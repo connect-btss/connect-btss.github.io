@@ -3,11 +3,6 @@ layout: page
 title: Getting started with Big Team and Open Science
 ---
 
-/* Keep the page content at a comfortable reading width */
-.container-md {
-  max-width: 2000px;
-}
-
 <style>
 /* INTRODUCTION / HERO SECTION */
 .beginner-hero {
