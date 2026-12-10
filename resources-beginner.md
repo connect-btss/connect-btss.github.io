@@ -789,9 +789,9 @@ title: Beginner Resources
               <h3 style="margin-bottom:0; margin-top:0; color:#FFFFFF;">
                 Consider the Benefits and Costs
               </h3>
-              <h3 style="margin-left: 30px;">
+              <h4 style="margin-left: 30px;">
                 Potential benefits
-              </h3>
+              </h4>
               <div class="bts-comparison">
                 <div class="bts-card bts-benefit">
                   <h3>Build research skills</h3>
@@ -828,9 +828,9 @@ title: Beginner Resources
                   </p>
                 </div> <!--- closing card --->
               </div> <!--- closing card set --->
-              <h3 style="margin-left: 30px;">
+              <h4 style="margin-left: 30px;">
                 Potential costs and challenges
-              </h3>
+              </h4>
               <div class="bts-comparison bts-costs">
                 <div class="bts-card bts-cost">
                   <h3>Time and workload</h3>
