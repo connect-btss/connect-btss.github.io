@@ -1595,16 +1595,12 @@ html {
 @media (max-width: 768px) {
   .side-index {
     position: relative;
-    top: auto;
-    width: 100%;
-    flex: none;
-    margin-left: 0;
-    margin-bottom: 20px;
+    width: 190px;
+    flex: 0 0 190px;
 }
 
   main.content {
     width: 100%;
-    min-width: 0;
   }
 
   body > div {
