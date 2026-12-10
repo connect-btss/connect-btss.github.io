@@ -161,12 +161,12 @@ title: Beginner Resources
               </a>
             </li>
             <li>
-              <a href="#forstudents">
+              <a href="#forstudents" class="sidebar-subheading">
                 For Students and Trainees Considering Joining
               </a>
             </li>
           </ul>
-        <a href="#intrototools">
+        <a href="#intrototools" class="sidebar-subheading">
           Introduction to Tools for BTS and OS 
         </a>
     </aside>
