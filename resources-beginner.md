@@ -778,7 +778,7 @@ title: Beginner Resources
               check both the project’s policies and your program’s requirements.
             </li>
             <li>
-              <strong> What skills do I want to develop? </strong>
+              <strong> Consider the benefits and costs of committing </strong>
               Joining a BTS groups can pose several potential benefits and costs 
               that are important for you to consider before joining.
             </li>
