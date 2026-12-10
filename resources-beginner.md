@@ -151,7 +151,7 @@ title: Beginner Resources
               Representativeness </a>
             </li>
           </ul>
-        <a href="#gettinginvolved">
+        <a href="#gettinginvolved" class="sidebar-subheading">
           Getting Involved in BTS and OS
         </a>
           <ul>
@@ -161,7 +161,7 @@ title: Beginner Resources
               </a>
             </li>
             <li>
-              <a href="#forstudents" class="sidebar-subheading">
+              <a href="#forstudents">
                 For Students and Trainees Considering Joining
               </a>
             </li>
