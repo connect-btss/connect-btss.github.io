@@ -93,6 +93,24 @@ title: Beginner Resources
   line-height: 1.35;
 }
 
+/* Introduction to Big Team Science */
+.bts-subsection {
+  padding: 0 20px;
+}
+
+.bts-subheading {
+  color: #364362;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+}
+
+.bts-description {
+  color: #364362;
+  line-height: 1.7;
+  margin: 0 0 18px 0;
+}
+
 </style>
 
 
@@ -179,11 +197,11 @@ title: Beginner Resources
       <h2>Introduction to Big Team Science (BTS)</h2>
     </div>
     <br>
-    <div id="whatisbts" class="sidebar-subheading">
-      <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+    <div id="whatisbts" class="bts-subsection">
+      <h3 class="bts-subheading">
         What is BTS and why is it important?
       </h3>
-      <p style="margin-left: 30px;">
+      <p class="bts-description">
         Big Team Science (BTS) brings together large groups of researchers 
         to pool their expertise and resources around a shared research goal 
         <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
