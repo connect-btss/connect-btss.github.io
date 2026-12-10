@@ -537,7 +537,7 @@ title: Beginner Resources
             checklist below can help you decide whether, and how you or your 
             lab might participate:
           </p>
-          <ul style="margin-top: 0; margin-bottom: 0;">
+          <ul style="margin-left: 50px; margin-top: 0; margin-bottom: 0;">
             <li>
                 <strong>Is the project open to new collaborators?</strong>
                    Look at the project webpage, manual, or online community 
