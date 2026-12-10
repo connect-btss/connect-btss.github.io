@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Getting started with Big Team and Open Science
+title: Beginner Resources
 ---
 
 <style>
