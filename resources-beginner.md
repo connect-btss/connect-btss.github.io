@@ -293,6 +293,27 @@ title: Beginner Resources
   margin-bottom: 18px;
 }
 
+/* Challenges: nested subsections */
+.bts-challenge-topic {
+  margin: 24px 0 30px;
+}
+
+.bts-challenge-topic h3 {
+  color: #0CA6D6;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.bts-challenge-topic p {
+  color: #364362;
+  line-height: 1.7;
+  margin: 0 0 16px;
+}
+
+.bts-challenge-topic details {
+  margin-top: 14px;
+}
 
 </style>
 
@@ -563,7 +584,7 @@ title: Beginner Resources
             Transparency makes research processes, decisions, and outputs 
             more visible and accessible to others.
           </p>
-          <details>
+          <details class="bts-os-resources">
             <summary style="margin-left: 30px;">
               Click to expand
             </summary>
@@ -607,7 +628,7 @@ title: Beginner Resources
                       <tr><td><strong>Output</strong></td><td>Public preregistration document.</td><td>Peer-reviewed journal article.</td>
                       </tr>
                     </table>
-                    <details>
+                    <details class="bts-os-resources">
                       <summary><i>Resources</i></summary>
                       <br>
                         <ul>
@@ -623,7 +644,7 @@ title: Beginner Resources
                     <li><strong>FAIR Data</strong></li>
                         FAIR data is <b>F</b>indable, <b>A</b>ccessible, 
                         <b>I</b>nteroperable, and <b>R</b>eusable
-                      <details>
+                      <details class="bts-os-resources">
                         <summary><i>Resources</i></summary>
                           <ul>
                             <li><a href="https://www.go-fair.org/fair-principles/" 
@@ -634,7 +655,7 @@ title: Beginner Resources
                       </details>
                     <br>
                     <li><strong>Authorship / Contribution Reporting</strong></li>
-                      <details>
+                      <details class="bts-os-resources">
                         <summary><i>Resources</i></summary>
                           <ul>
                             <li><a href="https://credit.niso.org/" target="_blank">
@@ -647,7 +668,7 @@ title: Beginner Resources
                     <li><strong>Collaboration Agreements</strong></li>
                         Collaboration agreements are documents that 
                         transparently outline the terms of a joint project
-                      <details>
+                      <details class="bts-os-resources">
                         <summary><i>Resources</i></summary>  
                           <ul>
                             <li><a href="https://guides.lib.vt.edu/teamscience/TeamCollaborationAgreements" target="_blank">Science of Team Science Resources for Collaboration Agreements</a> (Virginia Tech University Libraries)</li>
@@ -674,7 +695,7 @@ title: Beginner Resources
             data, while reproducibility examines whether reported results 
             can be regenerated from the original data and analytic workflow.
           </p>
-          <details>
+          <details class="bts-os-resources">
             <summary style="margin-left: 30px;">
               Click to expand
             </summary>
@@ -712,7 +733,7 @@ title: Beginner Resources
                     </tr>
                   </table>
                   <br>  
-                  <details>
+                  <details class="bts-os-resources">
                     <summary style="margin-left: 30px;"><i>Resources</i></summary>
                       <ul>
                         <li><a href="https://www.aje.com/arc/why-is-replication-in-research-important" target="_blank">Why is Replication in Research Important? (American Journal Experts)</a><br>
@@ -755,7 +776,7 @@ title: Beginner Resources
          concerns the extent to which a sample reflects characteristics 
          of the population relevant to the research question.
       </p>
-      <details>
+      <details class="bts-os-resources">
         <summary style="margin-left: 30px;">
           Click to expand
         </summary>
