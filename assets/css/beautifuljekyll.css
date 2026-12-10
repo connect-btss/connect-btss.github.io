@@ -1465,58 +1465,66 @@ table {
 .side-index {
   position: sticky;
   top: 20px;
-  flex: 0 0 250px;
-  width: 250px;
+  flex: 0 0 190px;
+  width: 190px;
   box-sizing: border-box;
   margin-left: -30px; /* Moves sidebar left; adjust as needed */
-  background-color: #F1F1F1;
-  padding: 20px;
-  border-radius: 10px;
-  box-shadow: -5px -5px #364362;
+  background-color: #FFFFFF;
+  padding: 18px 14px;
+  border-radius: 12px;
+  border-left: 5px solid #0CA6D6;
+  box-shadow:  0 3px 12px rgba(54, 67, 98, 0.10);
   font-family: 'Open Sans', sans-serif;
 }
 
 .side-index h2 {
   color: #364362;
+  font-size: 20px;
+  font-weight: 700;
   margin-top: 0;
+  margin-bottom: 18px;
 }
 
 .side-index ul {
-  list-style-type: none;
-  padding-left: 0;
+  list-style: none;
+  padding-left: 12px;
+  margin-top: 8px;
+  margin-bottom: 18px;
 }
 
 .side-index li {
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
-/* Regular sidebar links */
-.side-index a {
-  color: #000000;
-  text-decoration: none;
-  font-size: 14px; /* Smaller regular text */
-  line-height: 1.4;
-}
-
-.side-index a:hover {
-  color: #FEC51D;
-}
-
-/* subheadings */
+/* main sidebar links */
 .side-index .sidebar-subheading {
-  display: block;
+   display: block;
   color: #364362;
-  font-size: 13px;
+  font-size: 14px;
   font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  margin-top: 22px;
+  line-height: 1.45;
+  margin-top: 18px;
   margin-bottom: 8px;
   text-decoration: none;
+  transition: color 0.2s ease;
 }
 
-.side-index .sidebar-subheading:hover {
-  color: #FEC51D;
+/* Subtopic links */
+
+.side-index ul a {
+  display: block;
+  color: #46536B;
+  font-size: 13px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Hover effects */
+
+.side-index a:hover {
+  color: #0CA6D6;
+  text-decoration: underline;
 }
 
 html {
@@ -1587,12 +1595,16 @@ html {
 @media (max-width: 768px) {
   .side-index {
     position: relative;
+    top: auto;
     width: 100%;
     flex: none;
-  }
+    margin-left: 0;
+    margin-bottom: 20px;
+}
 
   main.content {
     width: 100%;
+    min-width: 0;
   }
 
   body > div {

@@ -1,14 +1,126 @@
 ---
 layout: page
-title: Beginner Resources
+title: Getting started with Big Team and Open Science
 ---
 
-<style>
+/* Keep the page content at a comfortable reading width */
 .container-md {
   max-width: 2000px;
 }
+
+<style>
+/* INTRODUCTION / HERO SECTION */
+.beginner-hero {
+  background: #364362;
+  color: #ffffff;
+  padding: 48px 45px;
+  border-radius: 16px;
+  margin: 30px 0;
+}
+
+.beginner-label {
+  display: inline-block;
+  background: #FEC51D;
+  color: #364362;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  border-radius: 30px;
+  margin-bottom: 18px;
+}
+
+.beginner-hero h1 {
+  color: #ffffff;
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 18px 0;
+}
+
+.beginner-hero p {
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 750px;
+  margin-bottom: 25px;
+}
+
+.beginner-hero-link {
+  display: inline-block;
+  background: #FEC51D;
+  color: #364362 !important;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.beginner-hero-link:hover {
+  background: #ffffff;
+  color: #364362 !important;
+  text-decoration: none;
+}
+
+/* Make the introduction responsive on smaller screens */
+@media (max-width: 600px) {
+  .beginner-hero {
+    padding: 30px 24px;
+  }
+
+  .beginner-hero h1 {
+    font-size: 29px;
+  }
+
+  .beginner-hero p {
+    font-size: 16px;
+  }
+}
+
+
+/* Main section headings */
+
+.beginner-section-heading {
+  background-color: #364362;
+  color: #FFFFFF;
+  padding: 16px 22px;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.beginner-section-heading h2 {
+  color: #FFFFFF;
+  font-size: 23px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.35;
+}
+
 </style>
 
+
+<!-- PAGE INTRODUCTION -->
+<section class="beginner-hero">
+
+  <span class="beginner-label">BEGINNER RESOURCES</span>
+
+  <h1>Getting started with Big Team and Open Science</h1>
+
+  <p>
+    Curious about Big Team Science and Open Science?
+    This resource guide introduces the key concepts, explains
+    why they matter, and helps you explore ways to get involved.
+    Whether you're a student, trainee, researcher, or principal
+    investigator, there's something here to help you get started.
+  </p>
+
+  <a href="#introductiontoBTS" class="beginner-hero-link">
+    Explore the resources &rarr;
+  </a>
+
+</section>
 
 > If you would like to suggest a resource for this list, please fill out our [CONNECT Big Team Science Resource form](https://airtable.com/appMCLqgWxKrCa1Ga/pagaHZD8u1pHS6FHm/form)
 
@@ -18,9 +130,9 @@ title: Beginner Resources
 > [View advanced resources]({{site.baseurl}}/resources-advanced)
 -->
 
-<div style="display: flex; gap:20px; align-items:flex-start; width:100%"> <!-- setting the page for sidebar and content -->
+<div markdown="0" style="display: flex; gap:20px; align-items:flex-start; width:100%"> <!-- setting the page for sidebar and content -->
   <!--- SIDEBAR -->
-    <aside class="side-index" style="flex:0 0 190px; min-width: 0;">
+    <aside class="side-index">
       <h2>Contents</h2>
         <a href="#introductiontoBTS" class="sidebar-subheading">Introduction to BTS</a> 
           <ul>
@@ -44,96 +156,94 @@ title: Beginner Resources
               Representativeness </a>
             </li>
           </ul>
-        <a href="#gettinginvolved" class="sidebar-subheading">
+        <a href="#gettinginvolved">
           Getting Involved in BTS and OS
         </a>
           <ul>
             <li> 
-              <a href="#thingstocheck" class="siderbar-subheading">
+              <a href="#thingstocheck">
                 Things to Check and Consider Before Joining
               </a>
             </li>
             <li>
-              <a href="#forstudents" class="siderbar-subheading">
+              <a href="#forstudents">
                 For Students and Trainees Considering Joining
               </a>
             </li>
           </ul>
-        <a href="#intrototools" class="sidebar-subheading">
+        <a href="#intrototools">
           Introduction to Tools for BTS and OS 
         </a>
     </aside>
 
   <!-- PAGE CONTENT -->
-    <main class="content" style="flex:1 1 0; min-width:0; width:0;">
-      <!-- BIG TEAM SCIENCE -->
-        <div id="introductiontoBTS">
-          <div  class="header-teal">
-            <h2 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
-              Introduction to Big Team Science (BTS)
-            </h2>
-          </div> <!--- closing header teal --->
-          <br>
-          <div id="whatisbts" class="sidebar-subheading">
-            <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
-              What is BTS and why is it important?
-            </h3>
-            <p style="margin-left: 30px;">
-              Big Team Science (BTS) brings together large groups of researchers 
-              to pool their expertise and resources around a shared research goal 
-              <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
-               <a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Fcap0000216">[2]</a>. 
-               By pooling expertise and resources, these collaborations can 
-              undertake studies that may be difficult for a single research 
-               team to conduct alone 
-              <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
-              <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>,
-              <a href="https://journals.sagepub.com/doi/10.1177/2515245918797607">[4]</a>.
-              In psychology and related fields, BTS has grown alongside Open 
-              Science as a complementary approach to addressing challenges 
-              related to research credibility and generalizability
-              <a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Fcap0000216">[2]</a>, 
-              <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>,
-              <a href="https://journals.sagepub.com/doi/10.1177/2515245918797607">[4]</a>
-            </p> 
-            <details>
-              <summary style="margin-left: 30px;"><i>Resources</i></summary>
-                <div style="margin-left: 30px;">
-                <br>
-                  <ul>
-                    <li>
-                      <a href="https://www.nature.com/articles/d41586-022-00150-2" target="_blank">
-                      Building up Big Team Science 
-                      <i>(Coles et al., 2022)</i>
-                      </a>
-                      <br>
-                      Provides an overview of BTS, as well as recommendations for 
-                      expanding collaborative research.
-                    </li>
-                    <br>
-                    <li><a href="https://doi.org/10.1177/17456916221082970" target="_blank">
-                      Benefits, Barriers, and Risks of Big Team Science 
-                      <i>(Forscher et al., 2023)</i>
-                      </a> 
-                      <i>(<a href="https://doi.org/10.31234/osf.io/2mdxh" target="_blank">Preprint</a>)
-                      </i>
-                      <br>
-                      This work highlights the importance of BTS and how it can 
-                      propel research to tackle issues of reproducibility and 
-                      transparency while also discussing its drawbacks.
-                    </li>
-                  </ul>
-                </div> <!--- closing collapsible --->
-            </details>
-          </div> <!--- close id --->
-          <br>
-          <div id="acrossfields" class="sidebar-subheading">
-            <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
-              How has BTS been implemented across different research fields?
-            </h3>
+  <main class="content" style="flex:1 1 0; min-width:0; width:0;">
+  <!-- BIG TEAM SCIENCE -->
+  <div id="introductiontoBTS">
+    <div class="beginner-section-heading">
+      <h2>Introduction to Big Team Science (BTS)</h2>
+    </div>
+    <br>
+    <div id="whatisbts" class="sidebar-subheading">
+      <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+        What is BTS and why is it important?
+      </h3>
+      <p style="margin-left: 30px;">
+        Big Team Science (BTS) brings together large groups of researchers 
+        to pool their expertise and resources around a shared research goal 
+        <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
+        <a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Fcap0000216">[2]</a>. 
+        By pooling expertise and resources, these collaborations can 
+        undertake studies that may be difficult for a single research 
+        team to conduct alone 
+        <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
+        <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>,
+        <a href="https://journals.sagepub.com/doi/10.1177/2515245918797607">[4]</a>.
+        In psychology and related fields, BTS has grown alongside Open 
+        Science as a complementary approach to addressing challenges 
+        related to research credibility and generalizability
+        <a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Fcap0000216">[2]</a>, 
+        <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>,
+        <a href="https://journals.sagepub.com/doi/10.1177/2515245918797607">[4]</a>
+      </p> 
+      <details>
+      <summary style="margin-left: 30px;"><i>Resources</i></summary>
+        <div style="margin-left: 30px;">
+        <br>
+          <ul>
+            <li>
+              <a href="https://www.nature.com/articles/d41586-022-00150-2" target="_blank">
+                Building up Big Team Science 
+                <i>(Coles et al., 2022)</i>
+              </a>
+              <br>
+              Provides an overview of BTS, as well as recommendations for 
+              expanding collaborative research.
+            </li>
             <br>
-            <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); 
-            gap: 20px; align-items: stretch;">
+            <li><a href="https://doi.org/10.1177/17456916221082970" target="_blank">
+              Benefits, Barriers, and Risks of Big Team Science 
+              <i>(Forscher et al., 2023)</i>
+              </a> 
+              <i>(<a href="https://doi.org/10.31234/osf.io/2mdxh" target="_blank">Preprint</a>)
+              </i>
+              <br>
+              This work highlights the importance of BTS and how it can 
+              propel research to tackle issues of reproducibility and 
+              transparency while also discussing its drawbacks.
+            </li>
+          </ul>
+        </div> <!--- closing collapsible --->
+      </details>
+    </div> <!--- close id --->
+    <br>
+    <div id="acrossfields" class="sidebar-subheading">
+      <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+        How has BTS been implemented across different research fields?
+      </h3>
+    <br>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); 
+      gap: 20px; align-items: stretch;">
               <!--- Card 1: Neuroscience --->
               <div class="card card-lighteryellow">
                 <p class="text-align: center">
@@ -908,8 +1018,9 @@ title: Beginner Resources
               <a href="https://www.datacamp.com/tutorial/github-and-git" target="_blank" rel="noopener noreferrer">DataCamp Introduction to GitHub</a>
             </li>
           </ul>
-        </div> <!--- closing flex -->
-    </div> <!--- closing main content flex --->  
+      </div> <!--- closing flex -->
+  </main>
+</div> <!--- closing outer sidebar and content container --->  
 
 <div id="resource-popup" class="resource-popup">
   <button id="close-popup" class="popup-close">&times;</button>
