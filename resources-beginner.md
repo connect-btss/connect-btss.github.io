@@ -25,8 +25,8 @@ title: Beginner Resources
         <a href="#introductiontoBTS" class="sidebar-subheading">Introduction to BTS</a> 
           <ul>
             <li>
-              <a href="#acrossfields"> <strong> How has BTS been implemented across 
-              different research fields? </strong></a>
+              <a href="#acrossfields"> How has BTS been implemented across 
+              different research fields?</a>
             </li>
           </ul>
         <a href="#WhatisOSrelatestoBTS?" class="sidebar-subheading">
@@ -37,11 +37,11 @@ title: Beginner Resources
         </a>
           <ul>
             <li>
-              <a href="#credibility"> <strong> Credibility </strong> </a>
+              <a href="#credibility"> Credibility </a>
             </li>
             <li>
-              <a href="#generalizability"> <strong> Generalizability and 
-              Representativeness </strong> </a>
+              <a href="#generalizability"> Generalizability and 
+              Representativeness </a>
             </li>
           </ul>
         <a href="#gettinginvolved" class="sidebar-subheading">
