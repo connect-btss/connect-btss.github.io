@@ -315,6 +315,43 @@ title: Beginner Resources
   margin-top: 14px;
 }
 
+/* GETTING INVOLVED */
+.bts-involvement-section {
+  margin-bottom: 50px;
+}
+
+.bts-involvement-content {
+  padding: 0 20px;
+}
+
+.bts-involvement-content p {
+  color: #364362;
+  line-height: 1.7;
+  margin: 0 0 18px;
+}
+
+.bts-involvement-content ul {
+  color: #364362;
+  line-height: 1.7;
+  padding-left: 24px;
+  margin: 0 0 22px;
+}
+
+.bts-involvement-content li {
+  margin-bottom: 14px;
+}
+
+.bts-involvement-content li:last-child {
+  margin-bottom: 0;
+}
+
+.bts-involvement-subheading {
+  color: #364362;
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin: 28px 0 12px;
+}
+
 </style>
 
 <!-- PAGE INTRODUCTION -->
@@ -820,368 +857,367 @@ title: Beginner Resources
       </details>
     </div> <!-- closing generalizability --->
   <br>
-        <!---- closing challenges section --->
-        <!--- getting involved in BTS --->
-        <div id="gettinginvolved" style="width: 100%; display: flex; flex-direction: 
-        column; gap: 20px; align-items: stretch; margin-bottom: 20px;">
-          <div class="header-teal">
-            <h2 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
-              Getting Involved in BTS and OS
-            </h2>
-          </div> <!-- close header teal --->
-          <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;">You do not need to start a new Big Team 
-          Science project to get involved. Start by exploring existing collaborations 
-          in your research area. Joining one can help you contribute to ongoing 
-          research, gain experience with large-scale collaboration, strengthen 
-          your Open Science skills, and connect with researchers who share your 
-          interests 
-            <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
-            <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
-          </p>
-          <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;">Big Team Science initiatives differ in 
-            how researchers can get involved. Some teams recruit by invitation 
-            or based on specific expertise, while 
-            others welcome collaborators across career stages, institutions, 
-            disciplines, and locations. Even within open networks, individual projects 
-            may accept new collaborators only at certain stages of the research process
-            <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
-            <a href="https://doi.org/10.1177/2515245918797607">[4]</a>.
-          </p>
-          <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
-            Things to Check and Consider Before Committing
-          </h3>
-          <p style="margin-left: 30px; margin-bottom:0; margin-top:0;">
-            If you find a specific project or network that interests you, the 
-            checklist below can help you decide whether, and how you or your 
-            lab might participate:
-          </p>
-          <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
-            <li>
-                <strong>Is the project open to new collaborators?</strong>
-                   Look at the project webpage, manual, or online community 
-                  (e.g., Slack, Zulip) to learn more about its current status 
-                  <a href="#">[18]</a>.
-            </li>
-            <li>
-               <strong>What kinds of contributions are needed?</strong>
-                  Look for opportunities to contribute, such as study design, 
-                  materials development, translation, data collection, analysis, 
-                  writing, or project coordination. Check the project’s participation 
-                  guidelines, lab manual, or Collaboration Agreement to understand 
-                  responsibilities, timelines, ethics requirements, and other 
-                  expectations.
-            </li>
-            <li>
-              <strong>How will my participation be recognized/remunerated?</strong>
-                  Review the project’s authorship or contribution guidelines, 
-                  including any Collaboration Agreement, to understand the 
-                  minimum contribution required for authorship, how many authors 
-                  may be included from each laboratory or group, and whether 
-                  contribution levels affect author order. Other potential benefits 
-                  of participation include training in areas such as Open Science 
-                  workflows, opportunities to contribute to conference presentations 
-                  or press releases, and networking. Some BTS projects also offer 
-                  limited funding to participating laboratories, although this is less common.
-            </li>
-            <li>
-              <strong>Are there any restrictions on using or presenting the work?</strong>
-                Check policies on when and where you can present project 
-                results, including for undergraduate projects, MA theses or 
-                dissertations, or conduct secondary analyses and spin-off projects. 
-                Look for any required permissions or conditions, including 
-                restrictions while data collection is ongoing.
+  <!---- closing challenges section --->
+  <!--- getting involved in BTS --->
+  <div id="gettinginvolved" class="bts-involvement-section">
+    <div class="beginner-section-heading">
+      <h2>Getting Involved in BTS and OS</h2>
+    </div>
+  <div class="bts-involvement-content">
+    <p> You do not need to start a new Big Team 
+      Science project to get involved. Start by exploring existing collaborations 
+      in your research area. Joining one can help you contribute to ongoing 
+      research, gain experience with large-scale collaboration, strengthen 
+      your Open Science skills, and connect with researchers who share your 
+      interests 
+        <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
+        <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
+    </p>
+    <p>Big Team Science initiatives differ in 
+      how researchers can get involved. Some teams recruit by invitation 
+      or based on specific expertise, while 
+      others welcome collaborators across career stages, institutions, 
+      disciplines, and locations. Even within open networks, individual projects 
+      may accept new collaborators only at certain stages of the research process
+      <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
+      <a href="https://doi.org/10.1177/2515245918797607">[4]</a>.
+    </p>
+    <h3 class="bts-involvement-subheading">
+      Things to Check and Consider Before Committing
+    </h3>
+    <p style="margin-left: 30px; margin-bottom:0; margin-top:0;">
+      If you find a specific project or network that interests you, the 
+      checklist below can help you decide whether, and how you or your 
+      lab might participate:
+    </p>
+    <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
+      <li>
+          <strong>Is the project open to new collaborators?</strong>
+             Look at the project webpage, manual, or online community 
+            (e.g., Slack, Zulip) to learn more about its current status 
+            <a href="#">[18]</a>.
+      </li>
+      <li>
+         <strong>What kinds of contributions are needed?</strong>
+            Look for opportunities to contribute, such as study design, 
+            materials development, translation, data collection, analysis, 
+            writing, or project coordination. Check the project’s participation 
+            guidelines, lab manual, or Collaboration Agreement to understand 
+            responsibilities, timelines, ethics requirements, and other 
+            expectations.
+      </li>
+      <li>
+        <strong>How will my participation be recognized/remunerated?</strong>
+            Review the project’s authorship or contribution guidelines, 
+            including any Collaboration Agreement, to understand the 
+            minimum contribution required for authorship, how many authors 
+            may be included from each laboratory or group, and whether 
+            contribution levels affect author order. Other potential benefits 
+            of participation include training in areas such as Open Science 
+            workflows, opportunities to contribute to conference presentations 
+            or press releases, and networking. Some BTS projects also offer 
+            limited funding to participating laboratories, although this is less common.
+      </li>
+      <li>
+        <strong>Are there any restrictions on using or presenting the work?</strong>
+          Check policies on when and where you can present project 
+          results, including for undergraduate projects, MA theses or 
+          dissertations, or conduct secondary analyses and spin-off projects. 
+          Look for any required permissions or conditions, including 
+          restrictions while data collection is ongoing.
+    </li>
+    <li>
+      <strong>Are there any additional expectations that apply to collaborators?</strong>
+          Look for documents such as network mission and values statements, 
+          codes of conduct, collaboration agreements, and governance or 
+          membership guidelines to understand how the team operates and 
+          what is expected of its members. Identify the project’s or 
+          network’s underlying values, as these may shape how decisions 
+          are made throughout the research process.
+    </li>
+    <li>
+      <strong>How can I stay informed about future opportunities?</strong>
+          Consider signing up for the network's mailing list, listserv, 
+          or other communication channels (e.g., Slack, Zulip) to receive 
+          announcements about new projects and opportunities to contribute.
+    </li>
+  </ul>
+  <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;"> 
+     Once you understand what the opportunity involves, it will be helpful 
+    to weigh the potential benefits and costs of different roles and levels 
+    of involvement before deciding whether and how you and/or your group 
+    might participate<a href="https://doi.org/10.1177/17456916221082970">[2]</a>,
+    <a href="https://doi.org/10.1037/cap0000216">[3]</a>.
+  </p>
+  <h3 class="bts-involvement-subheading">
+    For PIs Considering Participation by their Lab
+  </h3>
+  <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
+    <li>
+      <strong> Consider whether the research question and approach align with 
+        your (and your lab’s) interests and priorities. </strong>
+    </li>
+    <li>
+      <strong> What can your lab realistically commit given the timeframe? </strong>
+      <ul>
+        <li> Consider the expertise and resources you could contribute, 
+        including access to relevant participant populations, a feasible 
+        recruitment target, and your ability to meet the project’s 
+        data collection timeline or deadlines.
+        </li>
+        <li> Check staffing, equipment, participant payments, and 
+        ethics requirements, alongside available project support.
+        </li>
+      </ul>
+    </li>
+    <li>
+    <strong> How will your lab members be involved, benefited and supported? </strong>
+        <ul>
+          <li> Discuss students’ interests, availability, and supervision needs.
           </li>
-          <li>
-            <strong>Are there any additional expectations that apply to collaborators?</strong>
-                Look for documents such as network mission and values statements, 
-                codes of conduct, collaboration agreements, and governance or 
-                membership guidelines to understand how the team operates and 
-                what is expected of its members. Identify the project’s or 
-                network’s underlying values, as these may shape how decisions 
-                are made throughout the research process.
+          <li> Consider opportunities for learning, meaningful 
+          participation, mentorship, and recognition, and whether the 
+          work can support their research or degree requirements.
           </li>
-          <li>
-            <strong>How can I stay informed about future opportunities?</strong>
-                Consider signing up for the network's mailing list, listserv, 
-                or other communication channels (e.g., Slack, Zulip) to receive 
-                announcements about new projects and opportunities to contribute.
+          <li> Consider how responsibilities and credit will be 
+          distributed among lab members, particularly when students 
+          contribute substantially to the project.
           </li>
         </ul>
-        <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;"> 
-           Once you understand what the opportunity involves, it will be helpful 
-          to weigh the potential benefits and costs of different roles and levels 
-          of involvement before deciding whether and how you and/or your group 
-          might participate<a href="https://doi.org/10.1177/17456916221082970">[2]</a>,
-          <a href="https://doi.org/10.1037/cap0000216">[3]</a>.
-        </p>
-        <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
-          For PIs Considering Participation by their Lab
-        </h3>
-        <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
-          <li>
-            <strong> Consider whether the research question and approach align with 
-              your (and your lab’s) interests and priorities. </strong>
-          </li>
-          <li>
-            <strong> What can your lab realistically commit given the timeframe? </strong>
-            <ul>
-              <li> Consider the expertise and resources you could contribute, 
-              including access to relevant participant populations, a feasible 
-              recruitment target, and your ability to meet the project’s 
-              data collection timeline or deadlines.
-              </li>
-              <li> Check staffing, equipment, participant payments, and 
-              ethics requirements, alongside available project support.
-              </li>
-            </ul>
-          </li>
-          <li>
-          <strong> How will your lab members be involved, benefited and supported? </strong>
-              <ul>
-                <li> Discuss students’ interests, availability, and supervision needs.
-                </li>
-                <li> Consider opportunities for learning, meaningful 
-                participation, mentorship, and recognition, and whether the 
-                work can support their research or degree requirements.
-                </li>
-                <li> Consider how responsibilities and credit will be 
-                distributed among lab members, particularly when students 
-                contribute substantially to the project.
-                </li>
-              </ul>
-            </li>
-            <li>
-              <strong> Consider the benefits and costs of committing: </strong>
-              <details>
-                <summary style="margin-left: 40px;">
-                  Click here to learn more about benefits and costs
-                </summary>
-                  <h4 style="margin-left: 30px;">
-                      Potential Benefits
-                    </h4>
-                  <div class="bts-comparison">
-                    <div class="bts-card bts-benefit">
-                      <h3>Expanding your reach</h3>
-                      <p>
-                        Contribute to research beyond the capacity of a single 
-                        lab by drawing on larger, more diverse samples and broader 
-                        methodological expertise to address questions across 
-                        populations and contexts.
-                      </p>
-                    </div> <!--- closing card --->
-                    <div class="bts-card bts-benefit">
-                      <h3>Expand your network</h3>
-                      <p>
-                        Build connections with researchers beyond your usual 
-                        disciplinary, institutional, and geographic networks, 
-                        and learn from their perspectives and expertise.
-                      </p>
-                    </div> <!--- closing card --->
-                    <div class="bts-card bts-benefit">
-                      <h3> Strengthening skills</h3>
-                      <p>
-                        Develop methodological and open-science skills for yourself 
-                        and your lab members while strengthening your lab’s research 
-                        practices.
-                      </p>
-                    </div> <!--- closing card --->
-                    <div class="bts-card bts-benefit">
-                      <h3>Open Science Commitment</h3>
-                      <p>
-                        Model your commitment to Open Science and collaboration 
-                        to your trainees.
-                      </p>
-                    </div> <!--- closing card --->
-                    <div class="bts-card bts-benefit">
-                      <h3>Recognition</h3>
-                      <p>
-                        Gain recognition for research contributions made by you 
-                        and your lab members.
-                      </p>
-                    </div> <!--- closing card --->
-                    <div class="bts-card bts-benefit">
-                      <h3>Visibility</h3>
-                      <p>
-                       Increase the visibility of your lab and your trainees.
-                      </p>
-                    </div> <!--- closing card --->
-                  </div> <!--- closing card set --->
-                  <h4 style="margin-left: 30px;">
-                    Potential costs and challenges
-                  </h4>
-                  <div class="bts-comparison bts-costs">
-                    <div class="bts-card bts-cost">
-                      <h3>Time and workload</h3>
-                      <p>
-                        Depending on the project and your lab’s role, participation 
-                        may require additional <strong> time and resources </strong> 
-                        for coordination (e.g., meetings to clarify procedures 
-                        and timelines), documentation (e.g., recording local 
-                        procedures and deviations from the shared protocol), 
-                        and administrative and data-management tasks (e.g., ethics applications, 
-                        formatting data to meet shared standards, and data submission). 
-                        <strong>The workload may be difficult to predict and can 
-                        exceed initial expectations. </strong>
-                      </p>
-                    </div> <!--- closing card --->
-                    <div class="bts-card bts-cost">
-                      <h3>A need to adapt</h3>
-                      <p>
-                        Participation will likely require adapting your lab’s 
-                        usual procedures to align with shared protocols, data 
-                        standards, and open-science practices, which also requires 
-                        additional training, preparation, and ethical approval.
-                      </p>
-                    </div> <!--- closing card --->
-                    <div class="bts-card bts-cost">
-                      <h3>Understand the limits of independence</h3>
-                      <p>
-                        Individual labs may have less control over research 
-                        questions, methods, and timelines than in independent 
-                        projects. Large-team collaboration can also involve 
-                        disagreements, uneven workloads and changing responsibilities.
-                      </p>
-                    </div> <!--- closing card --->
-                    <div class="bts-card bts-cost">
-                      <h3>Impact on students</h3>
-                      <p>
-                        Participation can reduce your/your students’ time for 
-                        independent projects, and collaborative contributions may 
-                        be valued differently in hiring, promotion, or funding 
-                        evaluations.<strong> Recognition and credit within the collaboration 
-                        may also vary depending on the project’s authorship and 
-                        contribution policies. </strong>
-                      </p>
-                    </div> <!--- closing card --->
-                    <div class="bts-card bts-cost">
-                      <h3>Timeline</h3>
-                      <p>
-                        BTS projects may take several years to produce 
-                        publications, with progress partly dependent on other 
-                        collaborators. Joining early may offer more opportunities 
-                        to shape or lead the work, but may also involve more work 
-                        and a longer, less predictable commitment. Consider 
-                        whether the timeline fits your lab’s research plans, 
-                        students’ degree timelines, and career priorities, and 
-                        whether your lab can sustain its commitment.
-                      </p>
-                    </div> <!--- closing card --->
-                  </div> <!--- closing card set --->
-                </details>
-            </li>
-          </ul>
-          <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
-            For Students and Trainees Considering Joining
-          </h3>
-          <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
-            <li>
-              <strong> What relevant skills do I have? </strong>
-              Consider whether you have skills or experience in areas that would 
-              be useful to the project, such as writing documentation, coding in 
-              R, community building, or science communication.
-            </li>
-            <li>
-              <strong> What skills do I want to develop? </strong>
-              If you are developing a skill and want more practice, ask whether 
-              there are opportunities to contribute with guidance or mentorship 
-              from more experienced collaborators.
-            </li>
-            <li>
-              <strong> Have I discussed it with my supervisor? </strong>
-              Discuss potential benefits, expected workload, and fit with your 
-              other research commitments. Clarify who would provide supervision 
-              or mentorship and whether you would need lab resources or approval 
-              to participate. If you hope to use the work toward your degree, 
-              check both the project’s policies and your program’s requirements.
-            </li>
-            <li>
-              <strong> Consider the benefits and costs of committing </strong>
-              Joining a BTS groups can pose several potential benefits and costs 
-              that are important for you to consider before joining.
-            </li>
-          <details>
-            <summary style="margin-left: 30px;">
-              Click here to learn more about benefits and costs
-            </summary>
-              <h3 style="margin-bottom:0; margin-top:0; color:#FFFFFF;">
-                Consider the Benefits and Costs
-              </h3>
-              <h4 style="margin-left: 30px;">
-                Potential benefits
+      </li>
+      <li>
+        <strong> Consider the benefits and costs of committing: </strong>
+        <details>
+          <summary style="margin-left: 40px;">
+            Click here to learn more about benefits and costs
+          </summary>
+            <h4 style="margin-left: 30px;">
+                Potential Benefits
               </h4>
-              <div class="bts-comparison">
-                <div class="bts-card bts-benefit">
-                  <h3>Build research skills</h3>
-                  <p>
-                    Contribute to a large collaborative study, tackle questions
-                    beyond the scope of one lab, and develop new research skills
-                    and open-science practices.
-                  </p>
-                </div> <!--- closing card --->
-                <div class="bts-card bts-benefit">
-                  <h3>Expand your network</h3>
-                  <p>
-                    Learn from researchers across disciplines and cultures,
-                    connect with peers and mentors, and build relationships
-                    that may lead to future collaborations.
-                  </p>
-                </div> <!--- closing card --->
-                <div class="bts-card bts-benefit">
-                  <h3>Gain recognition</h3>
-                  <p>
-                    Build a record of your research contributions and,
-                    depending on your contributions and the project's policies,
-                    potentially earn authorship or develop a thesis, dissertation,
-                    or related research project.
-                  </p>
-                </div> <!--- closing card --->
-                <div class="bts-card bts-benefit">
-                  <h3>Grow as a researcher</h3>
-                  <p>
-                    Gain experience working in a large research team, build
-                    confidence and a sense of belonging in the research community,
-                    and prepare to take on greater responsibility or lead a BTS
-                    project or subproject in the future.
-                  </p>
-                </div> <!--- closing card --->
-              </div> <!--- closing card set --->
-              <h4 style="margin-left: 30px;">
-                Potential costs and challenges
-              </h4>
-              <div class="bts-comparison bts-costs">
-                <div class="bts-card bts-cost">
-                  <h3>Time and workload</h3>
-                  <p>
-                    BTS participation requires time alongside coursework,
-                    degree requirements, and independent research. Learning
-                    unfamiliar methods and workflows can add to your workload,
-                    which may be greater than you initially expect.
-                  </p>
-                </div> <!--- closing card --->
-                <div class="bts-card bts-cost">
-                  <h3>Plan for longer timelines</h3>
-                  <p>
-                    Publications and other CV-worthy outputs may take several
-                    years to emerge. Joining early can offer more opportunities
-                    to learn and gain research experience, but may also involve
-                    a longer and less predictable commitment. Consider how the
-                    project's timeline aligns with your degree plans, graduation
-                    requirements, and application deadlines.
-                  </p>
-                </div> <!--- closing card --->
-                <div class="bts-card bts-cost">
-                  <h3>Understand the limits of independence</h3>
-                  <p>
-                    Research questions and methods may already be established,
-                    leaving less room to influence project decisions. Project
-                    policies may also determine when you can access data,
-                    present findings, or pursue follow-up research.
-                  </p>
-                </div> <!-- closing card -->
-              </div> <!-- closing costs card set -->
+            <div class="bts-comparison">
+              <div class="bts-card bts-benefit">
+                <h3>Expanding your reach</h3>
+                <p>
+                  Contribute to research beyond the capacity of a single 
+                  lab by drawing on larger, more diverse samples and broader 
+                  methodological expertise to address questions across 
+                  populations and contexts.
+                </p>
+              </div> <!--- closing card --->
+              <div class="bts-card bts-benefit">
+                <h3>Expand your network</h3>
+                <p>
+                  Build connections with researchers beyond your usual 
+                  disciplinary, institutional, and geographic networks, 
+                  and learn from their perspectives and expertise.
+                </p>
+              </div> <!--- closing card --->
+              <div class="bts-card bts-benefit">
+                <h3> Strengthening skills</h3>
+                <p>
+                  Develop methodological and open-science skills for yourself 
+                  and your lab members while strengthening your lab’s research 
+                  practices.
+                </p>
+              </div> <!--- closing card --->
+              <div class="bts-card bts-benefit">
+                <h3>Open Science Commitment</h3>
+                <p>
+                  Model your commitment to Open Science and collaboration 
+                  to your trainees.
+                </p>
+              </div> <!--- closing card --->
+              <div class="bts-card bts-benefit">
+                <h3>Recognition</h3>
+                <p>
+                  Gain recognition for research contributions made by you 
+                  and your lab members.
+                </p>
+              </div> <!--- closing card --->
+              <div class="bts-card bts-benefit">
+                <h3>Visibility</h3>
+                <p>
+                 Increase the visibility of your lab and your trainees.
+                </p>
+              </div> <!--- closing card --->
+            </div> <!--- closing card set --->
+            <h4 style="margin-left: 30px;">
+              Potential costs and challenges
+            </h4>
+            <div class="bts-comparison bts-costs">
+              <div class="bts-card bts-cost">
+                <h3>Time and workload</h3>
+                <p>
+                  Depending on the project and your lab’s role, participation 
+                  may require additional <strong> time and resources </strong> 
+                  for coordination (e.g., meetings to clarify procedures 
+                  and timelines), documentation (e.g., recording local 
+                  procedures and deviations from the shared protocol), 
+                  and administrative and data-management tasks (e.g., ethics applications, 
+                  formatting data to meet shared standards, and data submission). 
+                  <strong>The workload may be difficult to predict and can 
+                  exceed initial expectations. </strong>
+                </p>
+              </div> <!--- closing card --->
+              <div class="bts-card bts-cost">
+                <h3>A need to adapt</h3>
+                <p>
+                  Participation will likely require adapting your lab’s 
+                  usual procedures to align with shared protocols, data 
+                  standards, and open-science practices, which also requires 
+                  additional training, preparation, and ethical approval.
+                </p>
+              </div> <!--- closing card --->
+              <div class="bts-card bts-cost">
+                <h3>Understand the limits of independence</h3>
+                <p>
+                  Individual labs may have less control over research 
+                  questions, methods, and timelines than in independent 
+                  projects. Large-team collaboration can also involve 
+                  disagreements, uneven workloads and changing responsibilities.
+                </p>
+              </div> <!--- closing card --->
+              <div class="bts-card bts-cost">
+                <h3>Impact on students</h3>
+                <p>
+                  Participation can reduce your/your students’ time for 
+                  independent projects, and collaborative contributions may 
+                  be valued differently in hiring, promotion, or funding 
+                  evaluations.<strong> Recognition and credit within the collaboration 
+                  may also vary depending on the project’s authorship and 
+                  contribution policies. </strong>
+                </p>
+              </div> <!--- closing card --->
+              <div class="bts-card bts-cost">
+                <h3>Timeline</h3>
+                <p>
+                  BTS projects may take several years to produce 
+                  publications, with progress partly dependent on other 
+                  collaborators. Joining early may offer more opportunities 
+                  to shape or lead the work, but may also involve more work 
+                  and a longer, less predictable commitment. Consider 
+                  whether the timeline fits your lab’s research plans, 
+                  students’ degree timelines, and career priorities, and 
+                  whether your lab can sustain its commitment.
+                </p>
+              </div> <!--- closing card --->
+            </div> <!--- closing card set --->
           </details>
-        </ul>
-        </div> <!--- closing getting involved --->
+      </li>
+    </ul>
+    <h3 class="bts-involvement-subheading">
+      For Students and Trainees Considering Joining
+    </h3>
+    <ul style="margin-left: 30px; margin-top: 0; margin-bottom: 0;">
+      <li>
+        <strong> What relevant skills do I have? </strong>
+        Consider whether you have skills or experience in areas that would 
+        be useful to the project, such as writing documentation, coding in 
+        R, community building, or science communication.
+      </li>
+      <li>
+        <strong> What skills do I want to develop? </strong>
+        If you are developing a skill and want more practice, ask whether 
+        there are opportunities to contribute with guidance or mentorship 
+        from more experienced collaborators.
+      </li>
+      <li>
+        <strong> Have I discussed it with my supervisor? </strong>
+        Discuss potential benefits, expected workload, and fit with your 
+        other research commitments. Clarify who would provide supervision 
+        or mentorship and whether you would need lab resources or approval 
+        to participate. If you hope to use the work toward your degree, 
+        check both the project’s policies and your program’s requirements.
+      </li>
+      <li>
+        <strong> Consider the benefits and costs of committing </strong>
+        Joining a BTS groups can pose several potential benefits and costs 
+        that are important for you to consider before joining.
+      </li>
+    <details>
+      <summary style="margin-left: 30px;">
+        Click here to learn more about benefits and costs
+      </summary>
+        <h3 style="margin-bottom:0; margin-top:0; color:#FFFFFF;">
+          Consider the Benefits and Costs
+        </h3>
+        <h4 style="margin-left: 30px;">
+          Potential benefits
+        </h4>
+        <div class="bts-comparison">
+          <div class="bts-card bts-benefit">
+            <h3>Build research skills</h3>
+            <p>
+              Contribute to a large collaborative study, tackle questions
+              beyond the scope of one lab, and develop new research skills
+              and open-science practices.
+            </p>
+          </div> <!--- closing card --->
+          <div class="bts-card bts-benefit">
+            <h3>Expand your network</h3>
+            <p>
+              Learn from researchers across disciplines and cultures,
+              connect with peers and mentors, and build relationships
+              that may lead to future collaborations.
+            </p>
+          </div> <!--- closing card --->
+          <div class="bts-card bts-benefit">
+            <h3>Gain recognition</h3>
+            <p>
+              Build a record of your research contributions and,
+              depending on your contributions and the project's policies,
+              potentially earn authorship or develop a thesis, dissertation,
+              or related research project.
+            </p>
+          </div> <!--- closing card --->
+          <div class="bts-card bts-benefit">
+            <h3>Grow as a researcher</h3>
+            <p>
+              Gain experience working in a large research team, build
+              confidence and a sense of belonging in the research community,
+              and prepare to take on greater responsibility or lead a BTS
+              project or subproject in the future.
+            </p>
+          </div> <!--- closing card --->
+        </div> <!--- closing card set --->
+        <h4 style="margin-left: 30px;">
+          Potential costs and challenges
+        </h4>
+        <div class="bts-comparison bts-costs">
+          <div class="bts-card bts-cost">
+            <h3>Time and workload</h3>
+            <p>
+              BTS participation requires time alongside coursework,
+              degree requirements, and independent research. Learning
+              unfamiliar methods and workflows can add to your workload,
+              which may be greater than you initially expect.
+            </p>
+          </div> <!--- closing card --->
+          <div class="bts-card bts-cost">
+            <h3>Plan for longer timelines</h3>
+            <p>
+              Publications and other CV-worthy outputs may take several
+              years to emerge. Joining early can offer more opportunities
+              to learn and gain research experience, but may also involve
+              a longer and less predictable commitment. Consider how the
+              project's timeline aligns with your degree plans, graduation
+              requirements, and application deadlines.
+            </p>
+          </div> <!--- closing card --->
+          <div class="bts-card bts-cost">
+            <h3>Understand the limits of independence</h3>
+            <p>
+              Research questions and methods may already be established,
+              leaving less room to influence project decisions. Project
+              policies may also determine when you can access data,
+              present findings, or pursue follow-up research.
+            </p>
+          </div> <!-- closing card -->
+        </div> <!-- closing costs card set -->
+    </details>
+  </ul>
+  </div> <!-- closing bts-involvement-content -->
+</div> <!-- closing gettinginvolved -->
         <!--- tools --->
         <div style="width: 100%; display: flex; flex-direction: column; gap: 20px; align-items: stretch; margin-bottom: 40px;">
           <div id="intrototools" class="header-teal">
