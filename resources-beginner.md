@@ -449,8 +449,8 @@ title: Beginner Resources
   <br>
   <!--- WHAT IS OS & BTS --->
   <div id="WhatisOSrelatestoBTS?" class="bts-os-section">
-  <div class="header-teal">
-    <h2 class="bts-os-title">
+  <div class="beginner-section-heading">
+    <h2>
       What is Open Science and How does it relate to BTS?
     </h2>
   </div>
