@@ -885,7 +885,7 @@ title: Beginner Resources
     <h3 class="bts-involvement-subheading">
       Things to Check and Consider Before Committing
     </h3>
-    <p style="margin-left: 30px; margin-bottom:0; margin-top:0;">
+    <p>
       If you find a specific project or network that interests you, the 
       checklist below can help you decide whether, and how you or your 
       lab might participate:
@@ -942,7 +942,7 @@ title: Beginner Resources
           announcements about new projects and opportunities to contribute.
     </li>
   </ul>
-  <p style="margin-left: 30px; margin-bottom:5px; margin-top:0;"> 
+  <p> 
      Once you understand what the opportunity involves, it will be helpful 
     to weigh the potential benefits and costs of different roles and levels 
     of involvement before deciding whether and how you and/or your group 
@@ -1218,52 +1218,52 @@ title: Beginner Resources
   </ul>
   </div> <!-- closing bts-involvement-content -->
 </div> <!-- closing gettinginvolved -->
-        <!--- tools --->
-        <div style="width: 100%; display: flex; flex-direction: column; gap: 20px; align-items: stretch; margin-bottom: 40px;">
-          <div id="intrototools" class="header-teal">
-            <h2 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
-              Introduction to Tools for BTS and OS
-            </h2>
-          </div>
-          <ul>
-            <li>
-              <strong>Repository:</strong> An online archive for the storage of 
-              digital objects including research outputs, manuscripts, analysis 
-              code, and/or data (Lonsdorf, 2026).
-            </li>
-            <li>
-              <strong>Data Sharing:</strong> A collection of practices, data, 
-              and technologies that make research outputs accessible and reusable 
-              by other researchers (Elsherif et al., 2026).
-            </li>
-            <li>
-              <strong>Open Source Software:</strong> Freely accessible software 
-              that can be used, modified, and distributed by anyone (Open Source Initiative, 2025).
-            </li>
-            <li>
-              <strong>PsychoPy:</strong> Open-source software based on Python used for conducting behavioral experiments
-                (<a href="https://www.psychopy.org/" target="_blank" rel="noopener noreferrer">Peirce et al., 2019 / PsychoPy</a>).
-            </li>
-            <li>
-              <strong>R / RStudio:</strong> R is a programming language for statistical 
-              computing, and RStudio is an integrated development environment 
-              used for data management, cleaning, and analysis.
-              <br>
-              <a href="https://posit.co/download/rstudio-desktop/" target="_blank" rel="noopener noreferrer">Beginner’s Guide to RStudio</a> |
-              <a href="https://posit.co/resources/cheatsheets/" target="_blank" rel="noopener noreferrer">Posit Cheatsheets</a>
-            </li>
-            <li>
-              <strong>GitHub:</strong> A cloud-based platform that allows developers 
-              and researchers to collaborate, store, and share code—especially useful 
-              for large-scale projects such as BTS.
-              <br>
-              <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> |
-              <a href="https://guides.github.com/" target="_blank" rel="noopener noreferrer">Guide to Using GitHub</a> |
-              <a href="https://www.datacamp.com/tutorial/github-and-git" target="_blank" rel="noopener noreferrer">DataCamp Introduction to GitHub</a>
-            </li>
-          </ul>
-      </div> <!--- closing flex -->
-  </div> <!--- closing outer sidebar and content container --->  
+      <!--- tools --->
+      <div style="width: 100%; display: flex; flex-direction: column; gap: 20px; align-items: stretch; margin-bottom: 40px;">
+        <div id="intrototools" class="header-teal">
+          <h2 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
+            Introduction to Tools for BTS and OS
+          </h2>
+        </div>
+        <ul>
+          <li>
+            <strong>Repository:</strong> An online archive for the storage of 
+            digital objects including research outputs, manuscripts, analysis 
+            code, and/or data (Lonsdorf, 2026).
+          </li>
+          <li>
+            <strong>Data Sharing:</strong> A collection of practices, data, 
+            and technologies that make research outputs accessible and reusable 
+            by other researchers (Elsherif et al., 2026).
+          </li>
+          <li>
+            <strong>Open Source Software:</strong> Freely accessible software 
+            that can be used, modified, and distributed by anyone (Open Source Initiative, 2025).
+          </li>
+          <li>
+            <strong>PsychoPy:</strong> Open-source software based on Python used for conducting behavioral experiments
+              (<a href="https://www.psychopy.org/" target="_blank" rel="noopener noreferrer">Peirce et al., 2019 / PsychoPy</a>).
+          </li>
+          <li>
+            <strong>R / RStudio:</strong> R is a programming language for statistical 
+            computing, and RStudio is an integrated development environment 
+            used for data management, cleaning, and analysis.
+            <br>
+            <a href="https://posit.co/download/rstudio-desktop/" target="_blank" rel="noopener noreferrer">Beginner’s Guide to RStudio</a> |
+            <a href="https://posit.co/resources/cheatsheets/" target="_blank" rel="noopener noreferrer">Posit Cheatsheets</a>
+          </li>
+          <li>
+            <strong>GitHub:</strong> A cloud-based platform that allows developers 
+            and researchers to collaborate, store, and share code—especially useful 
+            for large-scale projects such as BTS.
+            <br>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> |
+            <a href="https://guides.github.com/" target="_blank" rel="noopener noreferrer">Guide to Using GitHub</a> |
+            <a href="https://www.datacamp.com/tutorial/github-and-git" target="_blank" rel="noopener noreferrer">DataCamp Introduction to GitHub</a>
+          </li>
+        </ul>
+    </div> <!--- closing flex -->
+</div> <!--- closing outer sidebar and content container --->  
 
 <div id="resource-popup" class="resource-popup">
   <button id="close-popup" class="popup-close">&times;</button>
