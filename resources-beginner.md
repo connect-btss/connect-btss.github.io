@@ -600,7 +600,7 @@ title: Beginner Resources
         <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
           For PIs Considering Participation by their Lab
         </h3>
-        <ul>
+        <ul style="margin-left: 50px; margin-top: 0; margin-bottom: 0;">
           <li>
             <strong> Consider whether the research question and approach align with 
               your (and your lab’s) interests and priorities. </strong>
@@ -756,7 +756,7 @@ title: Beginner Resources
           <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
             For Students and Trainees Considering Joining
           </h3>
-          <ul>
+          <ul style="margin-left: 50px; margin-top: 0; margin-bottom: 0;">
             <li>
               <strong> What relevant skills do I have? </strong>
               Consider whether you have skills or experience in areas that would 
