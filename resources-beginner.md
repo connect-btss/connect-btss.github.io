@@ -1044,7 +1044,6 @@ title: Beginner Resources
         <details class="bts-os-resources bts-involvement-details">
           <summary>Click here to learn more about benefits and costs</summary>
             Click here to learn more about benefits and costs
-          </summary>
             <h4 style="margin-left: 30px;">
                 Potential Benefits
               </h4>
@@ -1191,7 +1190,6 @@ title: Beginner Resources
     <details class="bts-os-resources bts-involvement-details">
       <summary>Click here to learn more about benefits and costs</summary>
         Click here to learn more about benefits and costs
-      </summary>
         <h3 style="margin-bottom:0; margin-top:0; color:#FFFFFF;">
           Consider the Benefits and Costs
         </h3>
