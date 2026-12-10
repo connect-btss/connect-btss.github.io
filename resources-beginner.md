@@ -352,6 +352,60 @@ title: Beginner Resources
   margin: 28px 0 12px;
 }
 
+/* BENEFITS AND COSTS */
+.bts-involvement-details {
+  margin: 16px 0 24px;
+}
+
+.bts-involvement-details h4 {
+  color: #364362;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 24px 0 14px;
+}
+
+.bts-comparison {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px 0 28px;
+}
+
+.bts-card {
+  background: #fff;
+  border: 1px solid #dce3ef;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 7px rgba(54,67,98,.08);
+}
+
+.bts-card h3 {
+  color: #364362;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.bts-card p {
+  color: #364362;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.bts-benefit {
+  border-top: 5px solid #0CA6D6;
+}
+
+.bts-cost {
+  border-top: 5px solid #EC4801;
+}
+
+@media(max-width:768px) {
+  .bts-comparison {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 
 <!-- PAGE INTRODUCTION -->
@@ -987,8 +1041,8 @@ title: Beginner Resources
       </li>
       <li>
         <strong> Consider the benefits and costs of committing: </strong>
-        <details>
-          <summary style="margin-left: 40px;">
+        <details class="bts-os-resources bts-involvement-details">
+          <summary>Click here to learn more about benefits and costs</summary>
             Click here to learn more about benefits and costs
           </summary>
             <h4 style="margin-left: 30px;">
@@ -1134,8 +1188,8 @@ title: Beginner Resources
         Joining a BTS groups can pose several potential benefits and costs 
         that are important for you to consider before joining.
       </li>
-    <details>
-      <summary style="margin-left: 30px;">
+    <details class="bts-os-resources bts-involvement-details">
+      <summary>Click here to learn more about benefits and costs</summary>
         Click here to learn more about benefits and costs
       </summary>
         <h3 style="margin-bottom:0; margin-top:0; color:#FFFFFF;">
