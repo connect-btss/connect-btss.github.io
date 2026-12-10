@@ -1014,8 +1014,7 @@ title: Beginner Resources
             </li>
           </ul>
       </div> <!--- closing flex -->
-  </main>
-</div> <!--- closing outer sidebar and content container --->  
+  </div> <!--- closing outer sidebar and content container --->  
 
 <div id="resource-popup" class="resource-popup">
   <button id="close-popup" class="popup-close">&times;</button>
