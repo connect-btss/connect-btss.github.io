@@ -365,34 +365,33 @@ title: Beginner Resources
         <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>,
         <a href="https://journals.sagepub.com/doi/10.1177/2515245918797607">[4]</a>
       </p> 
-      <details>
-      <summary style="margin-left: 30px;"><i>Resources</i></summary>
-        <div style="margin-left: 30px;">
-        <br>
-          <ul>
-            <li>
-              <a href="https://www.nature.com/articles/d41586-022-00150-2" target="_blank">
-                Building up Big Team Science 
-                <i>(Coles et al., 2022)</i>
-              </a>
-              <br>
-              Provides an overview of BTS, as well as recommendations for 
+      <details class="bts-os-resources">
+        <summary>Resources</summary>
+        <ul>
+          <li>
+            <a href="https://www.nature.com/articles/d41586-022-00150-2" target="_blank">
+              Building up Big Team Science <i>(Coles et al., 2022)</i>
+            </a>
+            <p>
+              Provides an overview of BTS, as well as recommendations for
               expanding collaborative research.
-            </li>
-            <br>
-            <li><a href="https://doi.org/10.1177/17456916221082970" target="_blank">
-              Benefits, Barriers, and Risks of Big Team Science 
+            </p>
+          </li>
+          <li>
+            <a href="https://doi.org/10.1177/17456916221082970" target="_blank">
+              Benefits, Barriers, and Risks of Big Team Science
               <i>(Forscher et al., 2023)</i>
-              </a> 
-              <i>(<a href="https://doi.org/10.31234/osf.io/2mdxh" target="_blank">Preprint</a>)
-              </i>
-              <br>
-              This work highlights the importance of BTS and how it can 
-              propel research to tackle issues of reproducibility and 
+            </a>
+            <i>(
+              <a href="https://doi.org/10.31234/osf.io/2mdxh" target="_blank">Preprint</a>
+            )</i>
+            <p>
+              This work highlights the importance of BTS and how it can
+              propel research to tackle issues of reproducibility and
               transparency while also discussing its drawbacks.
-            </li>
-          </ul>
-        </div> <!--- closing collapsible --->
+            </p>
+          </li>
+        </ul>
       </details>
     </div> <!--- close id --->
     <br>
