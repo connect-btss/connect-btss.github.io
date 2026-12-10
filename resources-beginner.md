@@ -1183,11 +1183,10 @@ title: Beginner Resources
         check both the project’s policies and your program’s requirements.
       </li>
       <li>
-        <strong> Consider the benefits and costs of committing </strong>
+        <strong>Consider the benefits and costs of committing</strong>
         Joining a BTS groups can pose several potential benefits and costs 
         that are important for you to consider before joining.
-      </li>
-    <details class="bts-os-resources bts-involvement-details">
+        <details class="bts-os-resources bts-involvement-details">
       <summary>Click here to learn more about benefits and costs</summary>
         Click here to learn more about benefits and costs
         <h4 style="margin-left: 30px;">
@@ -1263,8 +1262,9 @@ title: Beginner Resources
             </p>
           </div> <!-- closing card -->
         </div> <!-- closing costs card set -->
-    </details>
-  </ul>
+        </details>
+      </li>
+    </ul>
   </div> <!-- closing bts-involvement-content -->
 </div> <!-- closing gettinginvolved -->
       <!--- tools --->
