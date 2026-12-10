@@ -163,8 +163,6 @@ title: Beginner Resources
   }
 }
 
-</style>
-
 
 <!-- PAGE INTRODUCTION -->
 <section class="beginner-hero">
@@ -286,7 +284,6 @@ title: Beginner Resources
     flex-basis: 100%;
   }
 }
-
 
 </section>
 
