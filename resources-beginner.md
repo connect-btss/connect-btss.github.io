@@ -111,6 +111,58 @@ title: Beginner Resources
   margin: 0 0 18px 0;
 }
 
+/* Big Team Science: examples across research fields */
+
+.bts-fields-section {
+  padding: 0 20px;
+}
+
+.bts-field-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.bts-field-card {
+  background: #ffffff;
+  border: 1px solid #dce3ef;
+  border-top: 5px solid #0CA6D6;
+  border-radius: 12px;
+  padding: 22px 18px;
+  text-align: center;
+  box-shadow: 0 2px 7px rgba(54, 67, 98, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bts-field-card p {
+  margin: 0;
+  color: #364362;
+  line-height: 1.6;
+}
+
+.bts-field-card strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+  color: #364362;
+}
+
+.bts-field-card a {
+  color: #087fa5;
+  text-decoration: underline;
+}
+
+.bts-field-card a:hover {
+  color: #391F7B;
+}
+
+@media (max-width: 768px) {
+  .bts-field-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 
 
@@ -250,118 +302,116 @@ title: Beginner Resources
       </details>
     </div> <!--- close id --->
     <br>
-    <div id="acrossfields" class="sidebar-subheading">
-      <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+    <div id="acrossfields" class="bts-fields-section">
+      <h3 class="bts-subheading">
         How has BTS been implemented across different research fields?
       </h3>
-    <br>
-    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); 
-      gap: 20px; align-items: stretch;">
-              <!--- Card 1: Neuroscience --->
-              <div class="card card-lighteryellow">
-                <p class="text-align: center">
-                  <strong> Neuroscience </strong>
-                  <br>
-                  <a href="https://www.cell.com/neuron/fulltext/S0896-6273(16)30720-6">
-                  (Koch & Jones, 2016)</a>
-                </p>
-              </div> <!--- closing card 1 --->
-              <!--- Card 2: Conservation --->
-              <div class="card card-lighteryellow">
-                <p class="text-align: center">
-                  <strong> Conservation </strong>
-                  <br>
-                  <a href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2023.1079025/full">(Diffendorfer et al., 2023)</a>
-                </p>
-              </div> <!-- closing card 2 --->
-              <!--- Card 3: Cognitive science --->
-              <div class="card card-lighteryellow">
-                <p class="text-align: center">
-                  <strong> Cognitive Science </strong>
-                  <br>
-                  <a href="https://online.ucpress.edu/collabra/article/12/1/160129/218054/The-Advantage-of-Big-Team-Science-Lessons-Learned">(Vaidis et al., 2026)</a>
-                </p>
-              </div> <!--- closing card 3 --->
-              <!--- Card 4: Canine --->
-              <div class="card card-lighteryellow">
-                <p class="text-align: center">
-                  <strong> Canine Behaviour & Cognition </strong>
-                  <br>
-                  <a href="https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1101&context=cbbbpapers">(Alberghina et al., 2023)</a>
-                </p>
-              </div> <!-- closing card 4 --->
-            </div> <!---- closing grid --->
-           </div> <!--- close id --->
-        </div> <!--- close block -->
-        <br>
-      <!--- WHAT IS OS & BTS --->
-        <div id="WhatisOSrelatestoBTS?" style="display: width: 100%; flex; gap: 20px; 
-        align-items: flex-start; flex-wrap: wrap; margin-bottom: 40px;">
-          <div class="header-teal">
-            <h2 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
-              What is Open Science and How does it relate to BTS?
-            </h2>
-            </div> <!--- closing header teal --->
-              <div class="flex-container" style="display:flex; gap:30px; flex-wrap:wrap; 
-              align-items:flex-start;">
-              <!--- left column --->
-              <div style="flex:1; min-width:300px;">
-                <!--- text --->
-                <div class="flex-item sidebar-subheading" id="whatisOS">
-                  <p style="margin-left: 30px;"> Open Science (OS) refers to a 
-                    method of conducting research in which practices, processes, 
-                    and results are transparent and accessible to the public 
-                    <a href="https://science.gc.ca/site/science/en/open-science">[10]</a>,
-                    Open Science practices are commonly incorporated into BTS to support 
-                    transparency, reproducibility, and collaboration across large, distributed research teams
-                    <a href="https://www.google.com/url?q=https://doi.org/10.1098/rsos.230235&sa=D&source=docs&ust=1793152546976917&usg=AOvVaw3BlziuQYZD5IKJyF2iz5Dx">[1]</a>, 
-                    <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>
-                  </p>
-                  <br>
-                  <details>
-                    <summary style="margin-left: 30px;"><i>Resources</i></summary>
+     <div class="bts-field-grid">
+      <!--- Card 1: Neuroscience --->
+      <div class="bts-field-card">
+        <p class="text-align: center">
+          <strong> Neuroscience </strong>
+          <br>
+          <a href="https://www.cell.com/neuron/fulltext/S0896-6273(16)30720-6">
+          (Koch & Jones, 2016)</a>
+        </p>
+      </div> <!--- closing card 1 --->
+      <!--- Card 2: Conservation --->
+      <div class="bts-field-card">
+        <p class="text-align: center">
+          <strong> Conservation </strong>
+          <br>
+          <a href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2023.1079025/full">(Diffendorfer et al., 2023)</a>
+        </p>
+      </div> <!-- closing card 2 --->
+      <!--- Card 3: Cognitive science --->
+      <div class="bts-field-card">
+        <p class="text-align: center">
+          <strong> Cognitive Science </strong>
+          <br>
+          <a href="https://online.ucpress.edu/collabra/article/12/1/160129/218054/The-Advantage-of-Big-Team-Science-Lessons-Learned">(Vaidis et al., 2026)</a>
+        </p>
+      </div> <!--- closing card 3 --->
+      <!--- Card 4: Canine --->
+      <div class="bts-field-card">
+        <p class="text-align: center">
+          <strong> Canine Behaviour & Cognition </strong>
+          <br>
+          <a href="https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1101&context=cbbbpapers">(Alberghina et al., 2023)</a>
+        </p>
+      </div> <!-- closing card 4 --->
+    </div> <!---- closing grid --->
+  </div> <!--- close id --->
+  </div> <!--- close block -->
+  <br>
+        <!--- WHAT IS OS & BTS --->
+          <div id="WhatisOSrelatestoBTS?" style="display: width: 100%; flex; gap: 20px; 
+          align-items: flex-start; flex-wrap: wrap; margin-bottom: 40px;">
+            <div class="header-teal">
+              <h2 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
+                What is Open Science and How does it relate to BTS?
+              </h2>
+              </div> <!--- closing header teal --->
+                <div class="flex-container" style="display:flex; gap:30px; flex-wrap:wrap; 
+                align-items:flex-start;">
+                <!--- left column --->
+                <div style="flex:1; min-width:300px;">
+                  <!--- text --->
+                  <div class="flex-item sidebar-subheading" id="whatisOS">
+                    <p style="margin-left: 30px;"> Open Science (OS) refers to a 
+                      method of conducting research in which practices, processes, 
+                      and results are transparent and accessible to the public 
+                      <a href="https://science.gc.ca/site/science/en/open-science">[10]</a>,
+                      Open Science practices are commonly incorporated into BTS to support 
+                      transparency, reproducibility, and collaboration across large, distributed research teams
+                      <a href="https://www.google.com/url?q=https://doi.org/10.1098/rsos.230235&sa=D&source=docs&ust=1793152546976917&usg=AOvVaw3BlziuQYZD5IKJyF2iz5Dx">[1]</a>, 
+                      <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>
+                    </p>
                     <br>
-                    <ul>
-                      <li><a href="https://science.gc.ca/site/science/en/open-science" 
-                      target="_blank">What is Open Science? <i>(Government of Canada)</i></a><br>
-                        Defines open science, while offering an overview of its 
-                        lifecycle and influence on Canadian legislation.
-                      </li>
-                      <li><a href="https://www.springernature.com/gp/open-science/about/benefits" 
-                      target="_blank">Benefits of Open Science <i>(Springer Nature)</i></a><br>
-                        Provides a concise list of the advantages of open science.
-                      </li>
-                      <li><a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" 
-                      target="_blank">What are the Core Principles of OS? <i>(Bertram et al., 2023)</i></a><br>
-                        Offers examples for how open science can be implemented 
-                        throughout the research lifecycle.
-                      </li>
-                    </ul>
-                    <br>
-                  </details>
-                </div> <!--- closing text item --->
-              </div> <!--- closing left column --->
-              <!--- right  column --->
-              <div class="flex-item" style="display: inline-block; flex: 1; min-width: 250px;">
-                <br>
-                  <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-                    <img 
-                      src="https://science.gc.ca/site/science/sites/default/files/img/2022/OpenScienceLifeCycle-500x506.png" 
-                      alt="Open Science Life Cycle. Circular diagram depicting 
-                      four, sequential and cyclical broad categories of open 
-                      science. Example practices from each category appear in 
-                      an outside ring. Source: https://science.gc.ca/site/science/en/open-science" 
-                      width="500"
-                      style="max-width:100%; height:auto;">
-                  </a>
-                <br>
-                <br>
-                  <i>(source:<a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-                      Government of Canada </a>)
-                  </i>
-              </div> <!--- closing flex image item/right column --->
-              </div> <!--- closing flex item --->
-        </div> <!--- closing flex box --->
+                    <details>
+                      <summary style="margin-left: 30px;"><i>Resources</i></summary>
+                      <br>
+                      <ul>
+                        <li><a href="https://science.gc.ca/site/science/en/open-science" 
+                        target="_blank">What is Open Science? <i>(Government of Canada)</i></a><br>
+                          Defines open science, while offering an overview of its 
+                          lifecycle and influence on Canadian legislation.
+                        </li>
+                        <li><a href="https://www.springernature.com/gp/open-science/about/benefits" 
+                        target="_blank">Benefits of Open Science <i>(Springer Nature)</i></a><br>
+                          Provides a concise list of the advantages of open science.
+                        </li>
+                        <li><a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" 
+                        target="_blank">What are the Core Principles of OS? <i>(Bertram et al., 2023)</i></a><br>
+                          Offers examples for how open science can be implemented 
+                          throughout the research lifecycle.
+                        </li>
+                      </ul>
+                      <br>
+                    </details>
+                  </div> <!--- closing text item --->
+                </div> <!--- closing left column --->
+                <!--- right  column --->
+                <div class="flex-item" style="display: inline-block; flex: 1; min-width: 250px;">
+                  <br>
+                    <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
+                      <img 
+                        src="https://science.gc.ca/site/science/sites/default/files/img/2022/OpenScienceLifeCycle-500x506.png" 
+                        alt="Open Science Life Cycle. Circular diagram depicting 
+                        four, sequential and cyclical broad categories of open 
+                        science. Example practices from each category appear in 
+                        an outside ring. Source: https://science.gc.ca/site/science/en/open-science" 
+                        width="500"
+                        style="max-width:100%; height:auto;">
+                    </a>
+                  <br>
+                  <br>
+                    <i>(source:<a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
+                        Government of Canada </a>)
+                    </i>
+                </div> <!--- closing flex image item/right column --->
+                </div> <!--- closing flex item --->
+          </div> <!--- closing flex box --->
       <!--- What are the challenges --->
         <div id="WhatdoesBTSandOSaddress" style="display: width: 100%; flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 60px;">
           <div class="header-teal">
