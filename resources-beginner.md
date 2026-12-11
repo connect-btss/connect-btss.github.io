@@ -809,13 +809,6 @@ full-width: true
           </div>
         </div>
       </div>
-      
-            
-
-          </div> <!-- closing replication --->
-          </li>
-        </ul>
-      </div> <!--- closing credibility --->
       <div id="generalizability" class="bts-challenge-subsection">
         <h3 style="margin-bottom:0;margin-top:0;color:#364362;margin-left: 30px;">
           Generalizability and Representativeness
