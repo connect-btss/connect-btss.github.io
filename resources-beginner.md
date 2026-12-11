@@ -491,60 +491,55 @@ full-width: true
   <!-- BIG TEAM SCIENCE -->
   <div id="introductiontoBTS">
     <div class="beginner-section-heading">
-      <h2>Introduction to Big Team Science (BTS)</h2>
+      <h2>What is Big Team Science(BTS)?</h2>
     </div>
     <br>
-    <div id="whatisbts" class="bts-subsection">
-      <h3 class="bts-subheading">
-        What is BTS and why is it important?
-      </h3>
-      <p class="bts-description">
-        Big Team Science (BTS) brings together large groups of researchers 
-        to pool their expertise and resources around a shared research goal 
-        <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
-        <a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Fcap0000216">[2]</a>. 
-        By pooling expertise and resources, these collaborations can 
-        undertake studies that may be difficult for a single research 
-        team to conduct alone 
-        <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
-        <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>,
-        <a href="https://journals.sagepub.com/doi/10.1177/2515245918797607">[4]</a>.
-        In psychology and related fields, BTS has grown alongside Open 
-        Science as a complementary approach to addressing challenges 
-        related to research credibility and generalizability
-        <a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Fcap0000216">[2]</a>, 
-        <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>,
-        <a href="https://journals.sagepub.com/doi/10.1177/2515245918797607">[4]</a>
-      </p> 
-      <details class="bts-os-resources">
-        <summary>Resources</summary>
-        <ul>
-          <li>
-            <a href="https://www.nature.com/articles/d41586-022-00150-2" target="_blank">
-              Building up Big Team Science <i>(Coles et al., 2022)</i>
-            </a>
-            <p>
-              Provides an overview of BTS, as well as recommendations for
-              expanding collaborative research.
-            </p>
-          </li>
-          <li>
-            <a href="https://doi.org/10.1177/17456916221082970" target="_blank">
-              Benefits, Barriers, and Risks of Big Team Science
-              <i>(Forscher et al., 2023)</i>
-            </a>
-            <i>(
-              <a href="https://doi.org/10.31234/osf.io/2mdxh" target="_blank">Preprint</a>
-            )</i>
-            <p>
-              This work highlights the importance of BTS and how it can
-              propel research to tackle issues of reproducibility and
-              transparency while also discussing its drawbacks.
-            </p>
-          </li>
-        </ul>
-      </details>
-    </div> <!--- close id --->
+    <p class="bts-description">
+      Big Team Science (BTS) brings together large groups of researchers 
+      to pool their expertise and resources around a shared research goal 
+      <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
+      <a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Fcap0000216">[2]</a>. 
+      By pooling expertise and resources, these collaborations can 
+      undertake studies that may be difficult for a single research 
+      team to conduct alone 
+      <a href="https://royalsocietypublishing.org/rsos/article/10/6/230235/92248/How-to-build-up-big-team-science-a-practical-guide">[1]</a>,
+      <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>,
+      <a href="https://journals.sagepub.com/doi/10.1177/2515245918797607">[4]</a>.
+      In psychology and related fields, BTS has grown alongside Open 
+      Science as a complementary approach to addressing challenges 
+      related to research credibility and generalizability
+      <a href="https://psycnet.apa.org/doiLanding?doi=10.1037%2Fcap0000216">[2]</a>, 
+      <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>,
+      <a href="https://journals.sagepub.com/doi/10.1177/2515245918797607">[4]</a>
+    </p> 
+    <details class="bts-os-resources">
+      <summary>Resources</summary>
+      <ul>
+        <li>
+          <a href="https://www.nature.com/articles/d41586-022-00150-2" target="_blank">
+            Building up Big Team Science <i>(Coles et al., 2022)</i>
+          </a>
+          <p>
+            Provides an overview of BTS, as well as recommendations for
+            expanding collaborative research.
+          </p>
+        </li>
+        <li>
+          <a href="https://doi.org/10.1177/17456916221082970" target="_blank">
+            Benefits, Barriers, and Risks of Big Team Science
+            <i>(Forscher et al., 2023)</i>
+          </a>
+          <i>(
+            <a href="https://doi.org/10.31234/osf.io/2mdxh" target="_blank">Preprint</a>
+          )</i>
+          <p>
+            This work highlights the importance of BTS and how it can
+            propel research to tackle issues of reproducibility and
+            transparency while also discussing its drawbacks.
+          </p>
+        </li>
+      </ul>
+    </details>
     <br>
     <div id="acrossfields" class="bts-fields-section">
       <h3 class="bts-subheading">
