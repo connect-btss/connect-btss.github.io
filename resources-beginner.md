@@ -607,7 +607,6 @@ full-width: true
     <div class="beginner-section-heading">
       <h2>What challenges do BTS and OS respond to?</h2>
     </div>
-    <br>
     <div id="credibility" class="bts-challenge-subsection">
       <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
         Credibility
@@ -617,14 +616,15 @@ full-width: true
         and accurate. Transparency, replication, and reproducibility can 
         help researchers evaluate and strengthen that credibility.
       </p>
-      <ul>
-        <li>
-          <div id="transparency" class="sidebar-subheading">
-            <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
-              Transparency
-            </h3>
-            <p style="margin-left: 30px;">
-              Transparency makes research processes, decisions, and outputs 
+      <!-- SIDE-BY-SIDE CARDS -->
+      <div style="display:flex; gap:20px; align-items:flex-start; width:100%;">
+        <!-- TRANSPARENCY CARD -->
+        <div id="transparency" class="card card-lighterblue"
+             style="flex:1; min-width:0;">
+          <div class="box-white" style="height:100%; padding:15px;">
+            <h3 style="margin:0; color:#364362;">Transparency</h3>
+            <p>
+              Transparency makes research processes, decisions, and outputs
               more visible and accessible to others.
             </p>
             <details class="bts-os-resources">
@@ -723,19 +723,20 @@ full-width: true
                 </div> <!--- closing white box --->
               </div> <!--- closing card lighterblue --->
           </details>
-        </div> <!--- closing transparency --->
-        </li>
-        <br>
-        <li>
-          <div id="replication" class="sidebar-subheading">
-            <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
+          </div>
+        </div>
+        <!-- REPLICATION CARD -->
+        <div id="replication" class="card card-lighterblue"
+             style="flex:1; min-width:0;">
+          <div class="box-white" style="height:100%; padding:15px;">
+            <h3 style="margin:0; color:#364362;">
               Replication and Reproducibility
             </h3>
-            <p style="margin-left: 30px;"> 
-              Replication and reproducibility provide ways to evaluate 
-              the trustworthiness of scientific findings. Replication 
-              examines whether a finding can be observed again using new 
-              data, while reproducibility examines whether reported results 
+            <p>
+              Replication and reproducibility provide ways to evaluate
+              the trustworthiness of scientific findings. Replication
+              examines whether a finding can be observed again using new
+              data, while reproducibility examines whether reported results
               can be regenerated from the original data and analytic workflow.
             </p>
             <details class="bts-os-resources">
@@ -805,6 +806,12 @@ full-width: true
                   </div> <!-- closing box white --->
                 </div> <!--- closing card lighterblue --->
             </details>
+          </div>
+        </div>
+      </div>
+      
+            
+
           </div> <!-- closing replication --->
           </li>
         </ul>
