@@ -60,6 +60,14 @@ full-width: true
   text-decoration: none;
 }
 
+.hero-content {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
 /* Make the introduction responsive on smaller screens */
 @media (max-width: 600px) {
   .beginner-hero {
@@ -411,21 +419,25 @@ full-width: true
 <!-- PAGE INTRODUCTION -->
 <section class="beginner-hero">
 
-  <span class="beginner-label">BEGINNER RESOURCES</span>
+  <div class="hero-content">
 
-  <h1>Getting started with Big Team and Open Science</h1>
+    <span class="beginner-label">BEGINNER RESOURCES</span>
 
-  <p>
-    Curious about Big Team Science and Open Science?
-    This resource guide introduces the key concepts, explains
-    why they matter, and helps you explore ways to get involved.
-    Whether you're a student, trainee, researcher, or principal
-    investigator, there's something here to help you get started.
-  </p>
+    <h1>Getting started with Big Team and Open Science</h1>
 
-  <a href="#introductiontoBTS" class="beginner-hero-link">
-    Explore the resources &rarr;
-  </a>
+    <p>
+      Curious about Big Team Science and Open Science?
+      This resource guide introduces the key concepts, explains
+      why they matter, and helps you explore ways to get involved.
+      Whether you're a student, trainee, researcher, or principal
+      investigator, there's something here to help you get started.
+    </p>
+
+    <a href="#introductiontoBTS" class="beginner-hero-link">
+      Explore the resources &rarr;
+    </a>
+
+  </div>
 
 </section>
 
