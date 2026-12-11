@@ -620,7 +620,7 @@ full-width: true
       <div style="display:flex; gap:20px; align-items:flex-start; width:100%;">
         <!-- TRANSPARENCY CARD -->
         <div id="transparency" class="card card-lighterblue"
-             style="flex:1; min-width:0;">
+             style="flex:1; min-width:0; padding:20px;">
           <h3 style="margin:0; color:#364362;">Transparency</h3>
           <p>
             Transparency makes research processes, decisions, and outputs
@@ -723,7 +723,7 @@ full-width: true
       </div>
       <!-- REPLICATION CARD -->
       <div id="replication" class="card card-lighterblue"
-           style="flex:1; min-width:0;">
+           style="flex:1; min-width:0; padding:20px;">
           <h3 style="margin:0; color:#364362;">
             Replication and Reproducibility
           </h3>
