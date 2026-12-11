@@ -539,14 +539,14 @@ full-width: true
         </li>
       </ul>
     </details>
-  <!--- WHAT IS OS & BTS --->
-  <div id="WhatisOSrelatestoBTS?" class="bts-os-section">
-  <div class="beginner-section-heading">
-    <h2>
-      What is Open Science and How does it relate to BTS?
-    </h2>
-  </div>
-  <div class="bts-os-content">
+    <br>
+    <!--- WHAT IS OS & BTS --->
+    <div id="WhatisOSrelatestoBTS?" class="bts-os-section">
+    <div class="beginner-section-heading">
+      <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+      What Challenges do BTS and OS Respond to?
+      </h3>
+    </div>
     <!-- Left column: explanation and resources -->
     <div class="bts-os-text">
       <div id="whatisOS">
@@ -585,7 +585,6 @@ full-width: true
           </ul>
         </details>
       </div>
-    </div>
     <!-- Right column: Open Science lifecycle diagram -->
     <div class="bts-os-image">
       <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
