@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Beginner Resources
+full-width: true
 ---
 
 <style>
