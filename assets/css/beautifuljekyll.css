@@ -1466,7 +1466,7 @@ table {
   position: sticky;
   top: 20px;
   flex: 0 0 190px;
-  width: 190px;
+  width: 100px;
   box-sizing: border-box;
   margin-left: -30px; /* Moves sidebar left; adjust as needed */
   background-color: #FFFFFF;
