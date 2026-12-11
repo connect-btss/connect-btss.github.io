@@ -621,188 +621,185 @@ full-width: true
         <!-- TRANSPARENCY CARD -->
         <div id="transparency" class="card card-lighterblue"
              style="flex:1; min-width:0;">
-          <div class="box-white" style="height:100%; padding:15px;">
-            <h3 style="margin:0; color:#364362;">Transparency</h3>
-            <p>
-              Transparency makes research processes, decisions, and outputs
-              more visible and accessible to others.
-            </p>
-            <details class="bts-os-resources">
-              <summary style="margin-left: 30px;">
-                Click to expand
-              </summary>
-            <div class="card card-lighterblue">
-              <div class="header-blue">
-                <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
-                  How to make your research more transparent?
-                </h3>
-                </div> <!--- closing blue header --->
+          <h3 style="margin:0; color:#364362;">Transparency</h3>
+          <p>
+            Transparency makes research processes, decisions, and outputs
+            more visible and accessible to others.
+          </p>
+          <details class="bts-os-resources">
+            <summary style="margin-left: 30px;">
+              Click to expand
+            </summary>
+          <div class="card card-lighterblue">
+            <div class="header-blue">
+              <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
+                How to make your research more transparent?
+              </h3>
+              </div> <!--- closing blue header --->
+              <br>
+              <ul>
+                <li>
+                  <strong>Pregrestistration vs Registered Report</strong>
+                  <p>
+                    Preregistration and Registered Reports offer several 
+                    benefits to researchers and the scientific community 
+                    by promoting transparency, methodological rigor, and 
+                    research credibility. Both approaches help researchers 
+                    clearly define their hypotheses, methods, and analyses 
+                    in advance. Registered Reports provide researchers with 
+                    early peer-review feedback and may offer in-principle 
+                    acceptance, reducing publication uncertainty and making 
+                    null findings more publishable. Below, an overview of 
+                    distinctions between preregistration and registered 
+                    reports is presented in a table:
+                  </p>
+                  <table>
+                    <tr><th>Feature</th><th>Preregistration</th><th>Registered Reports</th>
+                    </tr>
+                    <tr><td><strong>What is it?</strong></td><td>A research plan written before data analysis (or data collection).</td><td>A publication format where the study proposal undergoes peer review before results are known.</td>
+                    </tr>
+                    <tr><td><strong>Main Goal</strong></td><td>Increase transparency and reduce QRPs.</td><td>Increase transparency and reduce publication bias by evaluating research by its hypotheses and methods over its outcomes.</td>
+                    </tr>
+                    <tr><td><strong>Publication Guarantee</strong></td><td>No publication guarantee.</td><td>“In-principle acceptance” if authors follow approved protocol.</td>
+                    </tr>
+                    <tr><td><strong>Where can it be submitted?</strong></td><td>Public repositories</td><td>Submitted directly to a journal that offers the Registered Report format.</td>
+                    </tr>
+                    <tr><td><strong>Typical Review Process</strong></td><td>No formal feedback.</td><td>Two-stage peer review: before and after data collection.</td>
+                    </tr>
+                    <tr><td><strong>Output</strong></td><td>Public preregistration document.</td><td>Peer-reviewed journal article.</td>
+                    </tr>
+                  </table>
+                  <details class="bts-os-resources">
+                    <summary><i>Resources</i></summary>
+                    <br>
+                      <ul>
+                        <li><a href="https://www.cos.io/initiatives/prereg" target="_blank">Preregistration <i>(COS)</i></a><br>“...specifying your research plan in advance of your study and submitting it to a registry.” 
+                        </li>
+                        <li><a href="https://www.cos.io/initiatives/registered-reports" target="_blank">Registered Reports <i>(COS)</i></a><br>“...a publishing format that emphasizes the importance of the research question and the quality of methodology by conducting peer review prior to data collection.”
+                        </li>
+                        <li><a href="https://www.aje.com/arc/pre-registration-vs-registered-reports" target="_blank">What is the Difference Between Preregistration and Registered Reports? <i>(American Journal Experts)</i></a><br>Explains how preregistration and registered reports both serve as open science practices, while differing in their primary intentions.
+                        </li>
+                      </ul>
+                  </details>
                 <br>
-                <ul>
-                  <li>
-                    <strong>Pregrestistration vs Registered Report</strong>
-                    <p>
-                      Preregistration and Registered Reports offer several 
-                      benefits to researchers and the scientific community 
-                      by promoting transparency, methodological rigor, and 
-                      research credibility. Both approaches help researchers 
-                      clearly define their hypotheses, methods, and analyses 
-                      in advance. Registered Reports provide researchers with 
-                      early peer-review feedback and may offer in-principle 
-                      acceptance, reducing publication uncertainty and making 
-                      null findings more publishable. Below, an overview of 
-                      distinctions between preregistration and registered 
-                      reports is presented in a table:
-                    </p>
-                    <table>
-                      <tr><th>Feature</th><th>Preregistration</th><th>Registered Reports</th>
-                      </tr>
-                      <tr><td><strong>What is it?</strong></td><td>A research plan written before data analysis (or data collection).</td><td>A publication format where the study proposal undergoes peer review before results are known.</td>
-                      </tr>
-                      <tr><td><strong>Main Goal</strong></td><td>Increase transparency and reduce QRPs.</td><td>Increase transparency and reduce publication bias by evaluating research by its hypotheses and methods over its outcomes.</td>
-                      </tr>
-                      <tr><td><strong>Publication Guarantee</strong></td><td>No publication guarantee.</td><td>“In-principle acceptance” if authors follow approved protocol.</td>
-                      </tr>
-                      <tr><td><strong>Where can it be submitted?</strong></td><td>Public repositories</td><td>Submitted directly to a journal that offers the Registered Report format.</td>
-                      </tr>
-                      <tr><td><strong>Typical Review Process</strong></td><td>No formal feedback.</td><td>Two-stage peer review: before and after data collection.</td>
-                      </tr>
-                      <tr><td><strong>Output</strong></td><td>Public preregistration document.</td><td>Peer-reviewed journal article.</td>
-                      </tr>
-                    </table>
+                  <li><strong>FAIR Data</strong></li>
+                      FAIR data is <b>F</b>indable, <b>A</b>ccessible, 
+                      <b>I</b>nteroperable, and <b>R</b>eusable
                     <details class="bts-os-resources">
                       <summary><i>Resources</i></summary>
-                      <br>
                         <ul>
-                          <li><a href="https://www.cos.io/initiatives/prereg" target="_blank">Preregistration <i>(COS)</i></a><br>“...specifying your research plan in advance of your study and submitting it to a registry.” 
-                          </li>
-                          <li><a href="https://www.cos.io/initiatives/registered-reports" target="_blank">Registered Reports <i>(COS)</i></a><br>“...a publishing format that emphasizes the importance of the research question and the quality of methodology by conducting peer review prior to data collection.”
-                          </li>
-                          <li><a href="https://www.aje.com/arc/pre-registration-vs-registered-reports" target="_blank">What is the Difference Between Preregistration and Registered Reports? <i>(American Journal Experts)</i></a><br>Explains how preregistration and registered reports both serve as open science practices, while differing in their primary intentions.
-                          </li>
+                          <li><a href="https://www.go-fair.org/fair-principles/" 
+                          target="_blank">FAIR Principles (GO FAIR) </a></li>
+                          <li><a href="https://www.nature.com/articles/sdata201618" 
+                          target="_blank"> The FAIR Guiding Principles for Scientific Data Management and Stewardship</a></li>
                         </ul>
                     </details>
                   <br>
-                    <li><strong>FAIR Data</strong></li>
-                        FAIR data is <b>F</b>indable, <b>A</b>ccessible, 
-                        <b>I</b>nteroperable, and <b>R</b>eusable
-                      <details class="bts-os-resources">
-                        <summary><i>Resources</i></summary>
-                          <ul>
-                            <li><a href="https://www.go-fair.org/fair-principles/" 
-                            target="_blank">FAIR Principles (GO FAIR) </a></li>
-                            <li><a href="https://www.nature.com/articles/sdata201618" 
-                            target="_blank"> The FAIR Guiding Principles for Scientific Data Management and Stewardship</a></li>
-                          </ul>
-                      </details>
-                    <br>
-                    <li><strong>Authorship / Contribution Reporting</strong></li>
-                      <details class="bts-os-resources">
-                        <summary><i>Resources</i></summary>
-                          <ul>
-                            <li><a href="https://credit.niso.org/" target="_blank">
-                            CRediT (Contributor Roles Taxonomy)</a></li>
-                            <li><a href="https://rollercoaster.shinyapps.io/tenzing/" 
-                            target="_blank">tenzing: Documenting contributorship with CRediT</a></li>
-                          </ul>
-                      </details>
-                    <br>
-                    <li><strong>Collaboration Agreements</strong></li>
-                        Collaboration agreements are documents that 
-                        transparently outline the terms of a joint project
-                      <details class="bts-os-resources">
-                        <summary><i>Resources</i></summary>  
-                          <ul>
-                            <li><a href="https://guides.lib.vt.edu/teamscience/TeamCollaborationAgreements" target="_blank">Science of Team Science Resources for Collaboration Agreements</a> (Virginia Tech University Libraries)</li>
-                            <li><a href="https://docs.google.com/document/d/10OBQvOG5A0h64Sr_JuSLCiF89LhCUP8xmKeUzrpyLHA/edit?tab=t.0" target="_blank">ManyBabies template</a></li>
-                          </ul>
-                      </details>
-                    </li>
-                  </ul>
-              </div> <!--- closing card lighterblue --->
-          </details>
-          </div>
-        </div>
-        <!-- REPLICATION CARD -->
-        <div id="replication" class="card card-lighterblue"
-             style="flex:1; min-width:0;">
-            <h3 style="margin:0; color:#364362;">
-              Replication and Reproducibility
-            </h3>
-            <p>
-              Replication and reproducibility provide ways to evaluate
-              the trustworthiness of scientific findings. Replication
-              examines whether a finding can be observed again using new
-              data, while reproducibility examines whether reported results
-              can be regenerated from the original data and analytic workflow.
-            </p>
-            <details class="bts-os-resources">
-              <summary style="margin-left: 30px;">
-                Click to expand
-              </summary>
-                <div class="card card-lighterblue">
-                  <div class="box-white">
-                    <div class="header-blue">
-                      <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
-                        What is the Replication Crisis?
-                      </h3>
-                    </div> <!--- closing header blue -->
-                    <p style="font-size: 16px;">
-                      Replication of previous research designs allow 
-                      researchers to verify findings, and confirm the 
-                      reliability of previous studies. The replication 
-                      crisis refers to an issue in the scientific community, 
-                      where researchers are unable to replicate previous 
-                      studies’ results. This has led the scientific community 
-                      to question the reliability and validity of previous 
-                      research findings. 
-                    </p>
-                    <p style="font-size: 16px;">
-                      Replication and reproducibility both play important 
-                      roles in strengthening confidence in scientific 
-                      research, but they address different questions and 
-                      differ in the data they use.
-                    </p>
-                    <table>
-                      <tr><th>Feature</th><th>Replication</th><th>Reproducibility</th>
-                      </tr>
-                      <tr><td>Workflow</td><td>Same workflow</td><td>Same workflow</td>
-                      </tr>
-                      <tr><td>Data used</td><td>New data</td><td>Original data</td>
-                      </tr>
-                      <tr><td>Goal</td><td>Generalizability</td><td>Computational Validity</td>
-                      </tr>
-                    </table>
-                    <br>  
+                  <li><strong>Authorship / Contribution Reporting</strong></li>
                     <details class="bts-os-resources">
-                      <summary style="margin-left: 30px;"><i>Resources</i></summary>
+                      <summary><i>Resources</i></summary>
                         <ul>
-                          <li><a href="https://www.aje.com/arc/why-is-replication-in-research-important" target="_blank">Why is Replication in Research Important? (American Journal Experts)</a><br>
-                            Describes the process of replication, and its 
-                            importance in the scientific process.
-                          </li>  
-                          <li><a href="https://www.ebsco.com/research-starters/science/replication-crisis" target="_blank">The History of the Replication Crisis (Caffrey, 2024)</a><br>
-                            Explains the origins of the replication crisis.
-                          </li>
-                          <li><a href="https://www.tandfonline.com/doi/epdf/10.1080/23743603.2019.1684822?needAccess=true" target="_blank">Implications of the Replication Crisis <i>(Anvari & Lakens, 2018)</i></a><br>
-                            Explores the impact of the replication crisis 
-                            on the public's trust in psychological science.
-                          </li> 
-                          <li><a href="https://pose.open.ubc.ca/open-research/open-workflows/reproducibility-and-replicability/" target="_blank">What is the Difference Between Replicability and Reproducibility? <i>(UBC)</i></a><br>
-                            Differentiates replicability and reproducibility, 
-                            by comparing how they utilize data sets.
-                            <ul>
-                              <li><a href="https://forrt.org/glossary/english/computational_reproducibility/" target="_blank">Computational Reproducibility <i>(FORRT)</i></a>
-                              </li>
-                              <li><a href="https://blog.ml.cmu.edu/2020/08/31/5-reproducibility/" target="_blank">More on reproducibility <i>(CMU ML Blog)</i></a>
-                              </li>
-                            </ul>
-                          </li>
+                          <li><a href="https://credit.niso.org/" target="_blank">
+                          CRediT (Contributor Roles Taxonomy)</a></li>
+                          <li><a href="https://rollercoaster.shinyapps.io/tenzing/" 
+                          target="_blank">tenzing: Documenting contributorship with CRediT</a></li>
                         </ul>
                     </details>
-                </div> <!--- closing card lighterblue --->
-            </details>
-          </div>
+                  <br>
+                  <li><strong>Collaboration Agreements</strong></li>
+                      Collaboration agreements are documents that 
+                      transparently outline the terms of a joint project
+                    <details class="bts-os-resources">
+                      <summary><i>Resources</i></summary>  
+                        <ul>
+                          <li><a href="https://guides.lib.vt.edu/teamscience/TeamCollaborationAgreements" target="_blank">Science of Team Science Resources for Collaboration Agreements</a> (Virginia Tech University Libraries)</li>
+                          <li><a href="https://docs.google.com/document/d/10OBQvOG5A0h64Sr_JuSLCiF89LhCUP8xmKeUzrpyLHA/edit?tab=t.0" target="_blank">ManyBabies template</a></li>
+                        </ul>
+                    </details>
+                  </li>
+                </ul>
+            </div> <!--- closing card lighterblue --->
+        </details>
+      </div>
+      <!-- REPLICATION CARD -->
+      <div id="replication" class="card card-lighterblue"
+           style="flex:1; min-width:0;">
+          <h3 style="margin:0; color:#364362;">
+            Replication and Reproducibility
+          </h3>
+          <p>
+            Replication and reproducibility provide ways to evaluate
+            the trustworthiness of scientific findings. Replication
+            examines whether a finding can be observed again using new
+            data, while reproducibility examines whether reported results
+            can be regenerated from the original data and analytic workflow.
+          </p>
+          <details class="bts-os-resources">
+            <summary style="margin-left: 30px;">
+              Click to expand
+            </summary>
+              <div class="card card-lighterblue">
+                <div class="box-white">
+                  <div class="header-blue">
+                    <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
+                      What is the Replication Crisis?
+                    </h3>
+                  </div> <!--- closing header blue -->
+                  <p style="font-size: 16px;">
+                    Replication of previous research designs allow 
+                    researchers to verify findings, and confirm the 
+                    reliability of previous studies. The replication 
+                    crisis refers to an issue in the scientific community, 
+                    where researchers are unable to replicate previous 
+                    studies’ results. This has led the scientific community 
+                    to question the reliability and validity of previous 
+                    research findings. 
+                  </p>
+                  <p style="font-size: 16px;">
+                    Replication and reproducibility both play important 
+                    roles in strengthening confidence in scientific 
+                    research, but they address different questions and 
+                    differ in the data they use.
+                  </p>
+                  <table>
+                    <tr><th>Feature</th><th>Replication</th><th>Reproducibility</th>
+                    </tr>
+                    <tr><td>Workflow</td><td>Same workflow</td><td>Same workflow</td>
+                    </tr>
+                    <tr><td>Data used</td><td>New data</td><td>Original data</td>
+                    </tr>
+                    <tr><td>Goal</td><td>Generalizability</td><td>Computational Validity</td>
+                    </tr>
+                  </table>
+                  <br>  
+                  <details class="bts-os-resources">
+                    <summary style="margin-left: 30px;"><i>Resources</i></summary>
+                      <ul>
+                        <li><a href="https://www.aje.com/arc/why-is-replication-in-research-important" target="_blank">Why is Replication in Research Important? (American Journal Experts)</a><br>
+                          Describes the process of replication, and its 
+                          importance in the scientific process.
+                        </li>  
+                        <li><a href="https://www.ebsco.com/research-starters/science/replication-crisis" target="_blank">The History of the Replication Crisis (Caffrey, 2024)</a><br>
+                          Explains the origins of the replication crisis.
+                        </li>
+                        <li><a href="https://www.tandfonline.com/doi/epdf/10.1080/23743603.2019.1684822?needAccess=true" target="_blank">Implications of the Replication Crisis <i>(Anvari & Lakens, 2018)</i></a><br>
+                          Explores the impact of the replication crisis 
+                          on the public's trust in psychological science.
+                        </li> 
+                        <li><a href="https://pose.open.ubc.ca/open-research/open-workflows/reproducibility-and-replicability/" target="_blank">What is the Difference Between Replicability and Reproducibility? <i>(UBC)</i></a><br>
+                          Differentiates replicability and reproducibility, 
+                          by comparing how they utilize data sets.
+                          <ul>
+                            <li><a href="https://forrt.org/glossary/english/computational_reproducibility/" target="_blank">Computational Reproducibility <i>(FORRT)</i></a>
+                            </li>
+                            <li><a href="https://blog.ml.cmu.edu/2020/08/31/5-reproducibility/" target="_blank">More on reproducibility <i>(CMU ML Blog)</i></a>
+                            </li>
+                          </ul>
+                        </li>
+                      </ul>
+                  </details>
+              </div> <!--- closing card lighterblue --->
+          </details>
         </div>
       </div>
       <div id="generalizability" class="bts-challenge-subsection">
