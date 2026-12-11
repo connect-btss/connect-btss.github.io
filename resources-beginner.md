@@ -541,7 +541,7 @@ full-width: true
     </details>
     <br>
     <!--- WHAT IS OS & BTS --->
-    <h3 style="margin-bottom:0;margin-top:0;color:#364362;">
+    <h3 style="margin-bottom:5px; margin-top:0; color:#364362;">
     What Challenges do BTS and OS Respond to?
     </h3>
       <div id="whatisOS">
