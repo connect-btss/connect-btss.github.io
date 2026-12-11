@@ -493,7 +493,6 @@ full-width: true
     <div class="beginner-section-heading">
       <h2>What is Big Team Science(BTS)?</h2>
     </div>
-    <br>
     <p class="bts-description">
       Big Team Science (BTS) brings together large groups of researchers 
       to pool their expertise and resources around a shared research goal 
@@ -540,49 +539,6 @@ full-width: true
         </li>
       </ul>
     </details>
-    <br>
-    <div id="acrossfields" class="bts-fields-section">
-      <h3 class="bts-subheading">
-        How has BTS been implemented across different research fields?
-      </h3>
-     <div class="bts-field-grid">
-      <!--- Card 1: Neuroscience --->
-      <div class="bts-field-card">
-        <p class="text-align: center">
-          <strong> Neuroscience </strong>
-          <br>
-          <a href="https://www.cell.com/neuron/fulltext/S0896-6273(16)30720-6">
-          (Koch & Jones, 2016)</a>
-        </p>
-      </div> <!--- closing card 1 --->
-      <!--- Card 2: Conservation --->
-      <div class="bts-field-card">
-        <p class="text-align: center">
-          <strong> Conservation </strong>
-          <br>
-          <a href="https://www.frontiersin.org/journals/environmental-science/articles/10.3389/fenvs.2023.1079025/full">(Diffendorfer et al., 2023)</a>
-        </p>
-      </div> <!-- closing card 2 --->
-      <!--- Card 3: Cognitive science --->
-      <div class="bts-field-card">
-        <p class="text-align: center">
-          <strong> Cognitive Science </strong>
-          <br>
-          <a href="https://online.ucpress.edu/collabra/article/12/1/160129/218054/The-Advantage-of-Big-Team-Science-Lessons-Learned">(Vaidis et al., 2026)</a>
-        </p>
-      </div> <!--- closing card 3 --->
-      <!--- Card 4: Canine --->
-      <div class="bts-field-card">
-        <p class="text-align: center">
-          <strong> Canine Behaviour & Cognition </strong>
-          <br>
-          <a href="https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1101&context=cbbbpapers">(Alberghina et al., 2023)</a>
-        </p>
-      </div> <!-- closing card 4 --->
-    </div> <!---- closing grid --->
-  </div> <!--- close id --->
-  </div> <!--- close block -->
-  <br>
   <!--- WHAT IS OS & BTS --->
   <div id="WhatisOSrelatestoBTS?" class="bts-os-section">
   <div class="beginner-section-heading">
