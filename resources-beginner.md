@@ -455,7 +455,7 @@ full-width: true
     <h2>Contents</h2>
       <a href="#introductiontoBTS" class="sidebar-subheading">Introduction to BTS</a> 
       <a href="#WhatdoesBTSandOSaddress" class="sidebar-subheading">
-        What challenges do BTS and OS address?
+        What Challenges do BTS and OS Address?
       </a>
         <ul>
           <li>
@@ -467,7 +467,7 @@ full-width: true
           </li>
         </ul>
       <a href="#gettinginvolved" class="sidebar-subheading">
-        Getting Involved in BTS and OS
+        How to Get Involved in BTS?
       </a>
         <ul>
           <li> 
@@ -482,7 +482,7 @@ full-width: true
           </li>
         </ul>
       <a href="#intrototools" class="sidebar-subheading">
-        Introduction to Tools for BTS and OS 
+        What are some common tools useful to BTS? 
       </a>
   </aside>
 
