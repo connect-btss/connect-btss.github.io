@@ -541,7 +541,7 @@ full-width: true
     </details>
     <br>
     <!--- WHAT IS OS & BTS --->
-    <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+    <h3 style="margin-bottom:0;margin-top:0;color:#364362;">
     What Challenges do BTS and OS Respond to?
     </h3>
       <div id="whatisOS">
@@ -563,7 +563,8 @@ full-width: true
               <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
                 What is Open Science? <i>(Government of Canada)</i>
               </a>
-              <p>Defines open science, while offering an overview of its lifecycle and influence on Canadian legislation.</p>
+              <p>Defines open science, while offering an overview of its lifecycle 
+              and influence on Canadian legislation.</p>
             </li>
             <li>
               <a href="https://www.springernature.com/gp/open-science/about/benefits" target="_blank">
@@ -575,7 +576,8 @@ full-width: true
               <a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" target="_blank">
                 What are the Core Principles of OS? <i>(Bertram et al., 2023)</i>
               </a>
-              <p>Offers examples for how open science can be implemented throughout the research lifecycle.</p>
+              <p>Offers examples for how open science can be implemented throughout 
+              the research lifecycle.</p>
             </li>
           </ul>
         </details>
