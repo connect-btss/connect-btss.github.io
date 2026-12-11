@@ -451,7 +451,7 @@ full-width: true
 
 <div markdown="0" style="display: flex; gap:20px; align-items:flex-start; width:100%"> <!-- setting the page for sidebar and content -->
   <!--- SIDEBAR -->
-  <aside class="side-index" style="flex:0 0 190px; min-width:0; margin-left:20px;">
+  <aside class="side-index" style="flex:0 0 190px; min-width:0; margin-left:30px;">
     <h2>Contents</h2>
       <a href="#introductiontoBTS" class="sidebar-subheading">Introduction to BTS</a> 
       <a href="#WhatdoesBTSandOSaddress" class="sidebar-subheading">
