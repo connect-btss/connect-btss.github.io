@@ -575,7 +575,8 @@ full-width: true
           <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
         </p>
       </div>
-      <details class="bts-os-resources">
+    </div>
+    <details class="bts-os-resources">
           <summary>Resources</summary>
           <ul>
             <li>
@@ -600,7 +601,6 @@ full-width: true
             </li>
           </ul>
       </details>
-    </div>
       
 <!--- What are the challenges --->
 <div id="WhatdoesBTSandOSaddress" class="bts-challenges-section">
