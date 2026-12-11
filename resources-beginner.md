@@ -541,66 +541,64 @@ full-width: true
     </details>
     <br>
     <!--- WHAT IS OS & BTS --->
-    <div id="WhatisOSrelatestoBTS?"
+    <div id="WhatisOS?"
       <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
       What Challenges do BTS and OS Respond to?
       </h3>
-    </div>
-    <!-- Left column: explanation and resources -->
-      <div id="whatisOS">
-        <p class="bts-os-description">
-          A concept that is related to, but differs from, BTS, is OS. Open Science 
-          (OS) refers to a method of conducting research in which practices, 
-          processes, and results are transparent and accessible to the public
-          <a href="https://science.gc.ca/site/science/en/open-science">[10]</a>.
-          Open Science practices are commonly incorporated into BTS to support
-          transparency, reproducibility, and collaboration across large,
-          distributed research teams
-          <a href="https://www.google.com/url?q=https://doi.org/10.1098/rsos.230235&sa=D&source=docs&ust=1793152546976917&usg=AOvVaw3BlziuQYZD5IKJyF2iz5Dx">[1]</a>,
-          <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
-        </p>
-        <details class="bts-os-resources">
-          <summary>Resources</summary>
-          <ul>
-            <li>
-              <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-                What is Open Science? <i>(Government of Canada)</i>
-              </a>
-              <p>Defines open science, while offering an overview of its lifecycle and influence on Canadian legislation.</p>
-            </li>
-            <li>
-              <a href="https://www.springernature.com/gp/open-science/about/benefits" target="_blank">
-                Benefits of Open Science <i>(Springer Nature)</i>
-              </a>
-              <p>Provides a concise list of the advantages of open science.</p>
-            </li>
-            <li>
-              <a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" target="_blank">
-                What are the Core Principles of OS? <i>(Bertram et al., 2023)</i>
-              </a>
-              <p>Offers examples for how open science can be implemented throughout the research lifecycle.</p>
-            </li>
-          </ul>
-        </details>
-      </div>
-    <!-- Right column: Open Science lifecycle diagram -->
-    <div class="bts-os-image">
-      <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-        <img
-          src="https://science.gc.ca/site/science/sites/default/files/img/2022/OpenScienceLifeCycle-500x506.png"
-          alt="Open Science Life Cycle. Circular diagram depicting four sequential 
-          and cyclical broad categories of open science. Example practices from each 
-          category appear in an outside ring. Source: Government of Canada.">
-      </a>
-      <p class="bts-os-source">
-        Source:
+      <!-- Left column: explanation and resources -->
+        <div id="whatisOS">
+          <p class="bts-os-description">
+            A concept that is related to, but differs from, BTS, is OS. Open Science 
+            (OS) refers to a method of conducting research in which practices, 
+            processes, and results are transparent and accessible to the public
+            <a href="https://science.gc.ca/site/science/en/open-science">[10]</a>.
+            Open Science practices are commonly incorporated into BTS to support
+            transparency, reproducibility, and collaboration across large,
+            distributed research teams
+            <a href="https://www.google.com/url?q=https://doi.org/10.1098/rsos.230235&sa=D&source=docs&ust=1793152546976917&usg=AOvVaw3BlziuQYZD5IKJyF2iz5Dx">[1]</a>,
+            <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
+          </p>
+          <details class="bts-os-resources">
+            <summary>Resources</summary>
+            <ul>
+              <li>
+                <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
+                  What is Open Science? <i>(Government of Canada)</i>
+                </a>
+                <p>Defines open science, while offering an overview of its lifecycle and influence on Canadian legislation.</p>
+              </li>
+              <li>
+                <a href="https://www.springernature.com/gp/open-science/about/benefits" target="_blank">
+                  Benefits of Open Science <i>(Springer Nature)</i>
+                </a>
+                <p>Provides a concise list of the advantages of open science.</p>
+              </li>
+              <li>
+                <a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" target="_blank">
+                  What are the Core Principles of OS? <i>(Bertram et al., 2023)</i>
+                </a>
+                <p>Offers examples for how open science can be implemented throughout the research lifecycle.</p>
+              </li>
+            </ul>
+          </details>
+        </div>
+      <!-- Right column: Open Science lifecycle diagram -->
+      <div class="bts-os-image">
         <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-          Government of Canada
+          <img
+            src="https://science.gc.ca/site/science/sites/default/files/img/2022/OpenScienceLifeCycle-500x506.png"
+            alt="Open Science Life Cycle. Circular diagram depicting four sequential 
+            and cyclical broad categories of open science. Example practices from each 
+            category appear in an outside ring. Source: Government of Canada.">
         </a>
-      </p>
+        <p class="bts-os-source">
+          Source:
+          <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
+            Government of Canada
+          </a>
+        </p>
+      </div>
     </div>
-  </div>
-</div>
 <!--- What are the challenges --->
 <div id="WhatdoesBTSandOSaddress" class="bts-challenges-section">
   <div class="beginner-section-heading">
