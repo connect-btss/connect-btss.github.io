@@ -61,7 +61,7 @@ full-width: true
 }
 
 .hero-content {
-  max-width: 600px;
+  max-width: 1000px;
   margin-left: auto;
   margin-right: auto;
   padding-left: 20px;
@@ -427,10 +427,10 @@ full-width: true
 
     <p>
       Curious about Big Team Science and Open Science?
-      This resource guide introduces the key concepts, explains
-      why they matter, and helps you explore ways to get involved.
-      Whether you're a student, trainee, researcher, or principal
-      investigator, there's something here to help you get started.
+      This resource guide introduces the key concepts, explains why they matter, 
+      and helps you explore ways to get involved. Whether you're a student, 
+      trainee, researcher, or principal investigator, there's something here to 
+      help you get started.
     </p>
 
     <a href="#introductiontoBTS" class="beginner-hero-link">
