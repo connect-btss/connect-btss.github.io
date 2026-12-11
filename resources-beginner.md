@@ -487,7 +487,7 @@ full-width: true
   </aside>
 
   <!-- PAGE CONTENT -->
-  <main class="content" style="flex:1 1 0; min-width:0; width:1000px;">
+  <main class="content" style="flex:1 1 0; min-width:0; max-width:1500px; margin:0 auto; box-sizing:border-box;">
   <!-- BIG TEAM SCIENCE -->
   <div id="introductiontoBTS">
     <div class="beginner-section-heading">
