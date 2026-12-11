@@ -258,7 +258,6 @@ title: Beginner Resources
   }
 }
 
-
 /* Challenges addressed by BTS and Open Science */
 .bts-challenges-section {
   margin-bottom: 50px;
@@ -439,49 +438,49 @@ title: Beginner Resources
 
 <div markdown="0" style="display: flex; gap:20px; align-items:flex-start; width:100%"> <!-- setting the page for sidebar and content -->
   <!--- SIDEBAR -->
-    <aside class="side-index">
-      <h2>Contents</h2>
-        <a href="#introductiontoBTS" class="sidebar-subheading">Introduction to BTS</a> 
-          <ul>
-            <li>
-              <a href="#acrossfields"> How has BTS been implemented across 
-              different research fields?</a>
-            </li>
-          </ul>
-        <a href="#WhatisOSrelatestoBTS?" class="sidebar-subheading">
-          What is Open Science and How does it relate to BTS?
-        </a>
-        <a href="#WhatdoesBTSandOSaddress" class="sidebar-subheading">
-          What challenges do BTS and OS address?
-        </a>
-          <ul>
-            <li>
-              <a href="#credibility"> Credibility </a>
-            </li>
-            <li>
-              <a href="#generalizability"> Generalizability and 
-              Representativeness </a>
-            </li>
-          </ul>
-        <a href="#gettinginvolved" class="sidebar-subheading">
-          Getting Involved in BTS and OS
-        </a>
-          <ul>
-            <li> 
-              <a href="#thingstocheck">
-                Things to Check and Consider Before Joining
-              </a>
-            </li>
-            <li>
-              <a href="#forstudents">
-                For Students and Trainees Considering Joining
-              </a>
-            </li>
-          </ul>
-        <a href="#intrototools" class="sidebar-subheading">
-          Introduction to Tools for BTS and OS 
-        </a>
-    </aside>
+  <aside class="side-index">
+    <h2>Contents</h2>
+      <a href="#introductiontoBTS" class="sidebar-subheading">Introduction to BTS</a> 
+        <ul>
+          <li>
+            <a href="#acrossfields"> How has BTS been implemented across 
+            different research fields?</a>
+          </li>
+        </ul>
+      <a href="#WhatisOSrelatestoBTS?" class="sidebar-subheading">
+        What is Open Science and How does it relate to BTS?
+      </a>
+      <a href="#WhatdoesBTSandOSaddress" class="sidebar-subheading">
+        What challenges do BTS and OS address?
+      </a>
+        <ul>
+          <li>
+            <a href="#credibility"> Credibility </a>
+          </li>
+          <li>
+            <a href="#generalizability"> Generalizability and 
+            Representativeness </a>
+          </li>
+        </ul>
+      <a href="#gettinginvolved" class="sidebar-subheading">
+        Getting Involved in BTS and OS
+      </a>
+        <ul>
+          <li> 
+            <a href="#thingstocheck">
+              Things to Check and Consider Before Joining
+            </a>
+          </li>
+          <li>
+            <a href="#forstudents">
+              For Students and Trainees Considering Joining
+            </a>
+          </li>
+        </ul>
+      <a href="#intrototools" class="sidebar-subheading">
+        Introduction to Tools for BTS and OS 
+      </a>
+  </aside>
 
   <!-- PAGE CONTENT -->
   <main class="content" style="flex:1 1 0; min-width:0; width:0;">
