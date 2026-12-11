@@ -454,15 +454,6 @@ full-width: true
   <aside class="side-index">
     <h2>Contents</h2>
       <a href="#introductiontoBTS" class="sidebar-subheading">Introduction to BTS</a> 
-        <ul>
-          <li>
-            <a href="#acrossfields"> How has BTS been implemented across 
-            different research fields?</a>
-          </li>
-        </ul>
-      <a href="#WhatisOSrelatestoBTS?" class="sidebar-subheading">
-        What is Open Science and How does it relate to BTS?
-      </a>
       <a href="#WhatdoesBTSandOSaddress" class="sidebar-subheading">
         What challenges do BTS and OS address?
       </a>
