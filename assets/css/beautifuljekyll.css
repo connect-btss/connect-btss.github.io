@@ -1607,3 +1607,37 @@ html {
     flex-direction: column;
   }
 }
+
+
+/* Give the page more horizontal room */
+main.container {
+  max-width: 1450px;
+  width: 96%;
+}
+
+/* Keep the sidebar readable */
+.side-index {
+  flex: 0 0 220px;
+  width: 220px;
+  margin-left: 0;
+}
+
+/* Allow the main content to use remaining space */
+main.content {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 768px) {
+  main.container {
+    width: 100%;
+  }
+
+  .side-index {
+    position: relative;
+    width: 100%;
+    flex: 0 0 100%;
+    margin-left: 0;
+  }
+}
