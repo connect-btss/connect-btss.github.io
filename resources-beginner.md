@@ -546,7 +546,7 @@ full-width: true
     </h3>
       <div id="whatisOS">
         <p class="bts-os-description">
-          A concept that is related to, but differs from, BTS, is OS. Open Science 
+          A concept that is related to, but differs from BTS, is OS. Open Science 
           (OS) refers to a method of conducting research in which practices, 
           processes, and results are transparent and accessible to the public
           <a href="https://science.gc.ca/site/science/en/open-science">[10]</a>.
