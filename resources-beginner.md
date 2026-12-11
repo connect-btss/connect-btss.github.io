@@ -61,7 +61,7 @@ full-width: true
 }
 
 .hero-content {
-  max-width: 1000px;
+  max-width: 1500px;
   margin-left: auto;
   margin-right: auto;
   padding-left: 20px;
