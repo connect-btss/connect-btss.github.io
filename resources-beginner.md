@@ -405,20 +405,6 @@ title: Beginner Resources
   }
 }
 
-/* WIDEN THE MAIN PAGE CONTENT */
-main.container {
-  max-width: 1500px;
-  width: 95%;
-}
-
-/* Keep the page responsive on smaller screens */
-@media (max-width: 768px) {
-  main.container {
-    width: 100%;
-    padding-left: 15px;
-    padding-right: 15px;
-  }
-}
 </style>
 
 <!-- PAGE INTRODUCTION -->
