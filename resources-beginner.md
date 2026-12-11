@@ -575,32 +575,34 @@ full-width: true
           <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
         </p>
       </div>
+      <br>
+      <details class="bts-os-resources">
+        <summary>Resources</summary>
+        <ul>
+          <li>
+            <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
+              What is Open Science? <i>(Government of Canada)</i>
+            </a>
+            <p>Defines open science, while offering an overview of its lifecycle 
+            and influence on Canadian legislation.</p>
+          </li>
+          <li>
+            <a href="https://www.springernature.com/gp/open-science/about/benefits" target="_blank">
+              Benefits of Open Science <i>(Springer Nature)</i>
+            </a>
+            <p>Provides a concise list of the advantages of open science.</p>
+          </li>
+          <li>
+            <a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" target="_blank">
+              What are the Core Principles of OS? <i>(Bertram et al., 2023)</i>
+            </a>
+            <p>Offers examples for how open science can be implemented throughout 
+            the research lifecycle.</p>
+          </li>
+        </ul>
+      </details>
     </div>
-    <details class="bts-os-resources">
-      <summary>Resources</summary>
-      <ul>
-        <li>
-          <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-            What is Open Science? <i>(Government of Canada)</i>
-          </a>
-          <p>Defines open science, while offering an overview of its lifecycle 
-          and influence on Canadian legislation.</p>
-        </li>
-        <li>
-          <a href="https://www.springernature.com/gp/open-science/about/benefits" target="_blank">
-            Benefits of Open Science <i>(Springer Nature)</i>
-          </a>
-          <p>Provides a concise list of the advantages of open science.</p>
-        </li>
-        <li>
-          <a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" target="_blank">
-            What are the Core Principles of OS? <i>(Bertram et al., 2023)</i>
-          </a>
-          <p>Offers examples for how open science can be implemented throughout 
-          the research lifecycle.</p>
-        </li>
-      </ul>
-    </details>
+    
       
 <!--- What are the challenges --->
 <div id="WhatdoesBTSandOSaddress" class="bts-challenges-section">
