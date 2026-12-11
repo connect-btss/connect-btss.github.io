@@ -540,332 +540,330 @@ full-width: true
       </ul>
     </details>
     <br>
-    <!--- WHAT IS OS & BTS --->
-    <h3 style="margin-bottom:10px; margin-top:0; color:#364362;">
-    What Challenges do BTS and OS Respond to?
-    </h3>
-    <div id="whatisOS" style="display:flex; align-items:center; gap:30px;">
-      <!-- IMAGE ON THE LEFT -->
-      <div style="flex:0 0 20%; text-align:center;">
+  <!--- WHAT IS OS & BTS --->
+  <h3 style="margin-bottom:10px; margin-top:0; color:#364362;">
+  What Challenges do BTS and OS Respond to?
+  </h3>
+  <div id="whatisOS" style="display:flex; align-items:center; gap:30px;">
+    <!-- IMAGE ON THE LEFT -->
+    <div style="flex:0 0 20%; text-align:center;">
+      <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
+        <img
+          src="https://science.gc.ca/site/science/sites/default/files/img/2022/OpenScienceLifeCycle-500x506.png"
+          alt="Open Science Life Cycle. Circular diagram depicting four sequential 
+          and cyclical broad categories of open science. Example practices from each 
+          category appear in an outside ring. Source: Government of Canada.">
+      </a>
+      <p class="bts-os-source">
+        Source:
         <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-          <img
-            src="https://science.gc.ca/site/science/sites/default/files/img/2022/OpenScienceLifeCycle-500x506.png"
-            alt="Open Science Life Cycle. Circular diagram depicting four sequential 
-            and cyclical broad categories of open science. Example practices from each 
-            category appear in an outside ring. Source: Government of Canada.">
+          Government of Canada
         </a>
-        <p class="bts-os-source">
-          Source:
-          <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-            Government of Canada
-          </a>
-        </p>
-      </div>
-      <!-- DESCRIPTION ON THE RIGHT -->
-      <div style="flex:1; min-width:0;">
-        <p style="margin-top:0;">
-          A concept that is related to, but differs from BTS, is OS. Open Science 
-          (OS) refers to a method of conducting research in which practices, 
-          processes, and results are transparent and accessible to the public
-          <a href="https://science.gc.ca/site/science/en/open-science">[10]</a>.
-          Open Science practices are commonly incorporated into BTS to support
-          transparency, reproducibility, and collaboration across large,
-          distributed research teams
-          <a href="https://www.google.com/url?q=https://doi.org/10.1098/rsos.230235&sa=D&source=docs&ust=1793152546976917&usg=AOvVaw3BlziuQYZD5IKJyF2iz5Dx">[1]</a>,
-          <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
-        </p>
-        <br>
-        <details class="bts-os-resources">
-          <summary>Resources</summary>
-          <ul>
-            <li>
-              <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-                What is Open Science? <i>(Government of Canada)</i>
-              </a>
-              <p>Defines open science, while offering an overview of its lifecycle 
-              and influence on Canadian legislation.</p>
-            </li>
-            <li>
-              <a href="https://www.springernature.com/gp/open-science/about/benefits" target="_blank">
-                Benefits of Open Science <i>(Springer Nature)</i>
-              </a>
-              <p>Provides a concise list of the advantages of open science.</p>
-            </li>
-            <li>
-              <a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" target="_blank">
-                What are the Core Principles of OS? <i>(Bertram et al., 2023)</i>
-              </a>
-              <p>Offers examples for how open science can be implemented throughout 
-              the research lifecycle.</p>
-            </li>
-          </ul>
-        </details>
-      </div>
+      </p>
     </div>
-    
-      
-<!--- What are the challenges --->
-<div id="WhatdoesBTSandOSaddress" class="bts-challenges-section">
-  <div class="beginner-section-heading">
-    <h2>What challenges do BTS and OS respond to?</h2>
+    <!-- DESCRIPTION ON THE RIGHT -->
+    <div style="flex:1; min-width:0;">
+      <p style="margin-top:0;">
+        A concept that is related to, but differs from BTS, is OS. Open Science 
+        (OS) refers to a method of conducting research in which practices, 
+        processes, and results are transparent and accessible to the public
+        <a href="https://science.gc.ca/site/science/en/open-science">[10]</a>.
+        Open Science practices are commonly incorporated into BTS to support
+        transparency, reproducibility, and collaboration across large,
+        distributed research teams
+        <a href="https://www.google.com/url?q=https://doi.org/10.1098/rsos.230235&sa=D&source=docs&ust=1793152546976917&usg=AOvVaw3BlziuQYZD5IKJyF2iz5Dx">[1]</a>,
+        <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
+      </p>
+      <details class="bts-os-resources">
+        <summary>Resources</summary>
+        <ul>
+          <li>
+            <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
+              What is Open Science? <i>(Government of Canada)</i>
+            </a>
+            <p>Defines open science, while offering an overview of its lifecycle 
+            and influence on Canadian legislation.</p>
+          </li>
+          <li>
+            <a href="https://www.springernature.com/gp/open-science/about/benefits" target="_blank">
+              Benefits of Open Science <i>(Springer Nature)</i>
+            </a>
+            <p>Provides a concise list of the advantages of open science.</p>
+          </li>
+          <li>
+            <a href="https://www.sciencedirect.com/science/article/pii/S0960982223006681" target="_blank">
+              What are the Core Principles of OS? <i>(Bertram et al., 2023)</i>
+            </a>
+            <p>Offers examples for how open science can be implemented throughout 
+            the research lifecycle.</p>
+          </li>
+        </ul>
+      </details>
+    </div>
   </div>
-  <br>
-  <div id="credibility" class="bts-challenge-subsection">
-    <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
-      Credibility
-    </h3>
-    <p style="margin-left: 30px;">
-      Credible research refers to research that is trusted, reliable, 
-      and accurate. Transparency, replication, and reproducibility can 
-      help researchers evaluate and strengthen that credibility.
-    </p>
-    <ul>
-      <li>
-        <div id="transparency" class="sidebar-subheading">
-          <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
-            Transparency
-          </h3>
-          <p style="margin-left: 30px;">
-            Transparency makes research processes, decisions, and outputs 
-            more visible and accessible to others.
-          </p>
-          <details class="bts-os-resources">
-            <summary style="margin-left: 30px;">
-              Click to expand
-            </summary>
-          <div class="card card-lighterblue">
-            <div class="box-white">
-              <div class="header-blue">
-                <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
-                  How to make your research more transparent?
-                </h3>
-                </div> <!--- closing blue header --->
-                <br>
-                <ul>
-                  <li>
-                    <strong>Pregrestistration vs Registered Report</strong>
-                    <p>
-                      Preregistration and Registered Reports offer several 
-                      benefits to researchers and the scientific community 
-                      by promoting transparency, methodological rigor, and 
-                      research credibility. Both approaches help researchers 
-                      clearly define their hypotheses, methods, and analyses 
-                      in advance. Registered Reports provide researchers with 
-                      early peer-review feedback and may offer in-principle 
-                      acceptance, reducing publication uncertainty and making 
-                      null findings more publishable. Below, an overview of 
-                      distinctions between preregistration and registered 
-                      reports is presented in a table:
+
+  <!--- What are the challenges --->
+  <div id="WhatdoesBTSandOSaddress" class="bts-challenges-section">
+    <div class="beginner-section-heading">
+      <h2>What challenges do BTS and OS respond to?</h2>
+    </div>
+    <br>
+    <div id="credibility" class="bts-challenge-subsection">
+      <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+        Credibility
+      </h3>
+      <p style="margin-left: 30px;">
+        Credible research refers to research that is trusted, reliable, 
+        and accurate. Transparency, replication, and reproducibility can 
+        help researchers evaluate and strengthen that credibility.
+      </p>
+      <ul>
+        <li>
+          <div id="transparency" class="sidebar-subheading">
+            <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
+              Transparency
+            </h3>
+            <p style="margin-left: 30px;">
+              Transparency makes research processes, decisions, and outputs 
+              more visible and accessible to others.
+            </p>
+            <details class="bts-os-resources">
+              <summary style="margin-left: 30px;">
+                Click to expand
+              </summary>
+            <div class="card card-lighterblue">
+              <div class="box-white">
+                <div class="header-blue">
+                  <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
+                    How to make your research more transparent?
+                  </h3>
+                  </div> <!--- closing blue header --->
+                  <br>
+                  <ul>
+                    <li>
+                      <strong>Pregrestistration vs Registered Report</strong>
+                      <p>
+                        Preregistration and Registered Reports offer several 
+                        benefits to researchers and the scientific community 
+                        by promoting transparency, methodological rigor, and 
+                        research credibility. Both approaches help researchers 
+                        clearly define their hypotheses, methods, and analyses 
+                        in advance. Registered Reports provide researchers with 
+                        early peer-review feedback and may offer in-principle 
+                        acceptance, reducing publication uncertainty and making 
+                        null findings more publishable. Below, an overview of 
+                        distinctions between preregistration and registered 
+                        reports is presented in a table:
+                      </p>
+                      <table>
+                        <tr><th>Feature</th><th>Preregistration</th><th>Registered Reports</th>
+                        </tr>
+                        <tr><td><strong>What is it?</strong></td><td>A research plan written before data analysis (or data collection).</td><td>A publication format where the study proposal undergoes peer review before results are known.</td>
+                        </tr>
+                        <tr><td><strong>Main Goal</strong></td><td>Increase transparency and reduce QRPs.</td><td>Increase transparency and reduce publication bias by evaluating research by its hypotheses and methods over its outcomes.</td>
+                        </tr>
+                        <tr><td><strong>Publication Guarantee</strong></td><td>No publication guarantee.</td><td>“In-principle acceptance” if authors follow approved protocol.</td>
+                        </tr>
+                        <tr><td><strong>Where can it be submitted?</strong></td><td>Public repositories</td><td>Submitted directly to a journal that offers the Registered Report format.</td>
+                        </tr>
+                        <tr><td><strong>Typical Review Process</strong></td><td>No formal feedback.</td><td>Two-stage peer review: before and after data collection.</td>
+                        </tr>
+                        <tr><td><strong>Output</strong></td><td>Public preregistration document.</td><td>Peer-reviewed journal article.</td>
+                        </tr>
+                      </table>
+                      <details class="bts-os-resources">
+                        <summary><i>Resources</i></summary>
+                        <br>
+                          <ul>
+                            <li><a href="https://www.cos.io/initiatives/prereg" target="_blank">Preregistration <i>(COS)</i></a><br>“...specifying your research plan in advance of your study and submitting it to a registry.” 
+                            </li>
+                            <li><a href="https://www.cos.io/initiatives/registered-reports" target="_blank">Registered Reports <i>(COS)</i></a><br>“...a publishing format that emphasizes the importance of the research question and the quality of methodology by conducting peer review prior to data collection.”
+                            </li>
+                            <li><a href="https://www.aje.com/arc/pre-registration-vs-registered-reports" target="_blank">What is the Difference Between Preregistration and Registered Reports? <i>(American Journal Experts)</i></a><br>Explains how preregistration and registered reports both serve as open science practices, while differing in their primary intentions.
+                            </li>
+                          </ul>
+                      </details>
+                    <br>
+                      <li><strong>FAIR Data</strong></li>
+                          FAIR data is <b>F</b>indable, <b>A</b>ccessible, 
+                          <b>I</b>nteroperable, and <b>R</b>eusable
+                        <details class="bts-os-resources">
+                          <summary><i>Resources</i></summary>
+                            <ul>
+                              <li><a href="https://www.go-fair.org/fair-principles/" 
+                              target="_blank">FAIR Principles (GO FAIR) </a></li>
+                              <li><a href="https://www.nature.com/articles/sdata201618" 
+                              target="_blank"> The FAIR Guiding Principles for Scientific Data Management and Stewardship</a></li>
+                            </ul>
+                        </details>
+                      <br>
+                      <li><strong>Authorship / Contribution Reporting</strong></li>
+                        <details class="bts-os-resources">
+                          <summary><i>Resources</i></summary>
+                            <ul>
+                              <li><a href="https://credit.niso.org/" target="_blank">
+                              CRediT (Contributor Roles Taxonomy)</a></li>
+                              <li><a href="https://rollercoaster.shinyapps.io/tenzing/" 
+                              target="_blank">tenzing: Documenting contributorship with CRediT</a></li>
+                            </ul>
+                        </details>
+                      <br>
+                      <li><strong>Collaboration Agreements</strong></li>
+                          Collaboration agreements are documents that 
+                          transparently outline the terms of a joint project
+                        <details class="bts-os-resources">
+                          <summary><i>Resources</i></summary>  
+                            <ul>
+                              <li><a href="https://guides.lib.vt.edu/teamscience/TeamCollaborationAgreements" target="_blank">Science of Team Science Resources for Collaboration Agreements</a> (Virginia Tech University Libraries)</li>
+                              <li><a href="https://docs.google.com/document/d/10OBQvOG5A0h64Sr_JuSLCiF89LhCUP8xmKeUzrpyLHA/edit?tab=t.0" target="_blank">ManyBabies template</a></li>
+                            </ul>
+                        </details>
+                      </li>
+                    </ul>
+                </div> <!--- closing white box --->
+              </div> <!--- closing card lighterblue --->
+          </details>
+        </div> <!--- closing transparency --->
+        </li>
+        <br>
+        <li>
+          <div id="replication" class="sidebar-subheading">
+            <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
+              Replication and Reproducibility
+            </h3>
+            <p style="margin-left: 30px;"> 
+              Replication and reproducibility provide ways to evaluate 
+              the trustworthiness of scientific findings. Replication 
+              examines whether a finding can be observed again using new 
+              data, while reproducibility examines whether reported results 
+              can be regenerated from the original data and analytic workflow.
+            </p>
+            <details class="bts-os-resources">
+              <summary style="margin-left: 30px;">
+                Click to expand
+              </summary>
+                <div class="card card-lighterblue">
+                  <div class="box-white">
+                    <div class="header-blue">
+                      <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
+                        What is the Replication Crisis?
+                      </h3>
+                    </div> <!--- closing header blue -->
+                    <p style="font-size: 16px;">
+                      Replication of previous research designs allow 
+                      researchers to verify findings, and confirm the 
+                      reliability of previous studies. The replication 
+                      crisis refers to an issue in the scientific community, 
+                      where researchers are unable to replicate previous 
+                      studies’ results. This has led the scientific community 
+                      to question the reliability and validity of previous 
+                      research findings. 
+                    </p>
+                    <p style="font-size: 16px;">
+                      Replication and reproducibility both play important 
+                      roles in strengthening confidence in scientific 
+                      research, but they address different questions and 
+                      differ in the data they use.
                     </p>
                     <table>
-                      <tr><th>Feature</th><th>Preregistration</th><th>Registered Reports</th>
+                      <tr><th>Feature</th><th>Replication</th><th>Reproducibility</th>
                       </tr>
-                      <tr><td><strong>What is it?</strong></td><td>A research plan written before data analysis (or data collection).</td><td>A publication format where the study proposal undergoes peer review before results are known.</td>
+                      <tr><td>Workflow</td><td>Same workflow</td><td>Same workflow</td>
                       </tr>
-                      <tr><td><strong>Main Goal</strong></td><td>Increase transparency and reduce QRPs.</td><td>Increase transparency and reduce publication bias by evaluating research by its hypotheses and methods over its outcomes.</td>
+                      <tr><td>Data used</td><td>New data</td><td>Original data</td>
                       </tr>
-                      <tr><td><strong>Publication Guarantee</strong></td><td>No publication guarantee.</td><td>“In-principle acceptance” if authors follow approved protocol.</td>
-                      </tr>
-                      <tr><td><strong>Where can it be submitted?</strong></td><td>Public repositories</td><td>Submitted directly to a journal that offers the Registered Report format.</td>
-                      </tr>
-                      <tr><td><strong>Typical Review Process</strong></td><td>No formal feedback.</td><td>Two-stage peer review: before and after data collection.</td>
-                      </tr>
-                      <tr><td><strong>Output</strong></td><td>Public preregistration document.</td><td>Peer-reviewed journal article.</td>
+                      <tr><td>Goal</td><td>Generalizability</td><td>Computational Validity</td>
                       </tr>
                     </table>
+                    <br>  
                     <details class="bts-os-resources">
-                      <summary><i>Resources</i></summary>
-                      <br>
+                      <summary style="margin-left: 30px;"><i>Resources</i></summary>
                         <ul>
-                          <li><a href="https://www.cos.io/initiatives/prereg" target="_blank">Preregistration <i>(COS)</i></a><br>“...specifying your research plan in advance of your study and submitting it to a registry.” 
+                          <li><a href="https://www.aje.com/arc/why-is-replication-in-research-important" target="_blank">Why is Replication in Research Important? (American Journal Experts)</a><br>
+                            Describes the process of replication, and its 
+                            importance in the scientific process.
+                          </li>  
+                          <li><a href="https://www.ebsco.com/research-starters/science/replication-crisis" target="_blank">The History of the Replication Crisis (Caffrey, 2024)</a><br>
+                            Explains the origins of the replication crisis.
                           </li>
-                          <li><a href="https://www.cos.io/initiatives/registered-reports" target="_blank">Registered Reports <i>(COS)</i></a><br>“...a publishing format that emphasizes the importance of the research question and the quality of methodology by conducting peer review prior to data collection.”
-                          </li>
-                          <li><a href="https://www.aje.com/arc/pre-registration-vs-registered-reports" target="_blank">What is the Difference Between Preregistration and Registered Reports? <i>(American Journal Experts)</i></a><br>Explains how preregistration and registered reports both serve as open science practices, while differing in their primary intentions.
+                          <li><a href="https://www.tandfonline.com/doi/epdf/10.1080/23743603.2019.1684822?needAccess=true" target="_blank">Implications of the Replication Crisis <i>(Anvari & Lakens, 2018)</i></a><br>
+                            Explores the impact of the replication crisis 
+                            on the public's trust in psychological science.
+                          </li> 
+                          <li><a href="https://pose.open.ubc.ca/open-research/open-workflows/reproducibility-and-replicability/" target="_blank">What is the Difference Between Replicability and Reproducibility? <i>(UBC)</i></a><br>
+                            Differentiates replicability and reproducibility, 
+                            by comparing how they utilize data sets.
+                            <ul>
+                              <li><a href="https://forrt.org/glossary/english/computational_reproducibility/" target="_blank">Computational Reproducibility <i>(FORRT)</i></a>
+                              </li>
+                              <li><a href="https://blog.ml.cmu.edu/2020/08/31/5-reproducibility/" target="_blank">More on reproducibility <i>(CMU ML Blog)</i></a>
+                              </li>
+                            </ul>
                           </li>
                         </ul>
                     </details>
-                  <br>
-                    <li><strong>FAIR Data</strong></li>
-                        FAIR data is <b>F</b>indable, <b>A</b>ccessible, 
-                        <b>I</b>nteroperable, and <b>R</b>eusable
-                      <details class="bts-os-resources">
-                        <summary><i>Resources</i></summary>
-                          <ul>
-                            <li><a href="https://www.go-fair.org/fair-principles/" 
-                            target="_blank">FAIR Principles (GO FAIR) </a></li>
-                            <li><a href="https://www.nature.com/articles/sdata201618" 
-                            target="_blank"> The FAIR Guiding Principles for Scientific Data Management and Stewardship</a></li>
-                          </ul>
-                      </details>
-                    <br>
-                    <li><strong>Authorship / Contribution Reporting</strong></li>
-                      <details class="bts-os-resources">
-                        <summary><i>Resources</i></summary>
-                          <ul>
-                            <li><a href="https://credit.niso.org/" target="_blank">
-                            CRediT (Contributor Roles Taxonomy)</a></li>
-                            <li><a href="https://rollercoaster.shinyapps.io/tenzing/" 
-                            target="_blank">tenzing: Documenting contributorship with CRediT</a></li>
-                          </ul>
-                      </details>
-                    <br>
-                    <li><strong>Collaboration Agreements</strong></li>
-                        Collaboration agreements are documents that 
-                        transparently outline the terms of a joint project
-                      <details class="bts-os-resources">
-                        <summary><i>Resources</i></summary>  
-                          <ul>
-                            <li><a href="https://guides.lib.vt.edu/teamscience/TeamCollaborationAgreements" target="_blank">Science of Team Science Resources for Collaboration Agreements</a> (Virginia Tech University Libraries)</li>
-                            <li><a href="https://docs.google.com/document/d/10OBQvOG5A0h64Sr_JuSLCiF89LhCUP8xmKeUzrpyLHA/edit?tab=t.0" target="_blank">ManyBabies template</a></li>
-                          </ul>
-                      </details>
-                    </li>
-                  </ul>
-              </div> <!--- closing white box --->
-            </div> <!--- closing card lighterblue --->
+                  </div> <!-- closing box white --->
+                </div> <!--- closing card lighterblue --->
+            </details>
+          </div> <!-- closing replication --->
+          </li>
+        </ul>
+      </div> <!--- closing credibility --->
+      <div id="generalizability" class="bts-challenge-subsection">
+        <h3 style="margin-bottom:0;margin-top:0;color:#364362;margin-left: 30px;">
+          Generalizability and Representativeness
+        </h3>
+        <p style="margin-left: 30px;">
+           Generalizability refers to the extent to which findings derived 
+           from a sample apply beyond that sample. Representativeness 
+           concerns the extent to which a sample reflects characteristics 
+           of the population relevant to the research question.
+        </p>
+        <details class="bts-os-resources">
+          <summary style="margin-left: 30px;">
+            Click to expand
+          </summary>
+            <div class="card card-lighterblue">
+              <div class="box-white">
+                <div id="WEIRDresearch" class="header-blue">
+                  <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
+                    Why has Research Historically Focused on WEIRD Populations?
+                  </h3>
+                </div>
+                <p style="font-size: 16px;"> Historically, research has 
+                oversampled North American University students. Within 
+                the research community, this population is often referred 
+                to using the ‘“WERID” acronym (Western, Educated, Industrialized, 
+                Rich, Democratic). BTS challenges this, by involving a network of 
+                individuals from across diverse locations.</p>
+                <details>
+                  <summary><i>Resources</i></summary>
+                    <ul>
+                      <li><a href="https://www2.psych.ubc.ca/~henrich/pdfs/WeirdPeople.pdf" 
+                      target="_blank">The Use of WEIRD Populations in Research 
+                      <i>(Henrich et al., 2010)</i></a><br>
+                        The original article exploring the overrepresentation 
+                        of WEIRD subjects in social and behavioural science studies.
+                      </li>  
+                      <li><a href="https://static1.squarespace.com/static/548f2ae8e4b068057bfcc7de/t/5f8ef176a5d2aa0c5c57d783/1603203450448/Go+WILD%2C+Not+WEIRD+2020.pdf" target="_blank">Go WILD not WEIRD <i>(Newson et al., 2017)</i></a><br>
+                        Offers a sampling approach known as WILD- Worldwide, 
+                        In situ, local, diverse. This approach encourages 
+                        a more representative and diverse sampling method, 
+                        shifting reliance away from WEIRD populations.
+                      </li>
+                      <li><a href="https://www.psichi.org/blogpost/987366/480469/Has-Psychology-Gotten-Any-Less-WEIRD" target="_blank">Has Psychology Gotten Less WEIRD? <i>(Brass & Charlton, 2022)</i></a><br>
+                        Explores the prevalence of WEIRD sampling in 
+                        recent research, as well as an overview of 
+                        literature exploring this sampling bias.
+                      </li>
+                    </ul>
+                </details>
+              </div> <!--- close box white --->
+            </div> <!--- close card lighterblue --->
         </details>
-      </div> <!--- closing transparency --->
-      </li>
-      <br>
-      <li>
-        <div id="replication" class="sidebar-subheading">
-          <h3 style="margin-left:30px;margin-bottom:0;margin-top:0;color:#364362;">
-            Replication and Reproducibility
-          </h3>
-          <p style="margin-left: 30px;"> 
-            Replication and reproducibility provide ways to evaluate 
-            the trustworthiness of scientific findings. Replication 
-            examines whether a finding can be observed again using new 
-            data, while reproducibility examines whether reported results 
-            can be regenerated from the original data and analytic workflow.
-          </p>
-          <details class="bts-os-resources">
-            <summary style="margin-left: 30px;">
-              Click to expand
-            </summary>
-              <div class="card card-lighterblue">
-                <div class="box-white">
-                  <div class="header-blue">
-                    <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
-                      What is the Replication Crisis?
-                    </h3>
-                  </div> <!--- closing header blue -->
-                  <p style="font-size: 16px;">
-                    Replication of previous research designs allow 
-                    researchers to verify findings, and confirm the 
-                    reliability of previous studies. The replication 
-                    crisis refers to an issue in the scientific community, 
-                    where researchers are unable to replicate previous 
-                    studies’ results. This has led the scientific community 
-                    to question the reliability and validity of previous 
-                    research findings. 
-                  </p>
-                  <p style="font-size: 16px;">
-                    Replication and reproducibility both play important 
-                    roles in strengthening confidence in scientific 
-                    research, but they address different questions and 
-                    differ in the data they use.
-                  </p>
-                  <table>
-                    <tr><th>Feature</th><th>Replication</th><th>Reproducibility</th>
-                    </tr>
-                    <tr><td>Workflow</td><td>Same workflow</td><td>Same workflow</td>
-                    </tr>
-                    <tr><td>Data used</td><td>New data</td><td>Original data</td>
-                    </tr>
-                    <tr><td>Goal</td><td>Generalizability</td><td>Computational Validity</td>
-                    </tr>
-                  </table>
-                  <br>  
-                  <details class="bts-os-resources">
-                    <summary style="margin-left: 30px;"><i>Resources</i></summary>
-                      <ul>
-                        <li><a href="https://www.aje.com/arc/why-is-replication-in-research-important" target="_blank">Why is Replication in Research Important? (American Journal Experts)</a><br>
-                          Describes the process of replication, and its 
-                          importance in the scientific process.
-                        </li>  
-                        <li><a href="https://www.ebsco.com/research-starters/science/replication-crisis" target="_blank">The History of the Replication Crisis (Caffrey, 2024)</a><br>
-                          Explains the origins of the replication crisis.
-                        </li>
-                        <li><a href="https://www.tandfonline.com/doi/epdf/10.1080/23743603.2019.1684822?needAccess=true" target="_blank">Implications of the Replication Crisis <i>(Anvari & Lakens, 2018)</i></a><br>
-                          Explores the impact of the replication crisis 
-                          on the public's trust in psychological science.
-                        </li> 
-                        <li><a href="https://pose.open.ubc.ca/open-research/open-workflows/reproducibility-and-replicability/" target="_blank">What is the Difference Between Replicability and Reproducibility? <i>(UBC)</i></a><br>
-                          Differentiates replicability and reproducibility, 
-                          by comparing how they utilize data sets.
-                          <ul>
-                            <li><a href="https://forrt.org/glossary/english/computational_reproducibility/" target="_blank">Computational Reproducibility <i>(FORRT)</i></a>
-                            </li>
-                            <li><a href="https://blog.ml.cmu.edu/2020/08/31/5-reproducibility/" target="_blank">More on reproducibility <i>(CMU ML Blog)</i></a>
-                            </li>
-                          </ul>
-                        </li>
-                      </ul>
-                  </details>
-                </div> <!-- closing box white --->
-              </div> <!--- closing card lighterblue --->
-          </details>
-        </div> <!-- closing replication --->
-        </li>
-      </ul>
-    </div> <!--- closing credibility --->
-    <div id="generalizability" class="bts-challenge-subsection">
-      <h3 style="margin-bottom:0;margin-top:0;color:#364362;margin-left: 30px;">
-        Generalizability and Representativeness
-      </h3>
-      <p style="margin-left: 30px;">
-         Generalizability refers to the extent to which findings derived 
-         from a sample apply beyond that sample. Representativeness 
-         concerns the extent to which a sample reflects characteristics 
-         of the population relevant to the research question.
-      </p>
-      <details class="bts-os-resources">
-        <summary style="margin-left: 30px;">
-          Click to expand
-        </summary>
-          <div class="card card-lighterblue">
-            <div class="box-white">
-              <div id="WEIRDresearch" class="header-blue">
-                <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
-                  Why has Research Historically Focused on WEIRD Populations?
-                </h3>
-              </div>
-              <p style="font-size: 16px;"> Historically, research has 
-              oversampled North American University students. Within 
-              the research community, this population is often referred 
-              to using the ‘“WERID” acronym (Western, Educated, Industrialized, 
-              Rich, Democratic). BTS challenges this, by involving a network of 
-              individuals from across diverse locations.</p>
-              <details>
-                <summary><i>Resources</i></summary>
-                  <ul>
-                    <li><a href="https://www2.psych.ubc.ca/~henrich/pdfs/WeirdPeople.pdf" 
-                    target="_blank">The Use of WEIRD Populations in Research 
-                    <i>(Henrich et al., 2010)</i></a><br>
-                      The original article exploring the overrepresentation 
-                      of WEIRD subjects in social and behavioural science studies.
-                    </li>  
-                    <li><a href="https://static1.squarespace.com/static/548f2ae8e4b068057bfcc7de/t/5f8ef176a5d2aa0c5c57d783/1603203450448/Go+WILD%2C+Not+WEIRD+2020.pdf" target="_blank">Go WILD not WEIRD <i>(Newson et al., 2017)</i></a><br>
-                      Offers a sampling approach known as WILD- Worldwide, 
-                      In situ, local, diverse. This approach encourages 
-                      a more representative and diverse sampling method, 
-                      shifting reliance away from WEIRD populations.
-                    </li>
-                    <li><a href="https://www.psichi.org/blogpost/987366/480469/Has-Psychology-Gotten-Any-Less-WEIRD" target="_blank">Has Psychology Gotten Less WEIRD? <i>(Brass & Charlton, 2022)</i></a><br>
-                      Explores the prevalence of WEIRD sampling in 
-                      recent research, as well as an overview of 
-                      literature exploring this sampling bias.
-                    </li>
-                  </ul>
-              </details>
-            </div> <!--- close box white --->
-          </div> <!--- close card lighterblue --->
-      </details>
-    </div> <!-- closing generalizability --->
-  <br>
-  <!---- closing challenges section --->
+      </div> <!-- closing generalizability --->
+    <br>
+    <!---- closing challenges section --->
   <!--- getting involved in BTS --->
   <div id="gettinginvolved" class="bts-involvement-section">
     <div class="beginner-section-heading">
