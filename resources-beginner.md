@@ -546,7 +546,7 @@ full-width: true
     </h3>
     <div id="whatisOS" style="display:flex; align-items:center; gap:30px;">
       <!-- IMAGE ON THE LEFT -->
-      <div style="flex:0 0 40%; text-align:center;">
+      <div style="flex:0 0 20%; text-align:center;">
         <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
           <img
             src="https://science.gc.ca/site/science/sites/default/files/img/2022/OpenScienceLifeCycle-500x506.png"
