@@ -546,7 +546,6 @@ full-width: true
       What Challenges do BTS and OS Respond to?
       </h3>
     <!-- Left column: explanation and resources -->
-    <div class="bts-os-text">
       <div id="whatisOS">
         <p class="bts-os-description">
           A concept that is related to, but differs from, BTS, is OS. Open Science 
