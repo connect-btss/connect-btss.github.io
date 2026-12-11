@@ -405,6 +405,20 @@ title: Beginner Resources
   }
 }
 
+/* WIDEN THE MAIN PAGE CONTENT */
+main.container {
+  max-width: 1500px;
+  width: 95%;
+}
+
+/* Keep the page responsive on smaller screens */
+@media (max-width: 768px) {
+  main.container {
+    width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
 </style>
 
 <!-- PAGE INTRODUCTION -->
@@ -483,7 +497,7 @@ title: Beginner Resources
   </aside>
 
   <!-- PAGE CONTENT -->
-  <main class="content" style="flex:1 1 0; min-width:0; width:0;">
+  <main class="content" style="flex:1 1 0; min-width:0; width:auto;">
   <!-- BIG TEAM SCIENCE -->
   <div id="introductiontoBTS">
     <div class="beginner-section-heading">
