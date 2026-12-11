@@ -541,11 +541,29 @@ full-width: true
     </details>
     <br>
     <!--- WHAT IS OS & BTS --->
-    <h3 style="margin-bottom:5px; margin-top:0; color:#364362;">
+    <h3 style="margin-bottom:10px; margin-top:0; color:#364362;">
     What Challenges do BTS and OS Respond to?
     </h3>
-      <div id="whatisOS">
-        <p class="bts-os-description">
+    <div id="whatisOS" style="display:flex; align-items:center; gap:30px;">
+      <!-- IMAGE ON THE LEFT -->
+      <div style="flex:0 0 40%; text-align:center;">
+        <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
+          <img
+            src="https://science.gc.ca/site/science/sites/default/files/img/2022/OpenScienceLifeCycle-500x506.png"
+            alt="Open Science Life Cycle. Circular diagram depicting four sequential 
+            and cyclical broad categories of open science. Example practices from each 
+            category appear in an outside ring. Source: Government of Canada.">
+        </a>
+        <p class="bts-os-source">
+          Source:
+          <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
+            Government of Canada
+          </a>
+        </p>
+      </div>
+      <!-- DESCRIPTION ON THE RIGHT -->
+      <div style="flex:1; min-width:0;">
+        <p style="margin-top:0;">
           A concept that is related to, but differs from BTS, is OS. Open Science 
           (OS) refers to a method of conducting research in which practices, 
           processes, and results are transparent and accessible to the public
@@ -556,7 +574,8 @@ full-width: true
           <a href="https://www.google.com/url?q=https://doi.org/10.1098/rsos.230235&sa=D&source=docs&ust=1793152546976917&usg=AOvVaw3BlziuQYZD5IKJyF2iz5Dx">[1]</a>,
           <a href="https://journals.sagepub.com/doi/10.1177/17456916221082970">[3]</a>.
         </p>
-        <details class="bts-os-resources">
+      </div>
+      <details class="bts-os-resources">
           <summary>Resources</summary>
           <ul>
             <li>
@@ -580,23 +599,9 @@ full-width: true
               the research lifecycle.</p>
             </li>
           </ul>
-        </details>
-      </div>
-      <div class="bts-os-image">
-        <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-          <img
-            src="https://science.gc.ca/site/science/sites/default/files/img/2022/OpenScienceLifeCycle-500x506.png"
-            alt="Open Science Life Cycle. Circular diagram depicting four sequential 
-            and cyclical broad categories of open science. Example practices from each 
-            category appear in an outside ring. Source: Government of Canada.">
-        </a>
-        <p class="bts-os-source">
-          Source:
-          <a href="https://science.gc.ca/site/science/en/open-science" target="_blank">
-            Government of Canada
-          </a>
-        </p>
-      </div>
+      </details>
+    </div>
+      
 <!--- What are the challenges --->
 <div id="WhatdoesBTSandOSaddress" class="bts-challenges-section">
   <div class="beginner-section-heading">
