@@ -736,11 +736,11 @@ full-width: true
               Click to expand
             </summary>
               <div class="header-blue">
-                <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
+                <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;margin-left: 30px;"> 
                   What is the Replication Crisis?
                 </h3>
               </div> <!--- closing header blue -->
-              <p style="font-size: 16px;">
+              <p style="font-size: 16px;margin-left: 30px;">
                 Replication of previous research designs allow 
                 researchers to verify findings, and confirm the 
                 reliability of previous studies. The replication 
@@ -750,7 +750,7 @@ full-width: true
                 to question the reliability and validity of previous 
                 research findings. 
               </p>
-              <p style="font-size: 16px;">
+              <p style="font-size: 16px;margin-left: 30px;">
                 Replication and reproducibility both play important 
                 roles in strengthening confidence in scientific 
                 research, but they address different questions and 
@@ -759,7 +759,7 @@ full-width: true
               <br>  
               <details class="bts-os-resources">
                 <summary style="margin-left: 30px;"><i>Resources</i></summary>
-                  <ul>
+                  <ul style="margin-left: 30px;">
                     <li><a href="https://www.aje.com/arc/why-is-replication-in-research-important" target="_blank">Why is Replication in Research Important? (American Journal Experts)</a><br>
                       Describes the process of replication, and its 
                       importance in the scientific process.
