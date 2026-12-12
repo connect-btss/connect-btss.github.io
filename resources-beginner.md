@@ -601,9 +601,8 @@ full-width: true
       </details>
     </div>
   </div>
-  <br>
   <!--- What are the challenges --->
-  <div id="WhatdoesBTSandOSaddress" class="bts-challenges-section">
+  <div id="WhatdoesBTSandOSaddress" class="bts-challenges-section" style="margin-bottom:0;margin-top:20px">
     <div class="beginner-section-heading">
       <h2>What challenges do BTS and OS respond to?</h2>
     </div>
