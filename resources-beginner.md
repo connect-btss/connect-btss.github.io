@@ -454,8 +454,8 @@ full-width: true
   <aside class="side-index" style="flex:0 0 190px; min-width:0; margin-left:30px;">
     <h2>Contents</h2>
       <a href="#introductiontoBTS" class="sidebar-subheading">Introduction to BTS</a> 
-      <a href="#WhatdoesBTSandOSaddress" class="sidebar-subheading">
-        What Challenges do BTS and OS Address?
+      <a href="#WhatdoesBTSaddress" class="sidebar-subheading">
+        What Challenges does BTS Respond to?
       </a>
         <ul>
           <li>
@@ -542,7 +542,7 @@ full-width: true
     <br>
   <!--- WHAT IS OS & BTS --->
   <h3 style="margin-bottom:10px; margin-top:0; color:#364362;">
-  What Challenges do BTS and OS Respond to?
+  What Challenges does BTS Respond to?
   </h3>
   <div id="whatisOS" style="display:flex; align-items:center; gap:30px;">
     <!-- IMAGE ON THE LEFT -->
@@ -602,7 +602,7 @@ full-width: true
     </div>
   </div>
   <!--- What are the challenges --->
-  <div id="WhatdoesBTSandOSaddress" class="bts-challenges-section" style="margin-bottom:0;margin-top:20px">
+  <div id="WhatdoesBTSaddress" class="bts-challenges-section" style="margin-bottom:0;margin-top:20px">
     <div class="beginner-section-heading">
       <h2>What challenges do BTS and OS respond to?</h2>
     </div>
