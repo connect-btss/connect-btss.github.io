@@ -619,18 +619,18 @@ full-width: true
       <div style="display:flex; gap:20px; align-items:flex-start; width:100%;">
         <!-- TRANSPARENCY CARD -->
         <div id="transparency" class="card card-lighterblue"
-             style="flex:1; min-width:0; padding:20px;">
+             style="flex:1; min-width:0; padding:20px;margin-bottom:10px;">
           <h3 style="margin:0; color:#364362;">Transparency</h3>
           <p>
             Transparency makes research processes, decisions, and outputs
             more visible and accessible to others.
           </p>
-          <details class="bts-os-resources">
+          <details class="bts-os-resources" style="margin-bottom:10px;">
             <summary>
               Click to expand
             </summary>
             <div class="header-blue" style="margin-left: 30px; margin-top: 10px; 
-              margin-bottom: 10px">
+              margin-bottom:10px;">
               <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;">
                 How to Make Your Research More Transparent?
               </h3>
