@@ -721,7 +721,7 @@ full-width: true
       <!-- REPLICATION CARD -->
       <div id="replication" class="card card-lighterblue"
            style="flex:1; min-width:0; padding:20px;">
-          <h3 style="margin:0; color:#364362;margin-left: 30px;margin-bottom:10px;margin-top:10px">
+          <h3 style="margin:0; color:#364362;margin-bottom:10px;margin-top:10px">
             Replication and Reproducibility
           </h3>
           <p>
