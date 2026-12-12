@@ -607,7 +607,7 @@ full-width: true
       <h2>What challenges do BTS and OS respond to?</h2>
     </div>
     <div id="credibility" class="bts-challenge-subsection">
-      <h3 style="margin-bottom:0;margin-top:0;margin-left:30px;color:#364362;">
+      <h3 style="margin-bottom:10px;margin-top:0;margin-left:30px;color:#364362;">
         Credibility
       </h3>
       <p style="margin-left: 30px;">
@@ -735,57 +735,54 @@ full-width: true
             <summary style="margin-left: 30px;">
               Click to expand
             </summary>
-              <div class="card card-lighterblue">
-                <div class="box-white">
-                  <div class="header-blue">
-                    <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
-                      What is the Replication Crisis?
-                    </h3>
-                  </div> <!--- closing header blue -->
-                  <p style="font-size: 16px;">
-                    Replication of previous research designs allow 
-                    researchers to verify findings, and confirm the 
-                    reliability of previous studies. The replication 
-                    crisis refers to an issue in the scientific community, 
-                    where researchers are unable to replicate previous 
-                    studies’ results. This has led the scientific community 
-                    to question the reliability and validity of previous 
-                    research findings. 
-                  </p>
-                  <p style="font-size: 16px;">
-                    Replication and reproducibility both play important 
-                    roles in strengthening confidence in scientific 
-                    research, but they address different questions and 
-                    differ in the data they use.
-                  </p>
-                  <br>  
-                  <details class="bts-os-resources">
-                    <summary style="margin-left: 30px;"><i>Resources</i></summary>
+              <div class="header-blue">
+                <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
+                  What is the Replication Crisis?
+                </h3>
+              </div> <!--- closing header blue -->
+              <p style="font-size: 16px;">
+                Replication of previous research designs allow 
+                researchers to verify findings, and confirm the 
+                reliability of previous studies. The replication 
+                crisis refers to an issue in the scientific community, 
+                where researchers are unable to replicate previous 
+                studies’ results. This has led the scientific community 
+                to question the reliability and validity of previous 
+                research findings. 
+              </p>
+              <p style="font-size: 16px;">
+                Replication and reproducibility both play important 
+                roles in strengthening confidence in scientific 
+                research, but they address different questions and 
+                differ in the data they use.
+              </p>
+              <br>  
+              <details class="bts-os-resources">
+                <summary style="margin-left: 30px;"><i>Resources</i></summary>
+                  <ul>
+                    <li><a href="https://www.aje.com/arc/why-is-replication-in-research-important" target="_blank">Why is Replication in Research Important? (American Journal Experts)</a><br>
+                      Describes the process of replication, and its 
+                      importance in the scientific process.
+                    </li>  
+                    <li><a href="https://www.ebsco.com/research-starters/science/replication-crisis" target="_blank">The History of the Replication Crisis (Caffrey, 2024)</a><br>
+                      Explains the origins of the replication crisis.
+                    </li>
+                    <li><a href="https://www.tandfonline.com/doi/epdf/10.1080/23743603.2019.1684822?needAccess=true" target="_blank">Implications of the Replication Crisis <i>(Anvari & Lakens, 2018)</i></a><br>
+                      Explores the impact of the replication crisis 
+                      on the public's trust in psychological science.
+                    </li> 
+                    <li><a href="https://pose.open.ubc.ca/open-research/open-workflows/reproducibility-and-replicability/" target="_blank">What is the Difference Between Replicability and Reproducibility? <i>(UBC)</i></a><br>
+                      Differentiates replicability and reproducibility, 
+                      by comparing how they utilize data sets.
                       <ul>
-                        <li><a href="https://www.aje.com/arc/why-is-replication-in-research-important" target="_blank">Why is Replication in Research Important? (American Journal Experts)</a><br>
-                          Describes the process of replication, and its 
-                          importance in the scientific process.
-                        </li>  
-                        <li><a href="https://www.ebsco.com/research-starters/science/replication-crisis" target="_blank">The History of the Replication Crisis (Caffrey, 2024)</a><br>
-                          Explains the origins of the replication crisis.
+                        <li><a href="https://forrt.org/glossary/english/computational_reproducibility/" target="_blank">Computational Reproducibility <i>(FORRT)</i></a>
                         </li>
-                        <li><a href="https://www.tandfonline.com/doi/epdf/10.1080/23743603.2019.1684822?needAccess=true" target="_blank">Implications of the Replication Crisis <i>(Anvari & Lakens, 2018)</i></a><br>
-                          Explores the impact of the replication crisis 
-                          on the public's trust in psychological science.
-                        </li> 
-                        <li><a href="https://pose.open.ubc.ca/open-research/open-workflows/reproducibility-and-replicability/" target="_blank">What is the Difference Between Replicability and Reproducibility? <i>(UBC)</i></a><br>
-                          Differentiates replicability and reproducibility, 
-                          by comparing how they utilize data sets.
-                          <ul>
-                            <li><a href="https://forrt.org/glossary/english/computational_reproducibility/" target="_blank">Computational Reproducibility <i>(FORRT)</i></a>
-                            </li>
-                            <li><a href="https://blog.ml.cmu.edu/2020/08/31/5-reproducibility/" target="_blank">More on reproducibility <i>(CMU ML Blog)</i></a>
-                            </li>
-                          </ul>
+                        <li><a href="https://blog.ml.cmu.edu/2020/08/31/5-reproducibility/" target="_blank">More on reproducibility <i>(CMU ML Blog)</i></a>
                         </li>
                       </ul>
-                  </details>
-              </div> <!--- closing card lighterblue --->
+                    </li>
+                  </ul>
+              </details>
           </details>
         </div>
       </div>
