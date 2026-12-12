@@ -1218,51 +1218,93 @@ full-width: true
     </details>
     </div> <!-- closing bts-involvement-content -->
   </div> <!-- closing gettinginvolved -->
-      <!--- tools --->
-      <div style="width: 100%; display: flex; flex-direction: column; gap: 20px; align-items: stretch; margin-bottom: 40px;">
-        <div id="intrototools" class="header-teal">
-          <h2 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
-            Introduction to Tools for BTS and OS
-          </h2>
-        </div>
-        <ul>
-          <li>
-            <strong>Repository:</strong> An online archive for the storage of 
-            digital objects including research outputs, manuscripts, analysis 
-            code, and/or data (Lonsdorf, 2026).
-          </li>
-          <li>
-            <strong>Data Sharing:</strong> A collection of practices, data, 
-            and technologies that make research outputs accessible and reusable 
-            by other researchers (Elsherif et al., 2026).
-          </li>
-          <li>
-            <strong>Open Source Software:</strong> Freely accessible software 
-            that can be used, modified, and distributed by anyone (Open Source Initiative, 2025).
-          </li>
-          <li>
-            <strong>PsychoPy:</strong> Open-source software based on Python used for conducting behavioral experiments
-              (<a href="https://www.psychopy.org/" target="_blank" rel="noopener noreferrer">Peirce et al., 2019 / PsychoPy</a>).
-          </li>
-          <li>
-            <strong>R / RStudio:</strong> R is a programming language for statistical 
-            computing, and RStudio is an integrated development environment 
-            used for data management, cleaning, and analysis.
-            <br>
-            <a href="https://posit.co/download/rstudio-desktop/" target="_blank" rel="noopener noreferrer">Beginner’s Guide to RStudio</a> |
-            <a href="https://posit.co/resources/cheatsheets/" target="_blank" rel="noopener noreferrer">Posit Cheatsheets</a>
-          </li>
-          <li>
-            <strong>GitHub:</strong> A cloud-based platform that allows developers 
-            and researchers to collaborate, store, and share code—especially useful 
-            for large-scale projects such as BTS.
-            <br>
-            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a> |
-            <a href="https://guides.github.com/" target="_blank" rel="noopener noreferrer">Guide to Using GitHub</a> |
-            <a href="https://www.datacamp.com/tutorial/github-and-git" target="_blank" rel="noopener noreferrer">DataCamp Introduction to GitHub</a>
-          </li>
-        </ul>
-    </div> <!--- closing flex -->
+  <!-- EXAMPLES OF WHERE TO START / GET INVOLVED -->
+  <div id="bts-examples" style="margin-top:30px;">
+    <h3>Examples of Where to Start / Get Involved</h3>
+    <p>
+      Explore these established collaborative research projects to learn
+      more about their work and find opportunities to get involved.
+    </p>
+    <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:15px; width:100%;">
+      <!-- MANYBABIES -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyBabies</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://manybabies.org/get_involved/" target="_blank">Get Involved</a> ·
+          <a href="https://manybabies.org/projects/" target="_blank">Projects</a> ·
+          <a href="https://manybabies.org/authorship/" target="_blank">Authorship Guidance</a> ·
+          <a href="https://manybabies.org/code_of_conduct/" target="_blank">Code of Conduct</a> ·
+          <a href="https://docs.google.com/document/d/10OBQvOG5A0h64Sr_JuSLCiF89LhCUP8xmKeUzrpyLHA/edit?tab=t.0" target="_blank">Collaboration Agreement</a>
+        </p>
+      </div>
+      <!-- MANYBIRDS -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyBirds</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://themanybirds.com/studies" target="_blank">Studies</a> ·
+          <a href="https://themanybirds.com/contact" target="_blank">Contact</a> ·
+          <a href="https://themanybirds.com/guidelines-ethics-authorship-and-code-o-conduct" target="_blank">Guidelines</a>
+        </p>
+      </div>
+      <!-- MANYDOGS -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyDogs</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://manydogs.org/getinvolved.html" target="_blank">Get Involved</a> ·
+          <a href="https://manydogs.org/faq.html" target="_blank">FAQ</a> ·
+          <a href="https://manydogs.org/codeofconduct.html" target="_blank">Code of Conduct</a>
+        </p>
+      </div>
+      <!-- MANYFISHES -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyFishes</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://themanyfishes.github.io/ManyFishes1/" target="_blank">Projects</a> ·
+          <a href="mailto:themanyfishes@gmail.com">Contact (Email)</a> ·
+          <a href="https://docs.google.com/document/d/1VTaTCqcrVQm9igC20co-LILRgSWfoYObTi11qOBqNWY/edit?tab=t.0" target="_blank">Collaboration Agreement</a> ·
+          <a href="https://themanyfishes.github.io/COC/" target="_blank">Code of Conduct</a>
+        </p>
+      </div>
+      <!-- THE MANYMANYS -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">The ManyManys</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://manymanys.github.io/MM1/" target="_blank">Projects</a> ·
+          <a href="https://manymanys.github.io/getinvolved/" target="_blank">Get Involved</a> ·
+          <a href="https://drive.google.com/file/d/1USNNKrLwFyL_r_Z1HMCga4A4NGMuttdO/view" target="_blank">Collaboration Agreement</a> ·
+          <a href="https://manymanys.github.io/COC/" target="_blank">Code of Conduct</a>
+        </p>
+      </div>
+      <!-- MANYPRIMATES -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyPrimates</h4>
+        <p style="margin-bottom:0;">
+          Contact (Email) ·
+          <a href="https://manyprimates.github.io/" target="_blank">Projects</a> ·
+          <a href="https://manyprimates.github.io/authorship" target="_blank">Authorship Guidelines</a> ·
+          <a href="https://manyprimates.github.io/ethics" target="_blank">Ethics Guidelines</a>
+        </p>
+      </div>
+      <!-- PSYCHOLOGICAL SCIENCE ACCELERATOR -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Psychological Science Accelerator (PSA)</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://psysciacc.org/join.html" target="_blank">Join the PSA</a> ·
+          <a href="https://psysciacc.org/projects.html" target="_blank">Projects</a> ·
+          <a href="https://docs.google.com/document/d/18_od1Ywo3iJsn78HEKbb9SyQYF8-_Lw2FG3aHiiav4E/edit?tab=t.0" target="_blank">Membership Policies</a> ·
+          <a href="https://docs.google.com/document/d/1I81lPGTAPoK-ACAthQDBQhVkf3KJqwIamcTyLMM75kk/edit?tab=t.0#heading=h.bcf6vwg2u1v2" target="_blank">Code of Conduct</a>
+        </p>
+      </div>
+      <!-- STRENGTHENING DEMOCRACY CHALLENGE -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Strengthening Democracy Challenge</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://www.strengtheningdemocracychallenge.org/challenge-info" target="_blank">Challenge Information</a> ·
+          <a href="https://www.strengtheningdemocracychallenge.org/contact" target="_blank">Contact / Subscribe</a>
+        </p>
+      </div>
+    </div>
+  </div>
 </div> <!--- closing outer sidebar and content container --->  
 
 <div id="resource-popup" class="resource-popup">
