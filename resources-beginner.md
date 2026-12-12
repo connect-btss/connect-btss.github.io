@@ -626,7 +626,7 @@ full-width: true
             more visible and accessible to others.
           </p>
           <details class="bts-os-resources">
-            <summary style="margin-left: 30px;">
+            <summary>
               Click to expand
             </summary>
             <div class="header-blue" style="margin-left: 30px; margin-top: 10px; 
@@ -732,7 +732,7 @@ full-width: true
             can be regenerated from the original data and analytic workflow.
           </p>
           <details class="bts-os-resources">
-            <summary style="margin-left: 30px;">
+            <summary>
               Click to expand
             </summary>
               <div class="header-blue">
