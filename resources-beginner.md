@@ -1227,7 +1227,7 @@ full-width: true
     </p>
     <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:15px; width:100%;">
       <!-- MANYBABIES -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">ManyBabies</h4>
         <p style="margin-bottom:0;">
           <a href="https://manybabies.org/get_involved/" target="_blank">Get Involved</a> ·
@@ -1238,7 +1238,7 @@ full-width: true
         </p>
       </div>
       <!-- MANYBIRDS -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">ManyBirds</h4>
         <p style="margin-bottom:0;">
           <a href="https://themanybirds.com/studies" target="_blank">Studies</a> ·
@@ -1247,7 +1247,7 @@ full-width: true
         </p>
       </div>
       <!-- MANYDOGS -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">ManyDogs</h4>
         <p style="margin-bottom:0;">
           <a href="https://manydogs.org/getinvolved.html" target="_blank">Get Involved</a> ·
@@ -1256,7 +1256,7 @@ full-width: true
         </p>
       </div>
       <!-- MANYFISHES -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">ManyFishes</h4>
         <p style="margin-bottom:0;">
           <a href="https://themanyfishes.github.io/ManyFishes1/" target="_blank">Projects</a> ·
@@ -1266,7 +1266,7 @@ full-width: true
         </p>
       </div>
       <!-- THE MANYMANYS -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">The ManyManys</h4>
         <p style="margin-bottom:0;">
           <a href="https://manymanys.github.io/MM1/" target="_blank">Projects</a> ·
@@ -1276,7 +1276,7 @@ full-width: true
         </p>
       </div>
       <!-- MANYPRIMATES -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">ManyPrimates</h4>
         <p style="margin-bottom:0;">
           Contact (Email) ·
@@ -1286,7 +1286,7 @@ full-width: true
         </p>
       </div>
       <!-- PSYCHOLOGICAL SCIENCE ACCELERATOR -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Psychological Science Accelerator (PSA)</h4>
         <p style="margin-bottom:0;">
           <a href="https://psysciacc.org/join.html" target="_blank">Join the PSA</a> ·
@@ -1296,7 +1296,7 @@ full-width: true
         </p>
       </div>
       <!-- STRENGTHENING DEMOCRACY CHALLENGE -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Strengthening Democracy Challenge</h4>
         <p style="margin-bottom:0;">
           <a href="https://www.strengtheningdemocracychallenge.org/challenge-info" target="_blank">Challenge Information</a> ·
@@ -1317,7 +1317,7 @@ full-width: true
     </p>
     <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:15px; width:100%;">
       <!-- COMMUNICATION -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Communication Platforms</h4>
         <p>
           To exchange updates and discuss questions across sites, teams use
@@ -1327,7 +1327,7 @@ full-width: true
         </p>
       </div>
       <!-- PROJECT MANAGEMENT -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Project Management Tools</h4>
         <p>
           To coordinate responsibilities and track tasks and deadlines, teams
@@ -1337,7 +1337,7 @@ full-width: true
         </p>
       </div>
       <!-- PREREGISTRATION -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Preregistration Platforms</h4>
         <p>
           To record research questions, methods, and analysis plans in advance,
@@ -1347,7 +1347,7 @@ full-width: true
         </p>
       </div>
       <!-- RESEARCH REPOSITORIES -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Research Repositories</h4>
         <p>
           To store, organize, and share data, code, materials, and other research
@@ -1360,7 +1360,7 @@ full-width: true
         </p>
       </div>
       <!-- EXPERIMENT AND DATA COLLECTION -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Experiment and Data Collection Tools</h4>
         <p>
           To build tasks and collect responses consistently across sites, teams
@@ -1372,7 +1372,7 @@ full-width: true
         </p>
       </div>
       <!-- STATISTICAL SOFTWARE -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Statistical Software</h4>
         <p>
           To clean, analyze, and visualize data, teams use statistical software
@@ -1382,7 +1382,7 @@ full-width: true
         </p>
       </div>
       <!-- COLLABORATIVE WRITING -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Collaborative Writing and Reference Tools</h4>
         <p>
           To draft documents together and organize shared references, teams use
@@ -1391,7 +1391,7 @@ full-width: true
         </p>
       </div>
       <!-- REPRODUCIBLE REPORTING -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Reproducible Reporting Tools</h4>
         <p>
           To connect analysis code, results, and explanations in one document,
@@ -1400,7 +1400,7 @@ full-width: true
         </p>
       </div>
       <!-- PREPRINT PLATFORMS -->
-      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
         <h4 style="margin-top:0; color:#364362;">Preprint Platforms</h4>
         <p>
           To make manuscripts publicly accessible before journal publication
