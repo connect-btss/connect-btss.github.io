@@ -720,8 +720,8 @@ full-width: true
       </div>
       <!-- REPLICATION CARD -->
       <div id="replication" class="card card-lighterblue"
-           style="flex:1; min-width:0; padding:20px;">
-          <h3 style="margin:0; color:#364362;margin-bottom:10px;margin-top:10px">
+           style="flex:1; min-width:0; padding:20px;margin-bottom:10px">
+          <h3 style="margin:0; color:#364362;">
             Replication and Reproducibility
           </h3>
           <p>
@@ -731,12 +731,13 @@ full-width: true
             data, while reproducibility examines whether reported results
             can be regenerated from the original data and analytic workflow.
           </p>
-          <details class="bts-os-resources">
+          <details class="bts-os-resources" style="margin-bottom:10px;">
             <summary>
               Click to expand
             </summary>
-              <div class="header-blue">
-                <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;margin-left: 30px;"> 
+              <div class="header-blue" style="margin-left: 30px; margin-top: 10px; 
+              margin-bottom:10px;">
+                <h3 style="margin-bottom:0;margin-top:0;color:#FFFFFF;"> 
                   What is the Replication Crisis?
                 </h3>
               </div> <!--- closing header blue -->
