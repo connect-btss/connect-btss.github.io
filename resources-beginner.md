@@ -721,7 +721,7 @@ full-width: true
       <!-- REPLICATION CARD -->
       <div id="replication" class="card card-lighterblue"
            style="flex:1; min-width:0; padding:20px;">
-          <h3 style="margin:0; color:#364362;margin-left: 30px;">
+          <h3 style="margin:0; color:#364362;margin-left: 30px;margin-bottom:10px;margin-top:10px">
             Replication and Reproducibility
           </h3>
           <p>
@@ -756,7 +756,6 @@ full-width: true
                 research, but they address different questions and 
                 differ in the data they use.
               </p>
-              <br>  
               <details class="bts-os-resources">
                 <summary style="margin-left: 30px;"><i>Resources</i></summary>
                   <ul style="margin-left: 30px;">
