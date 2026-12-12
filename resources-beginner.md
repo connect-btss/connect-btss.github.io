@@ -1305,6 +1305,120 @@ full-width: true
       </div>
     </div>
   </div>
+  <!-- INTRODUCTION TO INFRASTRUCTURE AND TOOLS FOR BTS -->
+  <div id="bts-infrastructure" style="margin-top:30px;">
+    <div class="beginner-section-heading">
+      <h2>Introduction to Infrastructure and Tools for BTS</h2>
+    </div>
+    <p>
+      Big Team Science relies on shared tools to coordinate work among researchers
+      and teams throughout the research process, from study planning to
+      dissemination. Different types of tools support different parts of this work:
+    </p>
+    <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:15px; width:100%;">
+      <!-- COMMUNICATION -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Communication Platforms</h4>
+        <p>
+          To exchange updates and discuss questions across sites, teams use
+          communication platforms such as
+          <a href="https://slack.com/pricing/free" target="_blank">Slack</a>
+          or <a href="https://discord.com/" target="_blank">Discord</a>.
+        </p>
+      </div>
+      <!-- PROJECT MANAGEMENT -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Project Management Tools</h4>
+        <p>
+          To coordinate responsibilities and track tasks and deadlines, teams
+          use project management tools such as
+          <a href="https://staplescience.com/" target="_blank">STAPLE</a>
+          or <a href="https://github.com/features/issues" target="_blank">GitHub Projects</a>.
+        </p>
+      </div>
+      <!-- PREREGISTRATION -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Preregistration Platforms</h4>
+        <p>
+          To record research questions, methods, and analysis plans in advance,
+          teams use preregistration platforms such as
+          <a href="https://osf.io/registries" target="_blank">OSF Registries</a>
+          or <a href="https://aspredicted.org/" target="_blank">AsPredicted</a>.
+        </p>
+      </div>
+      <!-- RESEARCH REPOSITORIES -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Research Repositories</h4>
+        <p>
+          To store, organize, and share data, code, materials, and other research
+          outputs, teams use repositories such as
+          <a href="https://zenodo.org/" target="_blank">Zenodo</a>,
+          <a href="https://researchbox.org/" target="_blank">ResearchBox</a>,
+          or <a href="https://github.com/" target="_blank">GitHub</a>.
+          GitHub also supports version control, allowing collaborators to track
+          and review changes to code and other files.
+        </p>
+      </div>
+      <!-- EXPERIMENT AND DATA COLLECTION -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Experiment and Data Collection Tools</h4>
+        <p>
+          To build tasks and collect responses consistently across sites, teams
+          use tools such as
+          <a href="https://www.psychopy.org/" target="_blank">PsychoPy</a>
+          or <a href="https://www.jspsych.org/" target="_blank">jsPsych</a>.
+          Data validation checks can also help identify missing, inconsistent,
+          or incorrectly formatted responses.
+        </p>
+      </div>
+      <!-- STATISTICAL SOFTWARE -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Statistical Software</h4>
+        <p>
+          To clean, analyze, and visualize data, teams use statistical software
+          such as <a href="https://www.r-project.org/" target="_blank">R</a>,
+          often used with <a href="https://posit.co/download/rstudio-desktop/" target="_blank">RStudio</a>,
+          or <a href="https://jasp-stats.org/" target="_blank">JASP</a>.
+        </p>
+      </div>
+      <!-- COLLABORATIVE WRITING -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Collaborative Writing and Reference Tools</h4>
+        <p>
+          To draft documents together and organize shared references, teams use
+          tools such as <a href="https://workspace.google.com/products/docs/" target="_blank">Google Docs</a>
+          and <a href="https://www.zotero.org/" target="_blank">Zotero</a>.
+        </p>
+      </div>
+      <!-- REPRODUCIBLE REPORTING -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Reproducible Reporting Tools</h4>
+        <p>
+          To connect analysis code, results, and explanations in one document,
+          teams use tools such as <a href="https://quarto.org/" target="_blank">Quarto</a>
+          or <a href="https://rmarkdown.rstudio.com/" target="_blank">R Markdown</a>.
+        </p>
+      </div>
+      <!-- PREPRINT PLATFORMS -->
+      <div style="padding:18px; background:#FFF7D8; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Preprint Platforms</h4>
+        <p>
+          To make manuscripts publicly accessible before journal publication
+          and invite feedback, teams use preprint platforms such as
+          <a href="https://osf.io/preprints/psyarxiv" target="_blank">PsyArXiv</a>.
+        </p>
+      </div>
+    </div>
+    <p style="font-size:0.9em; margin-top:18px;">
+      These examples include free tools and tools with free plans. Some services
+      charge for additional features, storage, or online experiment hosting.
+    </p>
+    <p style="font-size:0.9em;">
+      The tools available and their features, pricing, and policies may change
+      over time, so teams should check current information when choosing tools
+      for their projects.
+    </p>
+  </div>
 </div> <!--- closing outer sidebar and content container --->  
 
 <div id="resource-popup" class="resource-popup">
