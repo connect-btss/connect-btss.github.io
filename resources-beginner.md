@@ -813,7 +813,7 @@ full-width: true
               Rich, Democratic). BTS challenges this, by involving a network of 
               individuals from across diverse locations.
             </p>
-            <details style="margin-left:30px;">
+            <details style="margin-left:30px;margin-bottom:10px">
               <summary><i>Resources</i></summary>
                 <ul style="margin-bottom:10px;">
                   <li><a href="https://www2.psych.ubc.ca/~henrich/pdfs/WeirdPeople.pdf" 
