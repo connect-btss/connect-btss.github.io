@@ -937,7 +937,6 @@ full-width: true
           <a href="https://doi.org/10.1037/cap0000216">[3]</a>.
         </p>
       </div>
-      </div>
     </details>
     <details style="margin-bottom:20px;">
     <summary
