@@ -635,7 +635,7 @@ full-width: true
                 How to Make Your Research More Transparent?
               </h3>
             </div> <!--- closing blue header --->
-            <ul>
+            <ul style="margin-left:30px;">
               <li>
                 <strong>Pregrestistration vs Registered Report</strong>
                 <p>
@@ -679,7 +679,7 @@ full-width: true
                       </li>
                     </ul>
                 </details>
-              <br>
+                <br>
                 <li><strong>FAIR Data</strong></li>
                     FAIR data is <b>F</b>indable, <b>A</b>ccessible, 
                     <b>I</b>nteroperable, and <b>R</b>eusable
@@ -715,9 +715,8 @@ full-width: true
                       </ul>
                   </details>
                 </li>
-                </ul>
-            </div> <!--- closing card lighterblue --->
-        </details>
+              </ul>
+          </details>
       </div>
       <!-- REPLICATION CARD -->
       <div id="replication" class="card card-lighterblue"
