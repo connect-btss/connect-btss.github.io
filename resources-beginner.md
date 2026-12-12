@@ -806,7 +806,7 @@ full-width: true
                 Why has Research Historically Focused on WEIRD Populations?
               </h3>
             </div>
-            <p style="font-size: 16px;margin-bottom:10px;"> 
+            <p style="font-size: 16px;margin-bottom:10px;margin-left:30px"> 
               Historically, research has oversampled North American University 
               students. Within the research community, this population is often 
               referred to using the ‘“WERID” acronym (Western, Educated, Industrialized, 
