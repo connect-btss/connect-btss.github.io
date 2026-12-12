@@ -607,10 +607,10 @@ full-width: true
       <h2>What challenges do BTS and OS respond to?</h2>
     </div>
     <div id="credibility" class="bts-challenge-subsection">
-      <h3 style="margin-bottom:10px;margin-top:0;margin-left:30px;color:#364362;">
+      <h3 style="margin-bottom:10px;margin-top:0;color:#364362;">
         Credibility
       </h3>
-      <p style="margin-left: 30px;">
+      <p>
         Credible research refers to research that is trusted, reliable, 
         and accurate. Transparency, replication, and reproducibility can 
         help researchers evaluate and strengthen that credibility.
@@ -787,10 +787,10 @@ full-width: true
         </div>
       </div>
       <div id="generalizability" class="bts-challenge-subsection">
-        <h3 style="margin-bottom:0;margin-top:0;color:#364362;margin-left: 30px;">
+        <h3 style="margin-bottom:0;margin-top:0;color:#364362;">
           Generalizability and Representativeness
         </h3>
-        <p style="margin-left: 30px;">
+        <p>
            Generalizability refers to the extent to which findings derived 
            from a sample apply beyond that sample. Representativeness 
            concerns the extent to which a sample reflects characteristics 
