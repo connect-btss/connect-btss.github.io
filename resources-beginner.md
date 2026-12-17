@@ -604,7 +604,7 @@ full-width: true
   <!--- What are the challenges --->
   <div id="WhatdoesBTSaddress" class="bts-challenges-section" style="margin-bottom:0;margin-top:20px">
     <div class="beginner-section-heading">
-      <h2>What challenges do BTS and OS respond to?</h2>
+      <h2>How does Open Science relate to BTS?</h2>
     </div>
     <div id="credibility" class="bts-challenge-subsection">
       <h3 style="margin-bottom:10px;margin-top:0;color:#364362;">
@@ -842,7 +842,7 @@ full-width: true
     <!--- getting involved in BTS --->
     <div id="gettinginvolved" class="bts-involvement-section">
       <div class="beginner-section-heading">
-        <h2>Getting Involved in BTS and OS</h2>
+        <h2>Getting Involved in BTS</h2>
       </div>
     <div class="bts-involvement-content">
       <p> You do not need to start a new Big Team 
