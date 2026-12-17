@@ -842,7 +842,7 @@ full-width: true
     <!--- getting involved in BTS --->
     <div id="gettinginvolved" class="bts-involvement-section">
       <div class="beginner-section-heading">
-        <h2>Getting Involved in BTS</h2>
+        <h2>Get Started with Big Team Science (BTS)</h2>
       </div>
     <div class="bts-involvement-content">
       <p> You do not need to start a new Big Team 
