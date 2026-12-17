@@ -491,7 +491,7 @@ full-width: true
   <!-- BIG TEAM SCIENCE -->
   <div id="introductiontoBTS">
     <div class="beginner-section-heading">
-      <h2>What is Big Team Science(BTS)?</h2>
+      <h2>What is Big Team Science (BTS)?</h2>
     </div>
     <p class="bts-description">
       Big Team Science (BTS) brings together large groups of researchers 
@@ -542,7 +542,7 @@ full-width: true
     <br>
   <!--- WHAT IS OS & BTS --->
   <h3 style="margin-bottom:10px; margin-top:0; color:#364362;">
-  What Challenges does BTS Respond to?
+  How does Open Science relate to BTS?
   </h3>
   <div id="whatisOS" style="display:flex; align-items:center; gap:30px;">
     <!-- IMAGE ON THE LEFT -->
@@ -604,7 +604,7 @@ full-width: true
   <!--- What are the challenges --->
   <div id="WhatdoesBTSaddress" class="bts-challenges-section" style="margin-bottom:0;margin-top:20px">
     <div class="beginner-section-heading">
-      <h2>How does Open Science relate to BTS?</h2>
+      <h2>What Challenges does BTS Respond to?</h2>
     </div>
     <div id="credibility" class="bts-challenge-subsection">
       <h3 style="margin-bottom:10px;margin-top:0;color:#364362;">
