@@ -1216,6 +1216,21 @@ full-width: true
         </ul>
       </div>
     </details>
+    <details style="margin-bottom:20px;">
+        <summary
+          style="cursor:pointer; font-size:22px; font-weight:bold;
+          color:#364362; padding:12px; border-radius:8px;"
+          onmouseover="this.style.backgroundColor='#ffecb0'"
+          onmouseout="this.style.backgroundColor='transparent'">
+          Examples of Where to Start / Get Involved
+        </summary>
+        <div style="padding:15px 20px;">
+        <p>
+          Explore these established collaborative research projects to learn
+          more about their work and find opportunities to get involved.
+        </p>
+        <ul>
+          <li>
     </div> <!-- closing bts-involvement-content -->
   </div> <!-- closing gettinginvolved -->
   <!-- EXAMPLES OF WHERE TO START / GET INVOLVED -->
@@ -1303,6 +1318,84 @@ full-width: true
           <a href="https://www.strengtheningdemocracychallenge.org/contact" target="_blank">Contact / Subscribe</a>
         </p>
       </div>
+    <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:15px; width:100%;">
+      <!-- MANYBABIES -->
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyBabies</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://manybabies.org/get_involved/" target="_blank">Get Involved</a> ·
+          <a href="https://manybabies.org/projects/" target="_blank">Projects</a> ·
+          <a href="https://manybabies.org/authorship/" target="_blank">Authorship Guidance</a> ·
+          <a href="https://manybabies.org/code_of_conduct/" target="_blank">Code of Conduct</a> ·
+          <a href="https://docs.google.com/document/d/10OBQvOG5A0h64Sr_JuSLCiF89LhCUP8xmKeUzrpyLHA/edit?tab=t.0" target="_blank">Collaboration Agreement</a>
+        </p>
+      </div>
+      <!-- MANYBIRDS -->
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyBirds</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://themanybirds.com/studies" target="_blank">Studies</a> ·
+          <a href="https://themanybirds.com/contact" target="_blank">Contact</a> ·
+          <a href="https://themanybirds.com/guidelines-ethics-authorship-and-code-o-conduct" target="_blank">Guidelines</a>
+        </p>
+      </div>
+      <!-- MANYDOGS -->
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyDogs</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://manydogs.org/getinvolved.html" target="_blank">Get Involved</a> ·
+          <a href="https://manydogs.org/faq.html" target="_blank">FAQ</a> ·
+          <a href="https://manydogs.org/codeofconduct.html" target="_blank">Code of Conduct</a>
+        </p>
+      </div>
+      <!-- MANYFISHES -->
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyFishes</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://themanyfishes.github.io/ManyFishes1/" target="_blank">Projects</a> ·
+          <a href="mailto:themanyfishes@gmail.com">Contact (Email)</a> ·
+          <a href="https://docs.google.com/document/d/1VTaTCqcrVQm9igC20co-LILRgSWfoYObTi11qOBqNWY/edit?tab=t.0" target="_blank">Collaboration Agreement</a> ·
+          <a href="https://themanyfishes.github.io/COC/" target="_blank">Code of Conduct</a>
+        </p>
+      </div>
+      <!-- THE MANYMANYS -->
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">The ManyManys</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://manymanys.github.io/MM1/" target="_blank">Projects</a> ·
+          <a href="https://manymanys.github.io/getinvolved/" target="_blank">Get Involved</a> ·
+          <a href="https://drive.google.com/file/d/1USNNKrLwFyL_r_Z1HMCga4A4NGMuttdO/view" target="_blank">Collaboration Agreement</a> ·
+          <a href="https://manymanys.github.io/COC/" target="_blank">Code of Conduct</a>
+        </p>
+      </div>
+      <!-- MANYPRIMATES -->
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">ManyPrimates</h4>
+        <p style="margin-bottom:0;">
+          Contact (Email) ·
+          <a href="https://manyprimates.github.io/" target="_blank">Projects</a> ·
+          <a href="https://manyprimates.github.io/authorship" target="_blank">Authorship Guidelines</a> ·
+          <a href="https://manyprimates.github.io/ethics" target="_blank">Ethics Guidelines</a>
+        </p>
+      </div>
+      <!-- PSYCHOLOGICAL SCIENCE ACCELERATOR -->
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Psychological Science Accelerator (PSA)</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://psysciacc.org/join.html" target="_blank">Join the PSA</a> ·
+          <a href="https://psysciacc.org/projects.html" target="_blank">Projects</a> ·
+          <a href="https://docs.google.com/document/d/18_od1Ywo3iJsn78HEKbb9SyQYF8-_Lw2FG3aHiiav4E/edit?tab=t.0" target="_blank">Membership Policies</a> ·
+          <a href="https://docs.google.com/document/d/1I81lPGTAPoK-ACAthQDBQhVkf3KJqwIamcTyLMM75kk/edit?tab=t.0#heading=h.bcf6vwg2u1v2" target="_blank">Code of Conduct</a>
+        </p>
+      </div>
+      <!-- STRENGTHENING DEMOCRACY CHALLENGE -->
+      <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
+        <h4 style="margin-top:0; color:#364362;">Strengthening Democracy Challenge</h4>
+        <p style="margin-bottom:0;">
+          <a href="https://www.strengtheningdemocracychallenge.org/challenge-info" target="_blank">Challenge Information</a> ·
+          <a href="https://www.strengtheningdemocracychallenge.org/contact" target="_blank">Contact / Subscribe</a>
+        </p>
+      </div>
     </div>
   </div>
   <!-- INTRODUCTION TO INFRASTRUCTURE AND TOOLS FOR BTS -->
@@ -1310,7 +1403,7 @@ full-width: true
     <div class="beginner-section-heading">
       <h2>Introduction to Infrastructure and Tools for BTS</h2>
     </div>
-    <p>
+    <p style="mergin-left:30px;">
       Big Team Science relies on shared tools to coordinate work among researchers
       and teams throughout the research process, from study planning to
       dissemination. Different types of tools support different parts of this work:
