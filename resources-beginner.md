@@ -1317,7 +1317,7 @@ full-width: true
     <div class="beginner-section-heading">
       <h2>Introduction to Infrastructure and Tools for BTS</h2>
     </div>
-    <p style="mergin-left:30px;">
+    <p style="margin-left:30px;">
       Big Team Science relies on shared tools to coordinate work among researchers
       and teams throughout the research process, from study planning to
       dissemination. Different types of tools support different parts of this work:
