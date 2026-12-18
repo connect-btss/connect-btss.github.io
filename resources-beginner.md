@@ -1288,7 +1288,7 @@ full-width: true
       dissemination. Different types of tools support different parts of this work:
     </p>
     <details class="bts-os-resources" style="margin-bottom:10px;">
-     <summary style="margin-left: 30px;">
+     <summary style="margin-left: 30px;margin-bottom:10px">
             Click to expand
       </summary>
         <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:15px; width:100%;">
@@ -1396,7 +1396,6 @@ full-width: true
         </p>
       </div>
     </details>
-</div> <!--- closing outer sidebar and content container --->  
 
 <div id="resource-popup" class="resource-popup">
   <button id="close-popup" class="popup-close">&times;</button>
