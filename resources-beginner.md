@@ -1317,6 +1317,7 @@ full-width: true
         </div>
       </div>
     </details>
+  </div>
   <!-- INTRODUCTION TO INFRASTRUCTURE AND TOOLS FOR BTS -->
   <div id="bts-infrastructure" style="margin-top:30px;">
     <div class="beginner-section-heading">
