@@ -450,42 +450,7 @@ full-width: true
 -->
 
 <div markdown="0" style="display: flex; gap:20px; align-items:flex-start; width:100%"> <!-- setting the page for sidebar and content -->
-  <!--- SIDEBAR -->
-  <aside class="side-index" style="flex:0 0 190px; min-width:0; margin-left:30px;">
-    <h2>Contents</h2>
-      <a href="#introductiontoBTS" class="sidebar-subheading">Introduction to BTS</a> 
-      <a href="#WhatdoesBTSaddress" class="sidebar-subheading">
-        What Challenges does BTS Respond to?
-      </a>
-        <ul>
-          <li>
-            <a href="#credibility"> Credibility </a>
-          </li>
-          <li>
-            <a href="#generalizability"> Generalizability and 
-            Representativeness </a>
-          </li>
-        </ul>
-      <a href="#gettinginvolved" class="sidebar-subheading">
-        How to Get Involved in BTS?
-      </a>
-        <ul>
-          <li> 
-            <a href="#thingstocheck">
-              Things to Check and Consider Before Joining
-            </a>
-          </li>
-          <li>
-            <a href="#forstudents">
-              For Students and Trainees Considering Joining
-            </a>
-          </li>
-        </ul>
-      <a href="#intrototools" class="sidebar-subheading">
-        What are some common tools useful to BTS? 
-      </a>
-  </aside>
-
+  
   <!-- PAGE CONTENT -->
   <main class="content" style="flex:1 1 0; min-width:0; max-width:1400px; margin:0 auto; box-sizing:border-box;">
   <!-- BIG TEAM SCIENCE -->
