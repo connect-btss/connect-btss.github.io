@@ -1216,6 +1216,7 @@ full-width: true
         </ul>
       </div>
     </details>
+    <!-- EXAMPLES OF WHERE TO START / GET INVOLVED -->
     <details style="margin-bottom:20px;">
       <summary
         style="cursor:pointer; font-size:22px; font-weight:bold;
@@ -1228,14 +1229,7 @@ full-width: true
       <p>
         Explore these established collaborative research projects to learn
         more about their work and find opportunities to get involved.
-      </p>->
-      <!-- EXAMPLES OF WHERE TO START / GET INVOLVED -->
-      <div id="bts-examples" style="margin-top:30px;">
-        <h3>Examples of Where to Start / Get Involved</h3>
-        <p>
-          Explore these established collaborative research projects to learn
-          more about their work and find opportunities to get involved.
-        </p>
+      </p>
         <div style="display:grid; grid-template-columns:repeat(2, minmax(0, 1fr)); gap:15px; width:100%;">
           <!-- MANYBABIES -->
           <div style="padding:18px; background:#E8F7FC; border:1px solid #F0E7C5; border-radius:10px;">
