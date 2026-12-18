@@ -506,9 +506,6 @@ full-width: true
     </details>
     <br>
   <!--- WHAT IS OS & BTS --->
-  <h3 style="margin-bottom:10px; margin-top:0; color:#364362;">
-  How does Open Science relate to BTS?
-  </h3>
   <div id="whatisOS" style="display:flex; align-items:center; gap:30px;">
     <!-- IMAGE ON THE LEFT -->
     <div style="flex:0 0 20%; text-align:center;">
@@ -528,6 +525,9 @@ full-width: true
     </div>
     <!-- DESCRIPTION ON THE RIGHT -->
     <div style="flex:1; min-width:0;">
+      <h3 style="margin-bottom:10px; margin-top:0; color:#364362;">
+        How does Open Science relate to BTS?
+      </h3>
       <p style="margin-top:0;">
         A concept that is related to, but differs from BTS, is OS. Open Science 
         (OS) refers to a method of conducting research in which practices, 
