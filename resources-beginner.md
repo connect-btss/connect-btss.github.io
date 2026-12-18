@@ -1416,11 +1416,11 @@ full-width: true
         </p>
       </div>
     </div>
-    <p style="font-size:0.9em; margin-top:18px;">
+    <p style="font-size:0.9em; margin-top:18px;margin-left:30px;">
       These examples include free tools and tools with free plans. Some services
       charge for additional features, storage, or online experiment hosting.
     </p>
-    <p style="font-size:0.9em;">
+    <p style="font-size:0.9em;margin-left:30px;">
       The tools available and their features, pricing, and policies may change
       over time, so teams should check current information when choosing tools
       for their projects.
