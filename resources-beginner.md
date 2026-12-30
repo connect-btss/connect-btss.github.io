@@ -423,11 +423,11 @@ full-width: true
 
     <span class="beginner-label">BEGINNER RESOURCES</span>
 
-    <h1>Getting started with Big Team and Open Science</h1>
+    <h1>Getting started with Big Team</h1>
 
     <p>
-      Curious about Big Team Science and Open Science?
-      This resource guide introduces the key concepts, explains why they matter, 
+      Curious about Big Team Science?
+      This resource guide introduces the key concepts, explains why BTS matters, 
       and helps you explore ways to get involved. Whether you're a student, 
       trainee, researcher, or principal investigator, there's something here to 
       help you get started.
